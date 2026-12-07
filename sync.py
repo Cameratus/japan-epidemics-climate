@@ -1,6 +1,6 @@
 """Mirror /mnt/project-files into this git working tree. Excludes secrets and raw data. Python only (no rsync)."""
 import os, shutil, fnmatch
-SRC, DST = "/mnt/project-files", os.path.expanduser("~/repo")
+SRC, DST = "/mnt/project-files", "/home/user/japan-epidemics-climate"
 EXCL_DIRS = {"uploads", ".incoming", ".git", "__pycache__"}
 EXCL_PATHS = {"pilot/raw"}
 EXCL_FILES = ["*.bundle", ".env", "*.env", "*.env.*", "*.rtf", "*.zip", "*.jp2", "*.jpg", "*.png", "*.pdf", "*.tif", "*openrouter*"]
