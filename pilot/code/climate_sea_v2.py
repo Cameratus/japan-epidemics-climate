@@ -25,21 +25,33 @@ for k, e in ents.items():
     if any(p in body for p in CENTRAL + NATION): sets["central_or_nation"].add(ya)
 absd = {y: abs(v) for y, v in hp.items()}; m = st.mean(absd[y] for y in range(698, 1468)); absc = {y: v - m for y, v in absd.items()}
 def sea_strat(years, ser, N=10000):
+    import numpy as np
     years = sorted(y for y in years if all(y + l in ser for l in c.WIN))
-    comp = {l: st.mean(ser[y + l] for y in years) for l in c.WIN}
-    pools = {}
-    for y in years:
-        cy = y // 100
-        pools[cy] = [z for z in range(max(698, cy * 100), min(1467, cy * 100 + 99) + 1) if all(z + l in ser for l in c.WIN)]
+    lags = list(c.WIN)
+    comp = {l: float(np.mean([ser[y + l] for y in years])) for l in lags}
+    rng = np.random.default_rng(20261207)
     need = collections.Counter(y // 100 for y in years)
-    rnd = collections.defaultdict(list)
-    for _ in range(N):
-        smp = [z for cy, n in need.items() for z in random.sample(pools[cy], n)]
-        for l in c.WIN: rnd[l].append(st.mean(ser[z + l] for z in smp))
-    p = {l: (sum(abs(x - st.mean(rnd[l])) >= abs(comp[l] - st.mean(rnd[l])) for x in rnd[l]) + 1) / (N + 1) for l in c.WIN}
+    acc = np.zeros((N, len(lags)))
+    for cy, n in need.items():
+        pool = [z for z in range(max(698, cy * 100), min(1467, cy * 100 + 99) + 1) if all(z + l in ser for l in lags)]
+        M = np.array([[ser[z + l] for l in lags] for z in pool])
+        idx = np.argsort(rng.random((N, len(pool))), axis=1)[:, :n]
+        acc += M[idx].sum(axis=1)
+    rnd = acc / len(years)
+    mu = rnd.mean(axis=0)
+    p = {l: float(((np.abs(rnd[:, i] - mu[i]) >= abs(comp[l] - mu[i])).sum() + 1) / (N + 1)) for i, l in enumerate(lags)}
     return len(years), comp, p
 out = {}
 for nm, ys in sets.items():
+    for sn, ser in (("signed", hp), ("abs", absc)):
+        n, comp, p = sea_strat(ys, ser)
+        out[f"{nm}|{sn}"] = {"n": n, "composite": comp, "p": p, "years": sorted(ys)}
+        print(f"{nm:18} {sn:6} n={n:3} " + " ".join(f"{l:+d}:{comp[l]:+.2f}{'*' if p[l] < 0.05 else ' '}" for l in c.WIN))
+json.dump(out, open(f"{P}/step9/sea_v2_results.json", "w"), indent=1)
+
+# Additional subsets: famine years after 900 (rarer records, more likely major events); earthquake control under same null
+ev = json.load(open(f"{P}/step9/event_years.json"))
+for nm, ys in (("famine_after900", {y for y in sets["all"] if y > 900}), ("jishin_control", set(ev["jishin"]["both_runs"]))):
     for sn, ser in (("signed", hp), ("abs", absc)):
         n, comp, p = sea_strat(ys, ser)
         out[f"{nm}|{sn}"] = {"n": n, "composite": comp, "p": p, "years": sorted(ys)}

@@ -43,3 +43,26 @@ SD of the high-passed series in 698–1467 is 0.71‰. All composites are tiny r
 - Model the change in recording density over time, e.g. test within periods or against per-century baselines.
 - Use the integrated δ18O+δ2H reconstruction from the same paper for longer timescales (to check if it is on NOAA).
 - Earthquake "hits" at +1/+5 are consistent with chance. Corrected tests (FDR or a block bootstrap) are needed before reading anything.
+
+## Variant 2 (Adam's request, 2026-12-07; code/climate_sea_v2.py, step9/sea_v2_results.json)
+- Places come from a code string match on body_verbatim, with no model. Variant spellings are listed as separate patterns and the Japanese text is not normalised.
+  - Central Japan list: Kinai, plus the provinces of the δ18O sampling area, plus the capital (山城/山背, 大和, 河內/河内, 和泉, 攝津/摂津, 近江, 尾張, 參河/三河, 美濃, 飛驒/飛騨, 信濃, 甲斐, 伊勢, 伊賀, 京師, 左右京, 畿內/畿内).
+  - Nationwide list: 天下, 諸國/諸国, 七道, 五畿.
+- Null distribution: random years drawn within the same century as each event, which controls for changes in recording density over time. N=10,000.
+
+| Set | n | Lag 0 (signed / abs) | Lag −1 (signed / abs) |
+|---|---|---|---|
+| All famines | 142 | −0.01 / +0.01 | −0.00 / −0.02 |
+| Central Japan | 58 | +0.07 / +0.04 | −0.03 / −0.06 |
+| Nationwide | 57 | +0.02 / +0.05 | +0.02 / +0.01 |
+| Central or nationwide | 83 | +0.02 / +0.04 | −0.02 / −0.03 |
+| Famines after 900 | 55 | −0.02 / −0.07 | −0.07 / −0.04 |
+| Earthquakes (control) | 278 | +0.01 / +0.05* | −0.05 / +0.02 |
+
+None of the famine sets shows a signal at lag 0 or −1.
+- The only recurring nominal "hit" is lag −5 signed: +0.19 to +0.21 in "all", "central or nationwide" and "after 900". There is no mechanism for it, and it is consistent with chance across 11 lags.
+- **Conclusion:** the negative result is not explained by recording density or by region alone. In this setup, event counts from Ogashima's famine scroll do not covary with year-to-year δ18O.
+- Remaining explanations (hypotheses):
+  - (a) Famines have mixed causes (drought, cold or wet summers, typhoons, war), which cancel out in a signed composite and blur the absolute one.
+  - (b) δ18O reflects the summer hydroclimate of central Japan, not temperature, so cold-summer famines may be invisible to it.
+  - (c) The event definition is too coarse: one excerpt is not one famine, and there is no measure of severity.
