@@ -1,0 +1,25 @@
+years used 286
+disease_event  lag -2 rho=-0.027 p=0.619 n=286
+disease_event  lag -1 rho=+0.108 p=0.049 n=286
+disease_event  lag +0 rho=+0.011 p=0.834 n=286
+disease_event  lag +1 rho=+0.113 p=0.111 n=286
+disease_any    lag -2 rho=-0.034 p=0.548 n=286
+disease_any    lag -1 rho=+0.078 p=0.174 n=286
+disease_any    lag +0 rho=-0.024 p=0.685 n=286
+disease_any    lag +1 rho=+0.019 p=0.744 n=286
+pestilence_group lag -2 rho=+0.009 p=0.870 n=286
+pestilence_group lag -1 rho=+0.132 p=0.026 n=286
+pestilence_group lag +0 rho=-0.032 p=0.582 n=286
+pestilence_group lag +1 rho=+0.070 p=0.291 n=286
+eruptive_group lag -2 rho=+0.019 p=0.629 n=286
+eruptive_group lag -1 rho=+0.037 p=0.331 n=286
+eruptive_group lag +0 rho=+0.063 p=0.109 n=286
+eruptive_group lag +1 rho=-0.007 p=0.862 n=286
+famine+        lag -2 rho=+0.092 p=0.031 n=286
+famine+        lag -1 rho=+0.112 p=0.020 n=286
+famine+        lag +0 rho=+0.018 p=0.718 n=286
+famine+        lag +1 rho=+0.032 p=0.757 n=286
+earthquake-    lag -2 rho=+0.062 p=0.130 n=286
+earthquake-    lag -1 rho=-0.045 p=0.334 n=286
+earthquake-    lag +0 rho=+0.016 p=0.749 n=286
+earthquake-    lag +1 rho=+0.098 p=0.229 n=286
