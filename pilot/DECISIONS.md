@@ -17,3 +17,5 @@ All times 2026-12-07 (Berlin). "Adam" = decision by Adam; "Claude" = working cho
 13. Adam: project under git, private GitHub remote, automatic commits at key points; raw scans/OCR zips and any key excluded.
 
 - 2026-12-07 13:01 UTC — Adam raised in-code spend cap PILOT_BUDGET_USD from 10 to 12 USD so run 2 can finish (run 1 cost ~5 USD per OpenRouter /key; ledger undercounts ~0.3 USD). Key's own 20 USD limit unchanged. Run 2 resumed at 789/1206.
+
+- 2026-12-07 13:30 UTC — Step 8 done (step8/summary.md). Finding: event-year sets stable only when year comes from structure (Jaccard 0.96–0.99) vs model rok_zachodni (0.76–0.87). Proposal for step 9: use year_structural; model year as cross-check. Awaiting Adam's OK for step 9.
