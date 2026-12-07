@@ -3,7 +3,7 @@ import os, shutil, fnmatch
 SRC, DST = "/mnt/project-files", os.path.expanduser("~/repo")
 EXCL_DIRS = {"uploads", ".incoming", ".git", "__pycache__"}
 EXCL_PATHS = {"pilot/raw"}
-EXCL_FILES = [".env", "*.env", "*.env.*", "*.rtf", "*.zip", "*.jp2", "*.jpg", "*.png", "*.pdf", "*.tif", "*openrouter*"]
+EXCL_FILES = ["*.bundle", ".env", "*.env", "*.env.*", "*.rtf", "*.zip", "*.jp2", "*.jpg", "*.png", "*.pdf", "*.tif", "*openrouter*"]
 keep = set()
 for root, dirs, files in os.walk(SRC):
     rel = os.path.relpath(root, SRC)
