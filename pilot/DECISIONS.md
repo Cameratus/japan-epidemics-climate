@@ -1,0 +1,17 @@
+# Pilot decision log (Fujikawa 1912 smallpox + Ogashima famine/earthquake controls)
+
+All times 2026-12-07 (Berlin). "Adam" = decision by Adam; "Claude" = working choice, reversible.
+
+1. 08:1x Adam: use NDL Lab OCR (lab.ndl.go.jp fulltext) — no own OCR. Pilot limited to Fujikawa's smallpox table (no rows from the general 疫病年表).
+2. Adam: network allowlist (lab.ndl.go.jp, www.ncei.noaa.gov, openrouter.ai) added to the personal cloud environment. Remote Control is off in the org.
+3. Claude: canonical text = NDL line boxes (JSON); .txt verified identical to box concatenation; exact duplicate boxes dropped and logged.
+4. Claude (step 3, approved by Adam): Fujikawa table detected by 左ノ如シ formula + 〔年次〕〔紀元〕〔西暦〕〔備考〕 headers + y-bands; ends at 以上、擧グルトコロハ… . Correction: table runs to 1838 on frame 67 (not 1342).
+5. Adam: fix the Ogashima parser before going on (undated entries). v0.2: junk era clusters ignored; kōki OCR repairs in numeric field only, flagged; era arithmetic fills/flags. Undated: famine 15%→2.6%, earthquakes 10%→1.7%. 11 kōki conflicts flagged, unresolved.
+6. Adam: OpenRouter dedicated key, 20 USD non-renewable (API says expires 2026-12-14). Claude: in-code cap 5 USD, raised to 10 USD for step 7 (Adam's choice on card).
+7. Adam: model test with DeepSeek v4.1 flash, Claude Haiku 5.5, Qwen 3.8 max. Claude: Qwen run with reasoning effort "low" (default = ~6 min and 0.095 USD per entry).
+8. Result step 6: no model changed characters inside excerpts; DeepSeek and Qwen "corrected" OCR'd source titles; Haiku 0 grounding failures but drops/splits entries. Prompt C asks for disease → unusable for control scrolls.
+9. Adam: full run with Haiku; control scrolls use JP-EPI-EXT-CTL v0.1 (only "CO WYODRĘBNIAĆ" changed); all 1206 entries; two runs.
+10. Claude: input format v0.3 — Fujikawa 出典 (source column) separated from 本文 (excerpt); grounding of wypis against 本文 only. Checker validated on 10 known cases (4 must pass, 6 must fail): 10/10.
+11. Claude: run 1 restarted after ~100 entries because verifier outputs with trailing text were not parsed and raw D text was not saved (aborted output kept in pilot/run1_aborted_v1parser).
+12. Open: Fujikawa rows with empty 本文 (source title only) get no record from the model (it refuses to invent an excerpt). Proposal: structural record in code, marked as such.
+13. Adam: project under git, private GitHub remote, automatic commits at key points; raw scans/OCR zips and any key excluded.

@@ -1,0 +1,19 @@
+# secrets — never commit
+.env
+*.env
+*.env.*
+*.rtf
+**/openrouter*
+# large / re-downloadable source data (NDL OCR zips and unzipped frames, scans)
+pilot/raw/
+*.zip
+*.jp2
+*.jpg
+*.png
+*.pdf
+*.tif
+# platform folders
+uploads/
+.incoming/
+# python
+__pycache__/

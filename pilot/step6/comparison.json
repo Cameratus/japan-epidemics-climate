@@ -1,0 +1,132 @@
+[
+ {
+  "model": "anthropic/claude-haiku-5.5",
+  "entries": 20,
+  "parse_errors": 0,
+  "empty_outputs": 0,
+  "records": 24,
+  "records_with_grounding_fail": 0,
+  "top_substitutions(model→source)": [],
+  "cost_usd": 0.0288,
+  "mean_secs": 11.8,
+  "fails": []
+ },
+ {
+  "model": "deepseek/deepseek-v4.1-flash-1017",
+  "entries": 20,
+  "parse_errors": 0,
+  "empty_outputs": 1,
+  "records": 19,
+  "records_with_grounding_fail": 2,
+  "top_substitutions(model→source)": [
+   [
+    [
+     "續日本後紀",
+     "眼給之、"
+    ],
+    1
+   ],
+   [
+    [
+     "、",
+     ")山記)("
+    ],
+    1
+   ]
+  ],
+  "cost_usd": 0.0855,
+  "mean_secs": 38.2,
+  "fails": [
+   [
+    "ogashima_kikin_0084",
+    "zrodlo_cytowane",
+    "級日本後紀、續日本後紀",
+    [
+     [
+      "續日本後紀",
+      "眼給之、"
+     ]
+    ]
+   ],
+   [
+    "ogashima_kikin_0170",
+    "zrodlo_cytowane",
+    "皇年代略記、日本野史",
+    [
+     [
+      "、",
+      ")山記)("
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "model": "qwen/qwen3.8-max-0902",
+  "entries": 20,
+  "parse_errors": 3,
+  "empty_outputs": 0,
+  "records": 17,
+  "records_with_grounding_fail": 3,
+  "top_substitutions(model→source)": [
+   [
+    [
+     "；續日本後紀",
+     ")二月備前飢、眼給之、"
+    ],
+    1
+   ],
+   [
+    [
+     "・",
+     ")("
+    ],
+    1
+   ],
+   [
+    [
+     "・",
+     ")山記)("
+    ],
+    1
+   ]
+  ],
+  "cost_usd": 0.2654,
+  "mean_secs": 36.3,
+  "fails": [
+   [
+    "ogashima_kikin_0084",
+    "zrodlo_cytowane",
+    "級日本後紀；續日本後紀",
+    [
+     [
+      "；續日本後紀",
+      ")二月備前飢、眼給之、"
+     ]
+    ]
+   ],
+   [
+    "ogashima_kikin_0117",
+    "zrodlo_cytowane",
+    "日本紀略・扶桑略記",
+    [
+     [
+      "・",
+      ")("
+     ]
+    ]
+   ],
+   [
+    "ogashima_kikin_0170",
+    "zrodlo_cytowane",
+    "皇年代略記・日本野史",
+    [
+     [
+      "・",
+      ")山記)("
+     ]
+    ]
+   ]
+  ]
+ }
+]

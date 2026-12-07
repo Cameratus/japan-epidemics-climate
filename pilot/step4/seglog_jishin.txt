@@ -1,0 +1,22 @@
+frame 327: dropped 19 duplicate boxes
+frame 327: ignored junk era-band cluster '號' ids [9]
+frame 327: ignored junk era-band cluster '紀年' ids [8]
+frame 327: ignored junk era-band cluster '元' ids [10]
+frame 328: ignored junk era-band cluster '天賦一哩哩叶正〓' ids [137]
+frame 329: dropped 1 duplicate boxes
+frame 329: ignored junk era-band cluster 'V' ids [208]
+frame 330: dropped 1 duplicate boxes
+frame 331: dropped 7 duplicate boxes
+frame 332: dropped 35 duplicate boxes
+frame 333: dropped 32 duplicate boxes
+frame 334: dropped 1 duplicate boxes
+frame 335: dropped 3 duplicate boxes
+frame 335: layout shift -114 px
+frame 336: ignored junk era-band cluster 'レ' ids [60]
+frame 336: ignored junk era-band cluster 'V' ids [188]
+frame 337: dropped 25 duplicate boxes
+frame 338: dropped 2 duplicate boxes
+frame 338: ignored junk era-band cluster '年年' ids [150]
+frame 339: dropped 3 duplicate boxes 
+... 175 log lines
+1686 entries

@@ -1,0 +1,22 @@
+frame 15: dropped 1 duplicate boxes
+frame 15: ignored junk era-band cluster '年' ids [15]
+frame 15: ignored junk era-band cluster '紀' ids [14]
+frame 16: dropped 2 duplicate boxes
+frame 17: ignored junk era-band cluster '飢饑之部' ids [108]
+frame 18: dropped 1 duplicate boxes
+frame 21: dropped 1 duplicate boxes
+frame 22: dropped 2 duplicate boxes
+frame 24: dropped 2 duplicate boxes
+frame 25: dropped 4 duplicate boxes
+frame 25: ignored junk era-band cluster '延長八年自春至夏' ids [45, 35, 62, 13, 65]
+frame 25: ignored junk era-band cluster '天慶三年八月' ids [44, 61, 64, 12, 34]
+frame 25: ignored junk era-band cluster '天德元年年春' ids [42, 31, 63, 8, 57]
+frame 25: ignored junk era-band cluster '〇' ids [2]
+frame 27: dropped 2 duplicate boxes
+frame 27: ignored junk era-band cluster '°' ids [31]
+frame 27: ignored junk era-band cluster '〇' ids [6]
+frame 27: ignored junk era-band cluster '〇' ids [0]
+frame 27: ignored junk era-band cluster '飢餓之部' ids [84]
+frame 28: dropped 1 duplicate boxes 
+... 384 log lines
+716 entries
