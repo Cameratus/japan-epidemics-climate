@@ -15,3 +15,5 @@ All times 2026-12-07 (Berlin). "Adam" = decision by Adam; "Claude" = working cho
 11. Claude: run 1 restarted after ~100 entries because verifier outputs with trailing text were not parsed and raw D text was not saved (aborted output kept in pilot/run1_aborted_v1parser).
 12. Open: Fujikawa rows with empty 本文 (source title only) get no record from the model (it refuses to invent an excerpt). Proposal: structural record in code, marked as such.
 13. Adam: project under git, private GitHub remote, automatic commits at key points; raw scans/OCR zips and any key excluded.
+
+- 2026-12-07 13:01 UTC — Adam raised in-code spend cap PILOT_BUDGET_USD from 10 to 12 USD so run 2 can finish (run 1 cost ~5 USD per OpenRouter /key; ledger undercounts ~0.3 USD). Key's own 20 USD limit unchanged. Run 2 resumed at 789/1206.

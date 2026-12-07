@@ -1,7 +1,7 @@
 #!/bin/bash
 # Unattended driver: finish run1, then run2 (same model/prompts), then commit+push. Idempotent: safe to restart any time.
 P=/mnt/project-files/pilot; R=/home/user/japan-epidemics-climate
-export PILOT_BUDGET_USD=10
+export PILOT_BUDGET_USD=12
 n_done() { [ -f $1/records.jsonl ] && wc -l < $1/records.jsonl || echo 0; }
 for run in run1 run2; do
   for attempt in 1 2 3; do
