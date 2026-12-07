@@ -19,3 +19,5 @@ All times 2026-12-07 (Berlin). "Adam" = decision by Adam; "Claude" = working cho
 - 2026-12-07 13:01 UTC — Adam raised in-code spend cap PILOT_BUDGET_USD from 10 to 12 USD so run 2 can finish (run 1 cost ~5 USD per OpenRouter /key; ledger undercounts ~0.3 USD). Key's own 20 USD limit unchanged. Run 2 resumed at 789/1206.
 
 - 2026-12-07 13:30 UTC — Step 8 done (step8/summary.md). Finding: event-year sets stable only when year comes from structure (Jaccard 0.96–0.99) vs model rok_zachodni (0.76–0.87). Proposal for step 9: use year_structural; model year as cross-check. Awaiting Adam's OK for step 9.
+
+- 2026-12-07 ~14:10 UTC — Step 9 first pass (step9/summary.md, code/climate_sea.py): SEA vs high-passed (31-yr) Nakatsuka 2020 d18O. Positive control (famine) fails; negative control similar. Likely cause: famine scroll dominated by 8th–9th c. per-province relief records. No further analysis without Adam's decision.
