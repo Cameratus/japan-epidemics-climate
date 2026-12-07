@@ -23,7 +23,7 @@
 | Fujikawa 痘瘡 "smallpox", model records | 7 | +0.27 / −0.12 | −0.20 / +0.01 | lag −2 absolute (n too small) |
 | Fujikawa 痘瘡, all table rows (compiler's table) | 37 | +0.08 / −0.04 | −0.05 / +0.08 | none |
 
-SD of the high-passed series is 0.6–0.8‰ (exact value in sea_results.json). All composites are tiny relative to it, and the sensitivity sets give the same picture.
+SD of the high-passed series in 698–1467 is 0.71‰. All composites are tiny relative to it, and the sensitivity sets give the same picture.
 
 ## Reading
 1. **The positive control fails.** Famine years as defined here carry no δ18O signal, and the earthquake control produces about as many "hits" as the famine control. In this form the method does not separate the two.
