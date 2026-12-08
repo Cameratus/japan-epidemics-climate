@@ -35,3 +35,7 @@
 - Output step7/epidemic_series_v0.2.csv = per-hit table (year, source, PID, frame, terms, tags, KWIC). ndl_url column follows the dl.ndl.go.jp/pid/<PID>/1/<frame> pattern; NOT verified from the container (domain blocked).
 - Second climate series: Wang et al. 2018 GRL (doi 10.1029/2018GL080725), East Asia Apr–Sep temperature, multidecadal, NOAA eastasia2018temp.txt.
 - climate7: all tests null (annual, wet/dry extremes, multidecadal), controls also null. Earlier 698–1259 rate result (ρ≈+0.13) does not replicate on binary event years 700–1467.
+
+## 2026-12-08 — deliverables round 2
+- Terminology analysis: terms/TERMINOLOGY.md (kanji, timeline, genre, false positives, open questions; confidence [S]/[L]/[H]). Claude Docs dropped at Adam's request (permission prompts).
+- Deck (23 slides, all commentary on slides): https://claude.ai/artifact/U6MrahnfPzyQrfD8UTRhjR ; source files in terms/deck_round2/.
