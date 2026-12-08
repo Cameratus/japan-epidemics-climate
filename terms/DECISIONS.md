@@ -15,3 +15,13 @@
 - Claude: spine (code/spine.py) = one chronicle per period, to avoid double counting.
 - Claude: climate test lag −1 looked at because famine showed it: post hoc; ~30 tests uncorrected. Exploratory only.
 - OPEN for Adam: how to extend the pool after 1036 (Hyakurenshō is thin and abridged).
+- 2026-12-08 Adam: go with NDL chronicles (A) AND try diaries (B). Card closed on his words.
+- Claude: B access: container cannot reach wwwap.hi.u-tokyo.ac.jp; the built-in browser on Adam's Mac can. Direct calls to the site's search API return 403, so only the normal search UI, at human pace. Terms (faq/db.html): academic use only; no modification/redistribution of search results without permission; cite the DB. => raw hit lists stay in /mnt/project-files/terms/shiryo (gitignored); only derived counts go to git.
+- Claude: DB text uses partly modern glyphs (e.g. 読経, not 讀經) → B terms must be searched in the DB's own forms; glyph-variant comparisons only within NDL pool.
+- Claude: kokiroku denominators per 25 yr collected (terms/shiryo/denominators_kokiroku.json). Very uneven (1000–1024: 34 days; 1100–1124: 8,922).
+- 2026-12-08 Adam: goal is NOT proving smallpox; goal = what the sources say about epidemics vs independent climate + an epidemic series with original terms and source attribution (for philological critique and term history). LLM context step = tagging, with a Japanologist collaborator.
+
+## 2026-12-08 — B: diary yearly counts saved
+- terms/shiryo/kokiroku_yearly_counts.json: per-western-year counts of diary day-records for 24 terms (derived counts only; raw hits not kept, per DB terms).
+- Era→year conversion done with an era-start table 889–1492; post-1470 eras skipped; table for 1260–1467 to be validated against compiler pairs.
+- 時行 flagged as frequently non-disease; not used as a disease series without KWIC check.
