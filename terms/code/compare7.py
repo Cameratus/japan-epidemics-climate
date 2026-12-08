@@ -19,7 +19,14 @@ def era_year(s):
 O=[json.loads(l) for l in open(P+'step4/ogashima_eki_entries.jsonl')]
 Oy={(era_year(o['era_verbatim']) or o['ce_from_koki']) for o in O}-{None}
 F=[json.loads(l) for l in open(P+'step4/fujikawa_ekibyo_rows.jsonl')]
-Fy={r['ce'] for r in F if r['ce']}
+ERA_RE='|'.join(e for e,_ in ERAS)
+def era_any(s):
+    ms=list(re.finditer('('+ERA_RE+')([元一二三四五六七八九十廿卅]+)年',s or ''))
+    if not ms: return None
+    m=ms[-1]
+    for e,y in ERAS:
+        if re.fullmatch(e,m.group(1)): return y+kan2int(m.group(2))-1
+Fy={(era_any(r['era_verbatim']) or r['ce']) for r in F} - {None}  # era text over OCR'd CE (fixes 1217->1227, 1353->1362)
 print('max years: ogashima',max(Oy),'fujikawa',max(Fy))
 res={'per_century':{}}
 for c0 in range(700,1500,100):

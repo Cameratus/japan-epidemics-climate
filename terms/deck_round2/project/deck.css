@@ -32,3 +32,7 @@ table.t td{padding:7px 12px;border-bottom:1px solid #D9D4C7;vertical-align:top}
 .tag{color:#B5533C;font-weight:600}
 ul.b{margin:0;padding-left:34px} ul.b li{font-size:28px;margin-bottom:12px}
 .dark ul.b li{color:#D9E2E8}
+
+.legend{display:flex;flex-wrap:wrap;gap:30px;font-size:24px;margin:4px 0 12px 0;color:#2E3B4E}
+.cap{font-size:24px;color:#2E3B4E;margin-top:14px}
+.warn{color:#B5533C;font-weight:600}

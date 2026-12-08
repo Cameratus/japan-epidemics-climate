@@ -6,16 +6,16 @@ import json,re,sys,collections,csv
 P='/mnt/project-files/terms/'
 SRC={'991092':'続日本紀','991093':'日本後紀/続日本後紀/文徳実録','991094':'日本三代実録','991095b':'日本紀略',
  '991104':'百錬抄','991096':'扶桑略記','991098':'本朝世紀','991111':'吾妻鏡','991112':'吾妻鏡',
- '991108':'続史愚抄','991109':'続史愚抄','991113':'後鑑','991114':'後鑑'}
+ '991108':'続史愚抄','991109':'続史愚抄','991113':'後鑑','991114':'後鑑','950692':'類聚国史'}
 ROM={'続日本紀':'Shoku Nihongi','日本後紀/続日本後紀/文徳実録':'Nihon kōki / Shoku Nihon kōki / Montoku jitsuroku',
  '日本三代実録':'Nihon sandai jitsuroku','日本紀略':'Nihon kiryaku','百錬抄':'Hyakurenshō','扶桑略記':'Fusō ryakki',
- '本朝世紀':'Honchō seiki','吾妻鏡':'Azuma kagami','続史愚抄':'Zokushigushō','後鑑':'Nochikagami'}
+ '本朝世紀':'Honchō seiki','吾妻鏡':'Azuma kagami','続史愚抄':'Zokushigushō','後鑑':'Nochikagami','類聚国史':'Ruijū kokushi (bk 173 疾疫)'}
 SPINE2=[('991092',698,791),('991093',792,857),('991094',858,887),('991095b',888,1036),('991104',1037,1259),
         ('991108',1260,1381),('991109',1382,1467)]
 RANGE={'991092':(698,791),'991093':(792,857),'991094':(858,887),'991095b':(888,1036),'991104':(968,1259),
  '991096':(727,1094),'991098':(931,1153),'991111':(1180,1227),'991112':(1228,1266),'991108':(1259,1381),
- '991109':(1382,1467),'991113':(1333,1394),'991114':(1394,1467)}
-SEED=[ # seed list v0.2 = v0.1 + terms found by radical-n-gram discovery in post-1036 volumes (2026-12-08)
+ '991109':(1382,1467),'991113':(1333,1394),'991114':(1394,1467),'950692':(698,892)}
+SEED=[ # seed list v0.3 (v0.2 + kana + 頓死/暴死) = v0.1 + terms found by radical-n-gram discovery in post-1036 volumes (2026-12-08)
 ("疫","pestilence"),("疫癘","pestilence"),("疾疫","pestilence"),("疫疾","pestilence"),("疫病","pestilence"),
 ("疫氣","pestilence"),("疫瘡","pestilence"),("飢疫","pestilence"),("疫饑","pestilence"),("癘","pestilence"),("疫神","pestilence"),
 ("疫死","pestilence"),("天下病","pestilence"),("世間病","pestilence"),("病事","pestilence"),("病流行","pestilence"),("三日病","pestilence"),
@@ -24,17 +24,21 @@ SEED=[ # seed list v0.2 = v0.1 + terms found by radical-n-gram discovery in post
 ("疹","eruptive"),("麻疹","eruptive"),
 ("咳","respiratory"),("咳病","respiratory"),("咳逆","respiratory"),("咳嗽","respiratory"),("咳逆病","respiratory"),("咳疫","respiratory"),
 ("痢","bowel"),("痢病","bowel"),("赤痢","bowel"),("霍亂","bowel"),("瘧","fever"),("瘧病","fever"),("時氣","fever"),("天行","fever"),
-("頓病","sudden"),
+("頓病","sudden"),("死者多","mortality"),("死者衆","mortality"),("死者甚衆","mortality"),("頓死者","mortality"),("死骸滿路","mortality"),("死亡不少","mortality"),
+# kana words (v0.3, 2026-12-08): vernacular names, both scripts; never normalized
+("もがさ","eruptive"),("モガサ","eruptive"),("あかもがさ","eruptive"),("アカモガサ","eruptive"),("いもがさ","eruptive"),("イモガサ","eruptive"),
+("はしか","eruptive"),("ハシカ","eruptive"),("しはぶき","respiratory"),("シハブキ","respiratory"),("しわぶき","respiratory"),
+("えやみ","pestilence"),("エヤミ","pestilence"),("ゑやみ","pestilence"),("わらはやみ","fever"),("ワラハヤミ","fever"),
 ("病","generic"),("疾","generic"),("疾病","generic"),("患","generic"),("痾","generic"),("不豫","generic"),("不予","generic"),
 ("夭","death"),("死","death"),("夭死","death"),("死亡","death"),("多死","death"),("病死","death"),
 ("醫藥","response"),("給藥","response"),("賑給","response"),("大祓","response"),("讀經","response"),("奉幣","response"),
 ("飢","famine"),("饑","famine"),("地震","earthquake"),("地動","earthquake")]
-G=dict(SEED); DIS={'pestilence','eruptive','respiratory','bowel','fever','sudden'}
+G=dict(SEED); DIS={'pestilence','eruptive','respiratory','bowel','fever','sudden','mortality'}
 CUES={'forecast':r'天行|三合|陰陽寮|當有|可有|應愼|預|口舌',
  'ritual':r'祭|讀經|轉讀|轉經|奉幣|班幣|頒幣|大祓|祈|修|鎭|謝|御讀經|仁王',
  'welfare':r'鰥寡|惸獨|煢獨|不能自存|高年',
  'personal':r'薨|卒|不豫|寢疾|御病|御瘡|御疱|御惱|病而|稱病|依病|病惱|患.{0,2}[之而]',
- 'event':r'(國|諸國|京師|京|天下|世間|百姓|人民|民|府|管內|洛中|諸人).{0,12}(疫|瘡|咳|痢|疹|病)|(疫|瘡|咳逆|咳病|痢|疹|病).{0,10}(給藥|醫藥|賑給|賑恤|療之|救之|死|流行|流布|大發|時行|發|行)'}
+ 'event':r'(國|諸國|京師|京|天下|世間|百姓|人民|民|府|管內|洛中|諸人).{0,12}(疫|瘡|咳|痢|疹|病|もがさ|モガサ|しはぶき)|(疫|瘡|咳逆|咳病|痢|疹|病).{0,10}(給藥|醫藥|賑給|賑恤|療之|救之|死|流行|流布|大發|時行|發|行)|死者多|死者衆|死者甚衆|頓死者|死骸滿路|死亡不少'}
 def load(pid):
     a,b=RANGE[pid]
     for l in open(P+f'step2/entries_{pid}.jsonl'):

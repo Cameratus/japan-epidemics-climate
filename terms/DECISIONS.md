@@ -39,3 +39,11 @@
 ## 2026-12-08 — deliverables round 2
 - Terminology analysis: terms/TERMINOLOGY.md (kanji, timeline, genre, false positives, open questions; confidence [S]/[L]/[H]). Claude Docs dropped at Adam's request (permission prompts).
 - Deck (23 slides, all commentary on slides): https://claude.ai/artifact/U6MrahnfPzyQrfD8UTRhjR ; source files in terms/deck_round2/.
+
+## 2026-12-08 (later) — DB improvements + per-term climate (Adam: "Please do")
+- Added Ruijū kokushi bk 173 疾疫 (PID 950692 fr 546–554), own parser code/ruiju.py (topical work; fuzzy era match for OCR). 122 entries 702–872.
+- Seed v0.3: kana words (もがさ/モガサ, あかもがさ, しはぶき, えやみ, わらはやみ, はしか…; only 7 hits: ハシカ 6, モガサ 1) and mass-mortality phrases (死者多, 死者衆, 頓死者, 死骸滿路, 死亡不少) as 'mortality' group counted as events.
+- Fusō ryakki extended to fr 433 (to 1094). Fujikawa years: era text preferred over OCR'd CE (fixes 1217→1227, 1353→1362).
+- Remaining compiler-only gaps: era-change chronologies (一代要記, 皇年代記) not in pool; Chūyūki diary misses to recheck; Fusō 1044 OCR garbled (孩歿殊蹙 = 疾疫殊盛).
+- Per-term climate (code/climate_terms.py → step7/climate_terms.json): 12 terms × 6 tests = 72; 4 at p<0.05 (≈ chance), 2 survive BH-FDR (瘡 and 赤斑瘡 vs 31-y δ18O, r≈−0.4/−0.5) but vanish after linear detrending (r −0.01/−0.04): shared long-term trend, not a climate effect.
+- Deck v2 with SVG figures (code/make_figs.py, make_figs2.py, svg.py); PNG copies in terms/figs/.
