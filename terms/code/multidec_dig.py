@@ -1,6 +1,6 @@
 """Dig into the multidecadal picture (Adam 2026-12-08, slide 'multidec'). v0.1
 (1) rolling 151-y correlation of 31-y epidemic share (sources_union_v0.3) with δ18O lp31 and Wang temp,
-    local significance from phase-randomised surrogates of the epidemic share;
+    local significance from phase-randomised surrogates of the epidemic share; (4) v0.2 adds rate per 100 entries;
 (2) 800-1100 window: r, lag scan, and the same for documentation density (entries/yr, 31-y mean) as artifact check;
 (3) partial r (epidemic share | density)."""
 import json,numpy as np
@@ -46,3 +46,17 @@ json.dump({'share':sh.tolist(),'density':dn.tolist(),'years':Y.tolist(),**out},o
 for row in out['rolling'][::3]: print(row)
 print({k:(round(v,3) if isinstance(v,float) else v) for k,v in out['w800_1100'].items()})
 print(out['w1350_1467'])
+
+# (4) v0.2: rate = epidemic years per 100 chronicle entries, 31-y window (Adam 2026-12-08)
+ent=np.array([dens[y] for y in Y],float)
+rate=np.array([100*ev[max(0,i-15):i+16].sum()/max(ent[max(0,i-15):i+16].sum(),1) for i in range(len(Y))])
+lr=np.log(rate+0.01)
+S2=[surr(lr) for _ in range(500)]
+res4={}
+for a,b in ((800,1100),(700,1467)):
+    mm=(Y>=a)&(Y<=b); rr=r(lr[mm],lp[mm]); rt=r(lr[mm],wang[mm])
+    res4[f'{a}_{b}']={'r_rate_d18O':rr,'p_d18O':float(np.mean([abs(r(s[mm],lp[mm]))>=abs(rr) for s in S2])),
+                      'r_rate_temp':rt,'p_temp':float(np.mean([abs(r(s[mm],wang[mm]))>=abs(rt) for s in S2])) if rt==rt else None}
+J=json.load(open(P+'step9/multidec_dig.json')); J['rate_per100']=rate.tolist(); J['rate_tests']=res4
+json.dump(J,open(P+'step9/multidec_dig.json','w'),default=float)
+print('rate tests',res4)
