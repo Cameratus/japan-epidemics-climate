@@ -19,7 +19,7 @@
    - the date as the source gives it.
 
    We then compare the record with independent climate proxies. The goal is **not** to prove that a given disease (for example smallpox) was present.
-2. **The standard modern catalogues are not neutral.** Fujikawa Yū (1912) and Ogashima Hatasu (1894) mostly copy each other in the early period: 61 of 64 years are shared in 698–887. Between them they miss 24 years with collective outbreak reports that the chronicles do contain. They also hold at least one doublet (699 = 703). Any database built on them inherits these problems; Hamano 2004 is one such database. **[S]**
+2. **The standard modern catalogues are not neutral** (confirmed independently by Fujiki's 2007 disaster chronology, see §5). Fujikawa Yū (1912) and Ogashima Hatasu (1894) mostly copy each other in the early period: 61 of 64 years are shared in 698–887. Between them they miss 24 years with collective outbreak reports that the chronicles do contain. They also hold at least one doublet (699 = 703). Any database built on them inherits these problems; Hamano 2004 is one such database. **[S]**
 3. **Vocabulary follows genre more than disease.** Court chronicles say *eki* 疫, "pestilence". Diaries talk about cough, flux, fever and named sore-diseases. The way the state responded also changes: medicine in the 8th century, relief in the 8th–9th, sutra-reading and rites from the 10th. Spelling shifts are real but small, for example 皰瘡 → 疱瘡 (same reading *hōsō*, different radical). **[S]**
 4. **There is no robust climate signal.** We tested Nakatsuka 2020 central-Japan tree-ring δ18O (summer humidity) and Wang 2018 East Asian temperature against several series. Annual, wet/dry-extreme and multidecadal tests are all null, or are artifacts of trend or documentation.
    - The series tested: chronicle-based, diary-based, LLM-tagged, severity-graded, and per-term.
@@ -220,7 +220,14 @@
 
 ## 5. Existing work inside Japan (survey, 2026-12-08)
 
-- **藤木久志編『日本中世気象災害史年表稿』** (Fujiki Hisashi, *Draft chronology of meteorological disasters in medieval Japan*, 2007). A record-level table from 901 into the 16th c. Each row has era date, region, text, original source and edition, and epidemic records sit beside weather and famine. **It is the closest equivalent to our database.** A PDF is on the Shiryōhensanjo site; compare it year by year.
+- **藤木久志編『日本中世気象災害史年表稿』** (Fujiki Hisashi, *Draft chronology of meteorological disasters in medieval Japan*, 2007). A record-level table from 901 into the 16th c. Each row has era date, region, text, original source and edition, and epidemic records sit beside weather and famine. **It is the closest equivalent to our database.** A PDF is on the Shiryōhensanjo site.
+- **We compared it with our series** (terms/fujiki/FUJIKI_COMPARISON.md) [S]:
+  - We parsed 13,578 rows (901–1650): 1,058 epidemic rows in 247 years to 1467.
+  - Year overlap (Jaccard) with our chronicles + diaries is 0.48; with our era chronologies and five dating fixes it is 0.52.
+  - Fujiki and our sources do **not** thin out in the 12th–14th c.; Ogashima nearly vanishes there and Fujikawa stays low. The medieval "decline" in the standard catalogues is the compilers' doing.
+  - Caveats: about 13% of Fujiki rows are modern Japanese paraphrases, not source wording, and it includes individual illnesses.
+  - Sources we have not used: Nichiren's letters, regional chronicles, more diaries.
+  - We checked five years Fujiki has and we lacked (957, 961, 1044, 1132, 1225). All five are in texts we hold. Causes: one LLM tag error (957: famine-and-pestilence read as a princess's death) and four dating shifts of 1–2 years (Fusō ryakki, Hyakurenshō, Azuma kagami), which also create spurious neighbouring years (960, 1042, 1130–31, 1224). Of our 69 years absent from Fujiki, 29 lie within 2 years of an unmatched Fujiki year: **dating at ±1–2 years is the main remaining error in our series** [H, from five cases].
 - **Hamano Kiyoshi 2004**: a database of Fujikawa and Ogashima (480 records). It inherits the compiler biases above.
 - **Hattori Toshirō** (1955–71): period volumes with epidemic tables; on-site only at NDL.
 - **Honjō Fusako**: 8th–9th c. epidemic sources and vocabulary (KAKEN 21K13100).

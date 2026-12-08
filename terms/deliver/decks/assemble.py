@@ -15,7 +15,7 @@ def cover(eb,title,lead): return S('cover',f'<p class="eyebrow">{eb}</p>\n<h1>{t
 def sec(id,eb,title): return S(id,f'<p class="eyebrow">{eb}</p><h1>{title}</h1>','accent')
 TLDR=S('tldr','<p class="eyebrow">TL;DR</p><h2>Five results of the pilot</h2>'+cols(
  card('1 · A source-faithful series','Every passage with an illness word in 14 chronicle volumes and court diaries, 698–1467, with verbatim terms, source, frame and record type. No modern disease labels.'),
- card('2 · Compilers are not neutral','Fujikawa (1912) and Ogashima (1894) share 61 of 64 early years, miss 24 years with outbreak reports, and label diseases by diagnosis.'))+cols(
+ card('2 · Compilers are not neutral','Fujikawa (1912) and Ogashima (1894) share 61 of 64 early years, miss 24 years with outbreak reports, label diseases by diagnosis, and thin out after 1100. Fujiki’s 2007 chronology confirms the thinning is theirs.'))+cols(
  card('3 · Words follow genre','Chronicles say “pestilence”, diaries say cough, flux and fever. Fewer than half of the passages with an illness word report an outbreak.'),
  card('4 · No climate signal','Chronicles, diaries alone, outbreaks only, severe years, single terms: null against Nakatsuka δ18O. The famine control fails too.'),
  card('5 · Documentation drives patterns','The “boom” around 1100 and shorter gaps between pox epidemics come from the diaries’ coverage, not from disease.'),mt=24))
@@ -77,21 +77,21 @@ def write(name,title,order,slides,sections):
     for k in order:
         for m in re.findall(r'<svg.*?</svg>',slides[k],re.S): xml.dom.minidom.parseString(m)
     print(name,len(order))
-ALL={**NEW,'tldr':TLDR,'method':METHOD,'genres':GENRES,'calendar':CALENDAR,'ai':AI,'questions_k':QUEST_K,'next_y':NEXT_Y,'next_t':NEXT_T,'close':CLOSE_K}
+ALL={**NEW,'fujiki':open('/home/user/pkg/fujiki.html').read(),'tldr':TLDR,'method':METHOD,'genres':GENRES,'calendar':CALENDAR,'ai':AI,'questions_k':QUEST_K,'next_y':NEXT_Y,'next_t':NEXT_T,'close':CLOSE_K}
 def get(k): return ALL[k] if k in ALL else src(k)
 # Yoichi
-yo=['cover','tldr','s-a','pool','dating','terms','types','series','fujikawa','compare','gaps','erachron','misses','s-b','radical','timeline','sores','other','genre','traps','s-c','nakatsuka','barcode','results','trend','multidec','dig','kinds','llm','diary','meaning2','s-d','smallpox','recur','season','dhother','landscape','next_y']
+yo=['cover','tldr','s-a','pool','dating','terms','types','series','fujikawa','compare','fujiki','gaps','erachron','misses','s-b','radical','timeline','sores','other','genre','traps','s-c','nakatsuka','barcode','results','trend','multidec','dig','kinds','llm','diary','meaning2','s-d','smallpox','recur','season','dhother','landscape','next_y']
 ys={k:get(k) for k in yo if k!='s-d'}
 ys['cover']=cover('Japanese epidemics and climate · pilot · December 2026','What medieval Japanese sources say about epidemics, 698–1467','Source terms with attribution, how the vocabulary changes, what independent climate records show, and what the data can and cannot say about disease history. Adam Izdebski (HumEco, UMK Toruń), with Claude.')
 ys['s-d']=sec('s-d','Part D','Disease history: what the data can say')
 write('yoichi','Medieval Japanese epidemic records and climate, 698–1467 (pilot)',yo,ys,{'a':{'description':'Overview','start':'cover'},'b':{'description':'Building the series; sources vs compilers','start':'s-a'},'c':{'description':'The words for epidemics','start':'s-b'},'d':{'description':'Epidemics and climate','start':'s-c'},'e':{'description':'Disease history and next steps','start':'s-d'}})
 # Tim & Martin
-tm=['cover','tldr','genres','method','compare','fujikawa','genre','results','dig','diary','meaning2','smallpox','recur','dhother','landscape','next_t']
+tm=['cover','tldr','genres','method','compare','fujiki','fujikawa','genre','results','dig','diary','meaning2','smallpox','recur','dhother','landscape','next_t']
 ts={k:get(k) for k in tm}
 ts['cover']=cover('Japanese epidemics and climate · pilot · December 2026','Epidemics in medieval Japanese sources, 698–1467: results and method','What a source-faithful, disease-neutral reading of Japanese chronicles and diaries shows, how it compares with the standard catalogues, and why climate tests come out null. Adam Izdebski (HumEco, UMK Toruń), with Claude.')
 write('tm','Epidemics in medieval Japanese sources: results and method',tm,ts,{'a':{'description':'Results and method','start':'cover'}})
 # Kuba
-ku=['cover','tldr','genres','calendar','radical','sores','method','dating','llm','ai','compare','genre','dig','diary','recur','questions_k','close']
+ku=['cover','tldr','genres','calendar','radical','sores','method','dating','llm','ai','compare','fujiki','genre','dig','diary','recur','questions_k','close']
 ks={k:get(k) for k in ku}
 ks['cover']=cover('Japanese epidemics and climate · pilot · December 2026','Reading medieval Japanese epidemic records with rules and an LLM','For a reader who knows AI and philology but not Japan: the sources, the pipeline, what the model did, and what went wrong. Adam Izdebski (HumEco, UMK Toruń), with Claude.')
 write('kuba','Reading medieval Japanese epidemic records with rules and an LLM',ku,ks,{'a':{'description':'Sources, pipeline, results','start':'cover'}})
