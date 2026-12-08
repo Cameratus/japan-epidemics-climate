@@ -60,3 +60,11 @@
 - Deck: meanings now inside figures (slides 15/18 per Adam); new slides 13 'erachron', 14 'misses'.
 - Not yet: 帝王編年記, 栄花物語 (kana), late local chronicles (年代記抄節, 南方紀傳, 大乘院年代記, 立川寺年代記), Chūyūki/Entairyaku diary recheck.
 - OpenRouter key missing after container restart: LLM tagging waits for re-upload.
+
+## 2026-12-08 — multidecadal dig + first LLM reading pass
+- Slide 25 follow-up (code/multidec_dig.py, step9/): 800–1100 anti-phase epidemics vs δ18O r=−0.24 (phase-surrogate p=0.40); epidemics vs documentation density r=+0.61; partial r given density +0.07 -> mostly documentation. Kinds per 50 y (code/epi_kinds.py v0.2): famine+epidemic entries 750–899 and after 1400.
+- Diary denominators (shiryo/denominators_kokiroku.json) judged unusable (1000–1024 = 34 day-records); must be re-collected per year before any diary-only test.
+- LLM tagging: Claude Haiku 5.5 via OpenRouter, prompt prompts/JP-EPI-TAG_v0.1.md, code/tag_llm.py (run A T=0, run B T=0.7, max_tokens 2500 after 21% truncation at 900), code/tag_merge.py keeps fields where A=B.
+  1,072 passages; kind agreement 94%, grounded 98.5%; cost 1.33 USD (ledger 9.525 -> 10.854).
+- Series v0.4 (code/series10.py): llm_outbreak 203 years, llm_severe 130, union_v0.4 283. Climate (code/climate10.py -> step10/climate10.json): all null.
+- Reading table: step10/tagged_passages_v0.1.csv (passage, agreed kind, verbatim evidence, model gloss).

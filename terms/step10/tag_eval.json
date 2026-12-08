@@ -1,0 +1,67 @@
+{
+ "n": 1072,
+ "parse_A": 1071,
+ "parse_B": 1072,
+ "grounded_A": 1056,
+ "grounded_B": 1065,
+ "agree": {
+  "kind": 1008,
+  "refers_to_year_offset": 949,
+  "extent": 1004,
+  "deaths": 1056,
+  "severity": 972
+ },
+ "kind_counts": {
+  "outbreak_now": 402,
+  "personal_illness": 216,
+  "outbreak_retrospective": 60,
+  "rite_or_prayer": 133,
+  "not_disease": 49,
+  "forecast_or_divination": 98,
+  "null": 64,
+  "unclear": 17,
+  "era_change_reason": 33
+ },
+ "kind_A_vs_B_confusion": [
+  [
+   "outbreak_now|rite_or_prayer",
+   9
+  ],
+  [
+   "outbreak_retrospective|outbreak_now",
+   9
+  ],
+  [
+   "outbreak_now|outbreak_retrospective",
+   6
+  ],
+  [
+   "rite_or_prayer|outbreak_now",
+   6
+  ],
+  [
+   "unclear|not_disease",
+   4
+  ],
+  [
+   "unclear|outbreak_now",
+   3
+  ],
+  [
+   "outbreak_now|forecast_or_divination",
+   3
+  ],
+  [
+   "not_disease|unclear",
+   2
+  ],
+  [
+   "rite_or_prayer|outbreak_retrospective",
+   2
+  ],
+  [
+   "unclear|personal_illness",
+   2
+  ]
+ ]
+}
