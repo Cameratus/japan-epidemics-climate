@@ -6,15 +6,15 @@ import json,re,sys,collections,csv
 P='/mnt/project-files/terms/'
 SRC={'991092':'続日本紀','991093':'日本後紀/続日本後紀/文徳実録','991094':'日本三代実録','991095b':'日本紀略',
  '991104':'百錬抄','991096':'扶桑略記','991098':'本朝世紀','991111':'吾妻鏡','991112':'吾妻鏡',
- '991108':'続史愚抄','991109':'続史愚抄','991113':'後鑑','991114':'後鑑','950692':'類聚国史'}
+ '991108':'続史愚抄','991109':'続史愚抄','991113':'後鑑','991114':'後鑑','950692':'類聚国史','991096i':'日本逸史'}
 ROM={'続日本紀':'Shoku Nihongi','日本後紀/続日本後紀/文徳実録':'Nihon kōki / Shoku Nihon kōki / Montoku jitsuroku',
  '日本三代実録':'Nihon sandai jitsuroku','日本紀略':'Nihon kiryaku','百錬抄':'Hyakurenshō','扶桑略記':'Fusō ryakki',
- '本朝世紀':'Honchō seiki','吾妻鏡':'Azuma kagami','続史愚抄':'Zokushigushō','後鑑':'Nochikagami','類聚国史':'Ruijū kokushi (bk 173 疾疫)'}
+ '本朝世紀':'Honchō seiki','吾妻鏡':'Azuma kagami','続史愚抄':'Zokushigushō','後鑑':'Nochikagami','類聚国史':'Ruijū kokushi (bk 173 疾疫)','日本逸史':'Nihon isshi (Edo reconstruction of Nihon kōki)'}
 SPINE2=[('991092',698,791),('991093',792,857),('991094',858,887),('991095b',888,1036),('991104',1037,1259),
         ('991108',1260,1381),('991109',1382,1467)]
 RANGE={'991092':(698,791),'991093':(792,857),'991094':(858,887),'991095b':(888,1036),'991104':(968,1259),
  '991096':(727,1094),'991098':(931,1153),'991111':(1180,1227),'991112':(1228,1266),'991108':(1259,1381),
- '991109':(1382,1467),'991113':(1333,1394),'991114':(1394,1467),'950692':(698,892)}
+ '991109':(1382,1467),'991113':(1333,1394),'991114':(1394,1467),'950692':(698,892),'991096i':(792,833)}
 SEED=[ # seed list v0.3 (v0.2 + kana + 頓死/暴死) = v0.1 + terms found by radical-n-gram discovery in post-1036 volumes (2026-12-08)
 ("疫","pestilence"),("疫癘","pestilence"),("疾疫","pestilence"),("疫疾","pestilence"),("疫病","pestilence"),
 ("疫氣","pestilence"),("疫瘡","pestilence"),("飢疫","pestilence"),("疫饑","pestilence"),("癘","pestilence"),("疫神","pestilence"),
@@ -73,9 +73,9 @@ with open(P+'step7/epidemic_series_v0.2.csv','w',newline='') as fo:
         'in_spine','disease_terms','groups','record_tags','kwic_excerpt','ndl_url'])
     for h in hits:
         if not h['disease_terms']: continue
-        w.writerow([h['year'],h['year_hi'],h['year_sure'],h['dating'],h['source'],h['source_rom'],h['pid'].rstrip('b'),h['frame'],
+        w.writerow([h['year'],h['year_hi'],h['year_sure'],h['dating'],h['source'],h['source_rom'],h['pid'].rstrip('bi'),h['frame'],
           h['eid'],h['spine'],'|'.join(h['disease_terms']),'|'.join(sorted({G[t] for t in h['disease_terms']})),
-          '|'.join(h['record_tags']),' / '.join(h['kwic']),f"https://dl.ndl.go.jp/pid/{h['pid'].rstrip('b')}/1/{h['frame']}"])
+          '|'.join(h['record_tags']),' / '.join(h['kwic']),f"https://dl.ndl.go.jp/pid/{h['pid'].rstrip('bi')}/1/{h['frame']}"])
 # counts per source x 25-y bin
 def b(y): return y//25*25
 srcs=['SPINE']+sorted(set(SRC.values()),key=lambda s:min(RANGE[p][0] for p in SRC if SRC[p]==s))
