@@ -86,3 +86,6 @@
 - 17 -> 10 slides, one idea per slide; removed p-values, Jaccard, proxy names, chronicle titles ("annals"), kanji only with meanings.
 - Simplified figures (4-category kinds %, 3-row recurrence). Fixed overclaiming title ("Most mentions are not outbreak reports" -> "Many mentions...").
 - Published to artifact LeUneoz1kLnDMCLWAdjK9f; sources terms/deliver/decks/tm (tm2.py, tm2figs.py).
+
+## 2026-12-08 — Smallpox block for Tim+Martin (Adam's request)
+- Six slides replace the single smallpox slide: vocabulary figure, annal quotes, the 737 order (2), medieval pox list c. 1040, diagnosis (smallpox vs measles vs aDNA). Notes in step13/RUIJU_FUSENSHO_737.md.
