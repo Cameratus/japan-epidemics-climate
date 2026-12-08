@@ -25,3 +25,13 @@
 - terms/shiryo/kokiroku_yearly_counts.json: per-western-year counts of diary day-records for 24 terms (derived counts only; raw hits not kept, per DB terms).
 - Era→year conversion done with an era-start table 889–1492; post-1470 eras skipped; table for 1260–1467 to be validated against compiler pairs.
 - 時行 flagged as frequently non-disease; not used as a disease series without KWIC check.
+
+## 2026-12-08 — A: post-1036 NDL chronicles + step 7
+- Segmented and dated 扶桑略記 (991096 fr 284–422), 本朝世紀 (991098 fr 6–499), 吾妻鏡 (991111/991112), 続史愚抄 (991108/991109), 後鑑 (991113/991114) with entries2 v0.2; era table extended to 1492 incl. both courts (explicit era end years 1331–1392).
+- Dating v0.3 (runhead_fix.py): DP year kept if within ±1 of the page running-head year, else running-head year (year_sure=False). DP agreed with running heads (±1) for 99.6% (吾妻鏡 I), 99.8% (続史愚抄 I), 98.9% (後鑑 II), but only 35–40% for 本朝世紀/扶桑略記 (fragmentary texts) -> those rely on running heads.
+- 後鑑 split by day headings too (no ○ separators).
+- Seed list v0.2 adds terms found by radical n-gram discovery: 三日病, 赤班瘡/班瘡 (班 variant of 斑, kept separate), 痢病, 頓病, 病事, 天下病, 世間病, 病流行, 疫死, 疫饑, 病死.
+- Spine v0.2 = v0.1 + 続史愚抄 1260–1467 (Edo-period compilation from court records: secondary for that period!). Other volumes are parallel sources.
+- Output step7/epidemic_series_v0.2.csv = per-hit table (year, source, PID, frame, terms, tags, KWIC). ndl_url column follows the dl.ndl.go.jp/pid/<PID>/1/<frame> pattern; NOT verified from the container (domain blocked).
+- Second climate series: Wang et al. 2018 GRL (doi 10.1029/2018GL080725), East Asia Apr–Sep temperature, multidecadal, NOAA eastasia2018temp.txt.
+- climate7: all tests null (annual, wet/dry extremes, multidecadal), controls also null. Earlier 698–1259 rate result (ρ≈+0.13) does not replicate on binary event years 700–1467.

@@ -1,0 +1,271 @@
+{
+ "chron_event": {
+  "n_event_years": 203,
+  "T1_lag0": {
+   "diff_permil": -0.009,
+   "p": 0.8642
+  },
+  "T1_lag-1": {
+   "diff_permil": -0.035,
+   "p": 0.5285
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.442,
+   "p_event_other": 0.42,
+   "n_extreme": 77,
+   "p": 0.7267
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.429,
+   "p_event_other": 0.421,
+   "n_extreme": 77,
+   "p": 0.9054
+  },
+  "T3_d18O_lp31": {
+   "r": 0.069,
+   "p_circular": 0.8305,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": -0.337,
+   "p_circular": 0.2605,
+   "years": 618
+  }
+ },
+ "diary_epi": {
+  "n_event_years": 107,
+  "T1_lag0": {
+   "diff_permil": -0.044,
+   "p": 0.5375
+  },
+  "T1_lag-1": {
+   "diff_permil": -0.058,
+   "p": 0.4071
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.221,
+   "p_event_other": 0.208,
+   "n_extreme": 77,
+   "p": 0.8728
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.234,
+   "p_event_other": 0.207,
+   "n_extreme": 77,
+   "p": 0.6985
+  },
+  "T3_d18O_lp31": {
+   "r": -0.121,
+   "p_circular": 0.7874,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": 0.167,
+   "p_circular": 0.3587,
+   "years": 618
+  }
+ },
+ "chron_eruptive": {
+  "n_event_years": 47,
+  "T1_lag0": {
+   "diff_permil": -0.015,
+   "p": 0.892
+  },
+  "T1_lag-1": {
+   "diff_permil": -0.079,
+   "p": 0.4763
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.117,
+   "p_event_other": 0.11,
+   "n_extreme": 77,
+   "p": 1.0
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.13,
+   "p_event_other": 0.109,
+   "n_extreme": 77,
+   "p": 0.7255
+  },
+  "T3_d18O_lp31": {
+   "r": -0.138,
+   "p_circular": 0.3729,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": -0.022,
+   "p_circular": 0.9178,
+   "years": 618
+  }
+ },
+ "chron_respiratory": {
+  "n_event_years": 17,
+  "T1_lag0": {
+   "diff_permil": -0.217,
+   "p": 0.2214
+  },
+  "T1_lag-1": {
+   "diff_permil": -0.124,
+   "p": 0.4955
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.039,
+   "p_event_other": 0.042,
+   "n_extreme": 77,
+   "p": 1.0
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.013,
+   "p_event_other": 0.045,
+   "n_extreme": 77,
+   "p": 0.2074
+  },
+  "T3_d18O_lp31": {
+   "r": 0.056,
+   "p_circular": 0.4561,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": -0.12,
+   "p_circular": 0.4589,
+   "years": 618
+  }
+ },
+ "compilers": {
+  "n_event_years": 217,
+  "T1_lag0": {
+   "diff_permil": -0.07,
+   "p": 0.2286
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.063,
+   "p": 0.2853
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.481,
+   "p_event_other": 0.452,
+   "n_extreme": 77,
+   "p": 0.6431
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.481,
+   "p_event_other": 0.452,
+   "n_extreme": 77,
+   "p": 0.6887
+  },
+  "T3_d18O_lp31": {
+   "r": 0.182,
+   "p_circular": 0.6795,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": -0.189,
+   "p_circular": 0.3607,
+   "years": 618
+  }
+ },
+ "famine_ctrl+": {
+  "n_event_years": 200,
+  "T1_lag0": {
+   "diff_permil": 0.016,
+   "p": 0.7584
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.085,
+   "p": 0.1206
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.377,
+   "p_event_other": 0.394,
+   "n_extreme": 77,
+   "p": 0.7686
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.429,
+   "p_event_other": 0.388,
+   "n_extreme": 77,
+   "p": 0.4691
+  },
+  "T3_d18O_lp31": {
+   "r": 0.116,
+   "p_circular": 0.8752,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": -0.22,
+   "p_circular": 0.5471,
+   "years": 618
+  }
+ },
+ "earthquake_ctrl-": {
+  "n_event_years": 365,
+  "T1_lag0": {
+   "diff_permil": 0.018,
+   "p": 0.7131
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.039,
+   "p": 0.4103
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.701,
+   "p_event_other": 0.653,
+   "n_extreme": 77,
+   "p": 0.3961
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.714,
+   "p_event_other": 0.651,
+   "n_extreme": 77,
+   "p": 0.3159
+  },
+  "T3_d18O_lp31": {
+   "r": -0.186,
+   "p_circular": 0.1094,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": -0.071,
+   "p_circular": 0.7615,
+   "years": 618
+  }
+ },
+ "sources_union": {
+  "n_event_years": 272,
+  "T1_lag0": {
+   "diff_permil": 0.005,
+   "p": 0.9268
+  },
+  "T1_lag-1": {
+   "diff_permil": -0.041,
+   "p": 0.4413
+  },
+  "T2_wet": {
+   "p_event_after_extreme": 0.584,
+   "p_event_other": 0.525,
+   "n_extreme": 77,
+   "p": 0.3523
+  },
+  "T2_dry": {
+   "p_event_after_extreme": 0.584,
+   "p_event_other": 0.525,
+   "n_extreme": 77,
+   "p": 0.3987
+  },
+  "T3_d18O_lp31": {
+   "r": -0.0,
+   "p_circular": 0.9954,
+   "years": 768
+  },
+  "T3_WangTemp": {
+   "r": -0.091,
+   "p_circular": 0.6293,
+   "years": 618
+  }
+ },
+ "_meta": {
+  "q10_hp31": -0.891,
+  "q90_hp31": 0.896,
+  "doc": "Step 7 climate experiments (exploratory, model-free), 700-1467.\nEvent-year series (binary) from sources (chronicles all NDL volumes; court diaries) and from compilers.\nClimate: Nakatsuka et al. 2020 central-Japan tree-ring cellulose d18O (NOAA 28832): hp31 = annual minus 31-y mean;\nlp31 = 31-y running mean (multidecadal). Wang et al. 2018 GRL East Asia Apr-Sep temperature (multidecadal, >30 y).\nT1 annual: mean hp31 at lag 0/-1 in event vs other years, null = labels permuted within quarter-centuries.\nT2 extremes: P(event in t or t+1) after wet (hp31 <= 10th pct, low d18O = humid) / dry (>= 90th pct) years vs\n   same-quarter-century baseline; null as T1.\nT3 multidecadal: Pearson r between 31-y running share of event years and lp31 d18O / Wang temp;\n   null = circular shifts of the climate series by >= 60 y (keeps autocorrelation).\nAll p-values uncorrected; ~60 tests -> expect ~3 at p<0.05 by chance."
+ }
+}
