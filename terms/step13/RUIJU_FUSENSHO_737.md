@@ -5,3 +5,8 @@ Source: 類聚符宣抄, 宮内省図書寮 ed. 1930, NDL PID 1215371 (fulltext 
 - Then: 天平9.8 甲寅 edict (Shoku Nihongi quoted) and a 寛仁 (1020) amnesty "頃者疱瘡作灾".
 - Literature: en/ja Wikipedia (天平の疫病大流行) cite it; Kawasaki Akira, Modern Media 66(2) 2020 argues smallpox (Nara names not distinct); measles reading exists (named sources not found yet). Mühlemann et al. 2020 (Viking-age variola, extinct lineages); Düx et al. 2020 (measles origin) cited from memory [L].
 - Deck: Tim+Martin slides pox_words, pox_texts, pox_737a, pox_737b, pox_list, pox_dx.
+
+## Citations verified online (2026-12-08)
+- Mühlemann B, Vinner L, Margaryan A, ... Sikora M (2020). Diverse variola virus (smallpox) strains were widespread in northern Europe in the Viking Age. Science 369(6502): eaaw8977. doi:10.1126/science.aaw8977. 13 individuals, 11 dated c. 600–1050 CE; 4 near-complete genomes; extinct sister clade of modern VARV; VARV MRCA c. 1,700 years ago; distinct gene-inactivation patterns.
+- Düx A, et al. (2020). Measles virus and rinderpest virus divergence dated to the sixth century BCE. Science 368(6497): 1367–1370. doi:10.1126/science.aba9411. Divergence = earliest possible date for measles in humans.
+- Measles reading of 737: Heibonsha 世界大百科事典 (old ed.), entry はしか: 737 赤斑瘡 "その症状からはしかとされる" (via kotobank). Originating scholar not traced; popular essays (note.com, primate.or.jp) cite none. Kawasaki Akira (Modern Media 66(2), 2020) argues smallpox.
