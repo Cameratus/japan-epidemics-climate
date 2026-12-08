@@ -89,3 +89,6 @@
 
 ## 2026-12-08 — Smallpox block for Tim+Martin (Adam's request)
 - Six slides replace the single smallpox slide: vocabulary figure, annal quotes, the 737 order (2), medieval pox list c. 1040, diagnosis (smallpox vs measles vs aDNA). Notes in step13/RUIJU_FUSENSHO_737.md.
+
+## 2026-12-08 — Yoichi/Honjō (insider) deck: smallpox block
+- Adam: insider deck (Yoichi, Honjō) vs outsider deck (Tim+Martin). Added 5 slides after 'smallpox' (verbatim OCR passages, 737 order x2, 皰瘡事 list, hypothesis with verified citations), retitled smallpox slide, 赤班瘡 earliest = 737 in sores table, new question row in next_y. Kuba package left unchanged (already sent). Builder: deliver/decks/yoichi/ypox.py.
