@@ -18,3 +18,4 @@ uploads/
 # python
 __pycache__/
 *.bundle
+terms/shiryo/*_hits*
