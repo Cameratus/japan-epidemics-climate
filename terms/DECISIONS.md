@@ -47,3 +47,16 @@
 - Remaining compiler-only gaps: era-change chronologies (一代要記, 皇年代記) not in pool; Chūyūki diary misses to recheck; Fusō 1044 OCR garbled (孩歿殊蹙 = 疾疫殊盛).
 - Per-term climate (code/climate_terms.py → step7/climate_terms.json): 12 terms × 6 tests = 72; 4 at p<0.05 (≈ chance), 2 survive BH-FDR (瘡 and 赤斑瘡 vs 31-y δ18O, r≈−0.4/−0.5) but vanish after linear detrending (r −0.01/−0.04): shared long-term trend, not a climate effect.
 - Deck v2 with SVG figures (code/make_figs.py, make_figs2.py, svg.py); PNG copies in terms/figs/.
+
+## 2026-12-08 (afternoon Tokyo) — era chronologies and the compiler-only years
+- Added 日本逸史 Nihon isshi (991096 fr 11–232, pid tag 991096i, 792–833) to step7.
+- New source type: era chronologies 一代要記 (改定史籍集覧1, NDL 3431168 fr 165–366), 皇代記 (群書類従2, NDL 1879433 fr 82–112), 皇年代畧記 (same, fr 113–149).
+  Era-change reasons parsed with code/era_change.py v0.2, then **hand-adjudicated** in code/era_chron_v01.py -> step8/era_chron_illness_v0.1.csv (75 records, 35 secure years 901–1379).
+  Kōnendai ryakki is a table; OCR mixes its columns -> several years flagged year_sure=False and excluded from series.
+- Compiler-only years (60 in v0.2) classified by hand: step8/compiler_only_status_v0.1.csv (A recovered 14, B dating 3, C rule tags 9, D retrospective 4, E vocabulary 3, F other sources 20, G diary misses 6, H parse 1).
+  B–E (19) are in texts we hold -> target for the LLM reading pass.
+- Series v0.3 comparison: code/compare8.py -> step8/compare_698_1467_v0.3.json (compiler-only 60 -> 46). Climate: code/climate8.py -> step8/climate8.json.
+  Era-change-for-illness years: same-year δ18O -0.22‰, p=0.07 (one of many tests; not significant). Union v0.3: null.
+- Deck: meanings now inside figures (slides 15/18 per Adam); new slides 13 'erachron', 14 'misses'.
+- Not yet: 帝王編年記, 栄花物語 (kana), late local chronicles (年代記抄節, 南方紀傳, 大乘院年代記, 立川寺年代記), Chūyūki/Entairyaku diary recheck.
+- OpenRouter key missing after container restart: LLM tagging waits for re-upload.
