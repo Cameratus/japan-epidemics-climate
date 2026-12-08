@@ -68,3 +68,14 @@
   1,072 passages; kind agreement 94%, grounded 98.5%; cost 1.33 USD (ledger 9.525 -> 10.854).
 - Series v0.4 (code/series10.py): llm_outbreak 203 years, llm_severe 130, union_v0.4 283. Climate (code/climate10.py -> step10/climate10.json): all null.
 - Reading table: step10/tagged_passages_v0.1.csv (passage, agreed kind, verbatim evidence, model gloss).
+
+## 2026-12-08 — closing the pilot (Adam: "zamykamy"; do slides 30 and 33; packages for Kuba, Yoichi, Tim + Martin)
+- Diary denominators recollected in 5-year bins via the normal UI in Adam's Mac browser: shiryo/denominators_kokiroku_5y.json (116 bins, 85,992 day-records; counts only). Old 25-y file superseded.
+- Chūyūki check: DB holds 2 / 21 / 0 Chūyūki day-records for 1119 / 1127 / 1134 -> compiler citations not checkable in this DB (coverage, not a search miss).
+- Step 11 diary-only climate test (code/climate11.py -> step11/climate11.json): 46 bins >= 500 day-records. All outbreak words rho +0.04 (p 0.84); sore words rho -0.34 (p 0.02) but -0.18 after detrending, carried by 1205-09 and 1440-44; famine control null; ~24 tests. Verdict: null.
+- Severity-graded series already tested in step 10 (llm_severe): null. Not redone.
+- Step 12 disease-history readings (code/disease_history.py -> step12/disease_history.json): pox-sore recurrence shortening is diary-driven (chronicles alone lengthen); season peak months 3-6 (reporting months); famine coupling weak; extent shifts provinces -> realm (genre); deaths-mentioned share falls 42% -> 6% (style); children: no usable evidence.
+- Figures: code/make_figs6.py (f_diary, f_recur, f_season).
+- Packages: deliver/kuba/PROJECT_KNOWLEDGE.md (+ tagged passages); three decks (sources in deliver/decks/, built by assemble.py from round-2 slides + new ones):
+  Kuba https://claude.ai/artifact/7Ns4oAW3XsGLuxqiqpv8h1 (17), Yoichi https://claude.ai/artifact/5rXqjVgwYfT7eC2MJUTXmR (38), Tim+Martin https://claude.ai/artifact/LeUneoz1kLnDMCLWAdjK9f (16). All private until Adam shares.
+- Japanese landscape survey (other thread): terms/JAPANESE_LANDSCAPE.md; summarised on 'landscape' slide and in PROJECT_KNOWLEDGE.md §5.
