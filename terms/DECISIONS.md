@@ -81,3 +81,8 @@
 - Japanese landscape survey (other thread): terms/JAPANESE_LANDSCAPE.md; summarised on 'landscape' slide and in PROJECT_KNOWLEDGE.md §5.
 - 2026-12-08 Fujiki follow-up (coordinator request): five Fujiki-only years checked (code/fujiki_check5.py -> fujiki/check5_v0.1.json). All in texts we hold: 957 = LLM tag error (飢渴疫病 tagged personal); 961, 1044, 1132, 1225 = dating shifts of 1-2 y in Fusō ryakki / Hyakurenshō / Azuma kagami (1044, 1132, 1225 already in our era-chronology set, which the Fujiki comparison omitted). Shifts also create spurious years 960, 1042, 1130-31, 1224. Jaccard 0.48 -> 0.52 with era chron + fixes. 29 of 69 ours-only years lie within 2 y of an unmatched Fujiki year -> dating at +-1-2 y is the main remaining error [H]. Corrections NOT yet applied to series files (v0.5 to do).
 - Fujiki slide added to all three decks; TL;DR card 2 and landscape slide updated; PROJECT_KNOWLEDGE.md §0/§5 updated.
+
+## 2026-12-08 — Tim+Martin deck radically simplified (Adam's request)
+- 17 -> 10 slides, one idea per slide; removed p-values, Jaccard, proxy names, chronicle titles ("annals"), kanji only with meanings.
+- Simplified figures (4-category kinds %, 3-row recurrence). Fixed overclaiming title ("Most mentions are not outbreak reports" -> "Many mentions...").
+- Published to artifact LeUneoz1kLnDMCLWAdjK9f; sources terms/deliver/decks/tm (tm2.py, tm2figs.py).
