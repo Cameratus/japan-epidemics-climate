@@ -92,3 +92,7 @@
 
 ## 2026-12-08 — Yoichi/Honjō (insider) deck: smallpox block
 - Adam: insider deck (Yoichi, Honjō) vs outsider deck (Tim+Martin). Added 5 slides after 'smallpox' (verbatim OCR passages, 737 order x2, 皰瘡事 list, hypothesis with verified citations), retitled smallpox slide, 赤班瘡 earliest = 737 in sores table, new question row in next_y. Kuba package left unchanged (already sent). Builder: deliver/decks/yoichi/ypox.py.
+
+## 2026-12-08 — Report for Prof. Honjō (English draft, for Adam's review)
+- 7-page PDF (DOCUMENT style): purpose, why not the catalogues, how the record was built (texts, OCR, dating, words, model classification, weaknesses), what it shows on sources, smallpox/measles (737 order, 皰瘡事 list), climate in brief, the database, eight questions. Japanese translation after Adam approves.
+- Shareable table: deliver/honjo/japan_epidemic_passages_698-1467_v0.1.{csv,xlsx} + README (chronicles only, no diary-DB material; known_issue_checked column with 10 hand-checked errors). code/share_export.py.
