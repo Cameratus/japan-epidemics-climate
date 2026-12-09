@@ -1,0 +1,402 @@
+{
+ "n_tagged": {
+  "Haiku-A": 1071,
+  "Haiku-B": 1072,
+  "DeepSeek": 350,
+  "Gemini": 1048,
+  "Kimi": 389,
+  "Qwen": 257
+ },
+ "pairs": {
+  "Haiku-A|Haiku-B": {
+   "n": 1071,
+   "kind": 0.9412,
+   "kappa_kind": 0.923,
+   "extent": 0.9374,
+   "deaths": 0.986,
+   "severity": 0.9076,
+   "refers_to_year_offset": 0.8861
+  },
+  "Haiku-A|DeepSeek": {
+   "n": 350,
+   "kind": 0.9686,
+   "kappa_kind": 0.956,
+   "extent": 0.9257,
+   "deaths": 0.9914,
+   "severity": 0.8086,
+   "refers_to_year_offset": 0.8857
+  },
+  "Haiku-A|Gemini": {
+   "n": 1047,
+   "kind": 0.9102,
+   "kappa_kind": 0.883,
+   "extent": 0.8415,
+   "deaths": 0.9819,
+   "severity": 0.8128,
+   "refers_to_year_offset": 0.7564
+  },
+  "Haiku-A|Kimi": {
+   "n": 389,
+   "kind": 0.7918,
+   "kappa_kind": 0.727,
+   "extent": 0.7481,
+   "deaths": 0.9692,
+   "severity": 0.7738,
+   "refers_to_year_offset": 0.7404
+  },
+  "Haiku-A|Qwen": {
+   "n": 257,
+   "kind": 0.8949,
+   "kappa_kind": 0.849,
+   "extent": 0.8249,
+   "deaths": 0.9728,
+   "severity": 0.8638,
+   "refers_to_year_offset": 0.7743
+  },
+  "Haiku-B|DeepSeek": {
+   "n": 350,
+   "kind": 0.96,
+   "kappa_kind": 0.944,
+   "extent": 0.9257,
+   "deaths": 0.9943,
+   "severity": 0.7971,
+   "refers_to_year_offset": 0.8771
+  },
+  "Haiku-B|Gemini": {
+   "n": 1048,
+   "kind": 0.9094,
+   "kappa_kind": 0.882,
+   "extent": 0.8416,
+   "deaths": 0.9809,
+   "severity": 0.813,
+   "refers_to_year_offset": 0.751
+  },
+  "Haiku-B|Kimi": {
+   "n": 389,
+   "kind": 0.7918,
+   "kappa_kind": 0.727,
+   "extent": 0.7481,
+   "deaths": 0.9743,
+   "severity": 0.7763,
+   "refers_to_year_offset": 0.7378
+  },
+  "Haiku-B|Qwen": {
+   "n": 257,
+   "kind": 0.9027,
+   "kappa_kind": 0.859,
+   "extent": 0.8366,
+   "deaths": 0.9805,
+   "severity": 0.8405,
+   "refers_to_year_offset": 0.751
+  },
+  "DeepSeek|Gemini": {
+   "n": 349,
+   "kind": 0.9656,
+   "kappa_kind": 0.952,
+   "extent": 0.9456,
+   "deaths": 0.9914,
+   "severity": 0.745,
+   "refers_to_year_offset": 0.8453
+  },
+  "DeepSeek|Kimi": {
+   "n": 194,
+   "kind": 0.8505,
+   "kappa_kind": 0.779,
+   "extent": 0.9072,
+   "deaths": 0.9845,
+   "severity": 0.5979,
+   "refers_to_year_offset": 0.8299
+  },
+  "DeepSeek|Qwen": {
+   "n": 136,
+   "kind": 0.9706,
+   "kappa_kind": 0.948,
+   "extent": 0.9191,
+   "deaths": 1.0,
+   "severity": 0.6471,
+   "refers_to_year_offset": 0.8529
+  },
+  "Gemini|Kimi": {
+   "n": 383,
+   "kind": 0.8225,
+   "kappa_kind": 0.767,
+   "extent": 0.812,
+   "deaths": 0.9739,
+   "severity": 0.8068,
+   "refers_to_year_offset": 0.7337
+  },
+  "Gemini|Qwen": {
+   "n": 253,
+   "kind": 0.9012,
+   "kappa_kind": 0.857,
+   "extent": 0.8142,
+   "deaths": 0.9723,
+   "severity": 0.8182,
+   "refers_to_year_offset": 0.8498
+  },
+  "Kimi|Qwen": {
+   "n": 257,
+   "kind": 0.7899,
+   "kappa_kind": 0.711,
+   "extent": 0.7821,
+   "deaths": 0.9728,
+   "severity": 0.786,
+   "refers_to_year_offset": 0.7782
+  }
+ },
+ "grounded": {
+  "Haiku-A": 0.986,
+  "Haiku-B": 0.9935,
+  "DeepSeek": 0.9971,
+  "Gemini": 0.9981,
+  "Kimi": 0.9743,
+  "Qwen": 0.9961
+ },
+ "confusion_vs_HaikuA": {
+  "Haiku-B": [
+   [
+    "outbreak_retrospective -> outbreak_now",
+    9
+   ],
+   [
+    "outbreak_now -> rite_or_prayer",
+    9
+   ],
+   [
+    "outbreak_now -> outbreak_retrospective",
+    6
+   ],
+   [
+    "rite_or_prayer -> outbreak_now",
+    6
+   ],
+   [
+    "unclear -> not_disease",
+    4
+   ],
+   [
+    "unclear -> outbreak_now",
+    3
+   ],
+   [
+    "outbreak_now -> forecast_or_divination",
+    3
+   ],
+   [
+    "unclear -> personal_illness",
+    2
+   ]
+  ],
+  "DeepSeek": [
+   [
+    "outbreak_retrospective -> outbreak_now",
+    3
+   ],
+   [
+    "rite_or_prayer -> outbreak_now",
+    2
+   ],
+   [
+    "outbreak_now -> era_change_reason",
+    1
+   ],
+   [
+    "forecast_or_divination -> personal_illness",
+    1
+   ],
+   [
+    "outbreak_now -> rite_or_prayer",
+    1
+   ],
+   [
+    "personal_illness -> outbreak_now",
+    1
+   ],
+   [
+    "outbreak_now -> unclear",
+    1
+   ],
+   [
+    "not_disease -> personal_illness",
+    1
+   ]
+  ],
+  "Gemini": [
+   [
+    "outbreak_now -> rite_or_prayer",
+    22
+   ],
+   [
+    "outbreak_retrospective -> outbreak_now",
+    14
+   ],
+   [
+    "unclear -> not_disease",
+    8
+   ],
+   [
+    "outbreak_now -> outbreak_retrospective",
+    8
+   ],
+   [
+    "unclear -> outbreak_now",
+    6
+   ],
+   [
+    "outbreak_retrospective -> rite_or_prayer",
+    4
+   ],
+   [
+    "personal_illness -> outbreak_now",
+    4
+   ],
+   [
+    "unclear -> personal_illness",
+    3
+   ]
+  ],
+  "Kimi": [
+   [
+    "outbreak_now -> outbreak_retrospective",
+    35
+   ],
+   [
+    "outbreak_now -> rite_or_prayer",
+    13
+   ],
+   [
+    "not_disease -> outbreak_now",
+    5
+   ],
+   [
+    "forecast_or_divination -> rite_or_prayer",
+    5
+   ],
+   [
+    "unclear -> outbreak_now",
+    3
+   ],
+   [
+    "personal_illness -> rite_or_prayer",
+    3
+   ],
+   [
+    "outbreak_now -> era_change_reason",
+    2
+   ],
+   [
+    "unclear -> personal_illness",
+    2
+   ]
+  ],
+  "Qwen": [
+   [
+    "outbreak_retrospective -> outbreak_now",
+    9
+   ],
+   [
+    "rite_or_prayer -> outbreak_now",
+    6
+   ],
+   [
+    "unclear -> outbreak_now",
+    3
+   ],
+   [
+    "rite_or_prayer -> unclear",
+    2
+   ],
+   [
+    "forecast_or_divination -> outbreak_now",
+    2
+   ],
+   [
+    "unclear -> personal_illness",
+    1
+   ],
+   [
+    "forecast_or_divination -> rite_or_prayer",
+    1
+   ],
+   [
+    "outbreak_now -> personal_illness",
+    1
+   ]
+  ]
+ },
+ "common_all": {
+  "n": 135,
+  "years": [
+   698,
+   960
+  ],
+  "Haiku-A|Haiku-B": 0.963,
+  "Haiku-A|DeepSeek": 0.9704,
+  "Haiku-A|Gemini": 0.963,
+  "Haiku-A|Kimi": 0.8815,
+  "Haiku-A|Qwen": 0.9704,
+  "Haiku-B|DeepSeek": 0.9778,
+  "Haiku-B|Gemini": 0.9704,
+  "Haiku-B|Kimi": 0.8593,
+  "Haiku-B|Qwen": 0.9704,
+  "DeepSeek|Gemini": 0.9778,
+  "DeepSeek|Kimi": 0.8741,
+  "DeepSeek|Qwen": 0.9704,
+  "Gemini|Kimi": 0.8889,
+  "Gemini|Qwen": 0.963,
+  "Kimi|Qwen": 0.8519,
+  "other_families_kind": {
+   "unanimous_4": 115,
+   "HaikuA_equals_top": 129,
+   "majority_3": 17,
+   "split": 3
+  }
+ },
+ "haiku_consensus_vs_gemini": {
+  "n_haiku_agree": 985,
+  "gemini_disagrees": 61,
+  "share": 0.0619,
+  "top": [
+   [
+    "outbreak_now -> rite_or_prayer",
+    16
+   ],
+   [
+    "outbreak_now -> outbreak_retrospective",
+    7
+   ],
+   [
+    "outbreak_retrospective -> outbreak_now",
+    6
+   ],
+   [
+    "outbreak_retrospective -> rite_or_prayer",
+    4
+   ],
+   [
+    "unclear -> outbreak_now",
+    4
+   ],
+   [
+    "personal_illness -> outbreak_now",
+    4
+   ],
+   [
+    "unclear -> not_disease",
+    3
+   ],
+   [
+    "unclear -> rite_or_prayer",
+    2
+   ],
+   [
+    "rite_or_prayer -> outbreak_now",
+    2
+   ],
+   [
+    "outbreak_now -> personal_illness",
+    2
+   ]
+  ]
+ }
+}

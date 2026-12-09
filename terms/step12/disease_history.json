@@ -1,0 +1,942 @@
+{
+ "A_eruptive": {
+  "HOSO": {
+   "years": {
+    "735": [
+     "Fujikawa reading of 豌豆瘡/疫瘡",
+     "chron:扶桑略記",
+     "chron:続日本紀"
+    ],
+    "737": [
+     "Fujikawa reading of 豌豆瘡/疫瘡"
+    ],
+    "740": [
+     "chron:類聚国史"
+    ],
+    "790": [
+     "chron:続日本紀"
+    ],
+    "850": [
+     "chron:類聚国史"
+    ],
+    "853": [
+     "chron:日本後紀/続日本後紀/文徳実録"
+    ],
+    "915": [
+     "chron:扶桑略記",
+     "chron:日本紀略"
+    ],
+    "947": [
+     "chron:扶桑略記",
+     "chron:日本紀略",
+     "diary:疱瘡x1"
+    ],
+    "974": [
+     "chron:扶桑略記",
+     "chron:百錬抄",
+     "diary:皰瘡x3"
+    ],
+    "993": [
+     "chron:日本紀略",
+     "chron:本朝世紀",
+     "chron:百錬抄",
+     "diary:疱瘡x3"
+    ],
+    "997": [
+     "chron:扶桑略記"
+    ],
+    "998": [
+     "diary:疱瘡x1"
+    ],
+    "1020": [
+     "chron:扶桑略記",
+     "chron:日本紀略",
+     "chron:百錬抄",
+     "diary:疱瘡x4"
+    ],
+    "1021": [
+     "diary:疱瘡x1"
+    ],
+    "1025": [
+     "chron:日本紀略",
+     "diary:皰瘡x4"
+    ],
+    "1072": [
+     "chron:扶桑略記",
+     "chron:百錬抄"
+    ],
+    "1093": [
+     "diary:疱瘡x4"
+    ],
+    "1094": [
+     "diary:疱瘡x7",
+     "diary:皰瘡x8"
+    ],
+    "1096": [
+     "diary:疱瘡x1",
+     "diary:皰瘡x1"
+    ],
+    "1103": [
+     "diary:皰瘡x1"
+    ],
+    "1106": [
+     "diary:疱瘡x3"
+    ],
+    "1113": [
+     "diary:疱瘡x6"
+    ],
+    "1114": [
+     "diary:疱瘡x1"
+    ],
+    "1143": [
+     "chron:本朝世紀"
+    ],
+    "1174": [
+     "chron:百錬抄"
+    ],
+    "1175": [
+     "chron:百錬抄"
+    ],
+    "1176": [
+     "chron:百錬抄"
+    ],
+    "1177": [
+     "diary:疱瘡x1"
+    ],
+    "1192": [
+     "chron:吾妻鏡"
+    ],
+    "1206": [
+     "diary:疱瘡x2"
+    ],
+    "1207": [
+     "diary:疱瘡x10"
+    ],
+    "1208": [
+     "diary:疱瘡x2"
+    ],
+    "1228": [
+     "chron:百錬抄"
+    ],
+    "1235": [
+     "diary:疱瘡x4"
+    ],
+    "1243": [
+     "chron:百錬抄"
+    ],
+    "1256": [
+     "diary:疱瘡x3"
+    ],
+    "1265": [
+     "diary:疱瘡x1"
+    ],
+    "1302": [
+     "diary:疱瘡x2"
+    ],
+    "1314": [
+     "chron:続史愚抄"
+    ],
+    "1342": [
+     "chron:後鑑",
+     "chron:続史愚抄"
+    ],
+    "1374": [
+     "diary:疱瘡x3"
+    ],
+    "1377": [
+     "diary:疱瘡x5"
+    ],
+    "1417": [
+     "diary:疱瘡x2"
+    ],
+    "1424": [
+     "diary:疱瘡x1"
+    ],
+    "1441": [
+     "diary:疱瘡x4"
+    ],
+    "1452": [
+     "chron:後鑑",
+     "chron:続史愚抄"
+    ]
+   },
+   "episodes": [
+    [
+     735,
+     737
+    ],
+    [
+     740
+    ],
+    [
+     790
+    ],
+    [
+     850
+    ],
+    [
+     853
+    ],
+    [
+     915
+    ],
+    [
+     947
+    ],
+    [
+     974
+    ],
+    [
+     993
+    ],
+    [
+     997,
+     998
+    ],
+    [
+     1020,
+     1021
+    ],
+    [
+     1025
+    ],
+    [
+     1072
+    ],
+    [
+     1093,
+     1094,
+     1096
+    ],
+    [
+     1103
+    ],
+    [
+     1106
+    ],
+    [
+     1113,
+     1114
+    ],
+    [
+     1143
+    ],
+    [
+     1174,
+     1175,
+     1176,
+     1177
+    ],
+    [
+     1192
+    ],
+    [
+     1206,
+     1207,
+     1208
+    ],
+    [
+     1228
+    ],
+    [
+     1235
+    ],
+    [
+     1243
+    ],
+    [
+     1256
+    ],
+    [
+     1265
+    ],
+    [
+     1302
+    ],
+    [
+     1314
+    ],
+    [
+     1342
+    ],
+    [
+     1374
+    ],
+    [
+     1377
+    ],
+    [
+     1417
+    ],
+    [
+     1424
+    ],
+    [
+     1441
+    ],
+    [
+     1452
+    ]
+   ],
+   "intervals": [
+    5,
+    50,
+    60,
+    3,
+    62,
+    32,
+    27,
+    19,
+    4,
+    23,
+    5,
+    47,
+    21,
+    10,
+    3,
+    7,
+    30,
+    31,
+    18,
+    14,
+    22,
+    7,
+    8,
+    13,
+    9,
+    37,
+    12,
+    28,
+    32,
+    3,
+    40,
+    7,
+    17,
+    11
+   ],
+   "intervals_by_start_century": {
+    "700": [
+     5,
+     50,
+     60
+    ],
+    "800": [
+     3,
+     62
+    ],
+    "900": [
+     32,
+     27,
+     19,
+     4,
+     23
+    ],
+    "1000": [
+     5,
+     47,
+     21,
+     10
+    ],
+    "1100": [
+     3,
+     7,
+     30,
+     31,
+     18,
+     14
+    ],
+    "1200": [
+     22,
+     7,
+     8,
+     13,
+     9,
+     37
+    ],
+    "1300": [
+     12,
+     28,
+     32,
+     3,
+     40
+    ],
+    "1400": [
+     7,
+     17,
+     11
+    ]
+   }
+  },
+  "AKA": {
+   "years": {
+    "998": [
+     "chron:扶桑略記",
+     "chron:日本紀略"
+    ],
+    "999": [
+     "chron:扶桑略記"
+    ],
+    "1025": [
+     "diary:赤斑瘡x2"
+    ],
+    "1076": [
+     "chron:百錬抄"
+    ],
+    "1077": [
+     "chron:百錬抄"
+    ],
+    "1093": [
+     "diary:赤疱瘡x1"
+    ],
+    "1094": [
+     "diary:赤疱瘡x1"
+    ],
+    "1113": [
+     "diary:赤疱瘡x1"
+    ],
+    "1206": [
+     "chron:百錬抄"
+    ],
+    "1226": [
+     "chron:百錬抄"
+    ],
+    "1227": [
+     "chron:吾妻鏡",
+     "diary:赤斑瘡x1"
+    ],
+    "1256": [
+     "chron:吾妻鏡",
+     "chron:百錬抄",
+     "diary:赤疱瘡x2"
+    ],
+    "1307": [
+     "chron:続史愚抄",
+     "diary:赤斑瘡x5"
+    ],
+    "1380": [
+     "chron:続史愚抄"
+    ],
+    "1405": [
+     "chron:後鑑"
+    ],
+    "1440": [
+     "chron:後鑑"
+    ],
+    "1441": [
+     "chron:後鑑",
+     "chron:続史愚抄",
+     "diary:赤斑瘡x14"
+    ],
+    "1451": [
+     "chron:後鑑"
+    ],
+    "1452": [
+     "chron:後鑑",
+     "chron:続史愚抄",
+     "diary:赤斑瘡x1"
+    ]
+   },
+   "episodes": [
+    [
+     998,
+     999
+    ],
+    [
+     1025
+    ],
+    [
+     1076,
+     1077
+    ],
+    [
+     1093,
+     1094
+    ],
+    [
+     1113
+    ],
+    [
+     1206
+    ],
+    [
+     1226,
+     1227
+    ],
+    [
+     1256
+    ],
+    [
+     1307
+    ],
+    [
+     1380
+    ],
+    [
+     1405
+    ],
+    [
+     1440,
+     1441
+    ],
+    [
+     1451,
+     1452
+    ]
+   ],
+   "intervals": [
+    27,
+    51,
+    17,
+    20,
+    93,
+    20,
+    30,
+    51,
+    73,
+    25,
+    35,
+    11
+   ],
+   "intervals_by_start_century": {
+    "700": [],
+    "800": [],
+    "900": [
+     27
+    ],
+    "1000": [
+     51,
+     17,
+     20
+    ],
+    "1100": [
+     93
+    ],
+    "1200": [
+     20,
+     30,
+     51
+    ],
+    "1300": [
+     73,
+     25
+    ],
+    "1400": [
+     35,
+     11
+    ]
+   }
+  },
+  "fujikawa_smallpox_table_years": [
+   735,
+   737,
+   763,
+   790,
+   853,
+   915,
+   925,
+   947,
+   974,
+   998,
+   1001,
+   1020,
+   1025,
+   1036,
+   1072,
+   1094,
+   1126,
+   1161,
+   1177,
+   1192,
+   1206,
+   1207,
+   1225,
+   1235,
+   1262,
+   1302,
+   1314,
+   1342,
+   1361,
+   1365,
+   1374,
+   1381,
+   1453
+  ],
+  "fujikawa_intervals": [
+   28,
+   27,
+   63,
+   62,
+   10,
+   22,
+   27,
+   24,
+   3,
+   19,
+   5,
+   11,
+   36,
+   22,
+   32,
+   35,
+   16,
+   15,
+   14,
+   19,
+   10,
+   27,
+   40,
+   12,
+   28,
+   19,
+   4,
+   9,
+   7,
+   72
+  ]
+ },
+ "B_season": {
+  "by_month_all": {
+   "1": 8,
+   "2": 13,
+   "3": 17,
+   "4": 19,
+   "5": 22,
+   "6": 16,
+   "7": 9,
+   "8": 15,
+   "9": 6,
+   "10": 1,
+   "11": 2,
+   "12": 13
+  },
+  "by_century": {
+   "600": {
+    "summer": 1
+   },
+   "700": {
+    "winter": 6,
+    "spring": 14,
+    "summer": 23,
+    "autumn": 9
+   },
+   "800": {
+    "winter": 5,
+    "spring": 9,
+    "summer": 15,
+    "autumn": 14
+   },
+   "900": {
+    "autumn": 3,
+    "spring": 10,
+    "summer": 9,
+    "winter": 7
+   },
+   "1000": {
+    "summer": 6,
+    "winter": 2,
+    "spring": 5,
+    "autumn": 3
+   },
+   "1100": {
+    "autumn": 2,
+    "spring": 2
+   },
+   "1200": {
+    "summer": 3,
+    "winter": 1,
+    "spring": 1,
+    "autumn": 1
+   },
+   "1300": {
+    "winter": 3,
+    "autumn": 2,
+    "spring": 3,
+    "summer": 1
+   },
+   "1400": {
+    "autumn": 3,
+    "summer": 2,
+    "spring": 3
+   }
+  },
+  "caveat": "month of the report entry (court receives provincial report), not onset; month found in passage text before the outbreak phrase only; lunar months, spring = months 1-3"
+ },
+ "C_famine": {
+  "700": {
+   "n_epi_years": 44,
+   "p_famine_t_or_t-1_given_epi": 0.84,
+   "p_famine_any_year": 0.71
+  },
+  "800": {
+   "n_epi_years": 48,
+   "p_famine_t_or_t-1_given_epi": 0.92,
+   "p_famine_any_year": 0.81
+  },
+  "900": {
+   "n_epi_years": 33,
+   "p_famine_t_or_t-1_given_epi": 0.3,
+   "p_famine_any_year": 0.27
+  },
+  "1000": {
+   "n_epi_years": 39,
+   "p_famine_t_or_t-1_given_epi": 0.26,
+   "p_famine_any_year": 0.17
+  },
+  "1100": {
+   "n_epi_years": 31,
+   "p_famine_t_or_t-1_given_epi": 0.23,
+   "p_famine_any_year": 0.22
+  },
+  "1200": {
+   "n_epi_years": 29,
+   "p_famine_t_or_t-1_given_epi": 0.34,
+   "p_famine_any_year": 0.29
+  },
+  "1300": {
+   "n_epi_years": 31,
+   "p_famine_t_or_t-1_given_epi": 0.35,
+   "p_famine_any_year": 0.33
+  },
+  "1400": {
+   "n_epi_years": 27,
+   "p_famine_t_or_t-1_given_epi": 0.7,
+   "p_famine_any_year": 0.62
+  },
+  "compound_飢疫_passages": 27
+ },
+ "D_extent_by_century": {
+  "1000": {
+   "unclear": 22,
+   "capital": 2,
+   "provinces": 1,
+   "realm": 12,
+   "persons": 3
+  },
+  "1100": {
+   "unclear": 9,
+   "realm": 5,
+   "persons": 1,
+   "capital": 2
+  },
+  "1200": {
+   "unclear": 15,
+   "realm": 11,
+   "capital": 2,
+   "persons": 5,
+   "provinces": 2
+  },
+  "1300": {
+   "realm": 13,
+   "unclear": 25,
+   "capital": 5,
+   "persons": 2,
+   "provinces": 1
+  },
+  "1400": {
+   "unclear": 21,
+   "realm": 9,
+   "provinces": 3,
+   "capital": 6,
+   "persons": 1
+  },
+  "600": {
+   "provinces": 1
+  },
+  "700": {
+   "provinces": 67,
+   "realm": 12,
+   "unclear": 18,
+   "persons": 1,
+   "capital": 3
+  },
+  "800": {
+   "unclear": 43,
+   "capital": 11,
+   "realm": 11,
+   "provinces": 61,
+   "persons": 1
+  },
+  "900": {
+   "unclear": 49,
+   "persons": 4,
+   "realm": 20,
+   "provinces": 7,
+   "capital": 8
+  }
+ },
+ "D_deaths_by_century": {
+  "1000": {
+   "deaths_mentioned": 12,
+   "of": 40
+  },
+  "1100": {
+   "deaths_mentioned": 1,
+   "of": 17
+  },
+  "1200": {
+   "deaths_mentioned": 4,
+   "of": 35
+  },
+  "1300": {
+   "deaths_mentioned": 5,
+   "of": 46
+  },
+  "1400": {
+   "deaths_mentioned": 12,
+   "of": 39
+  },
+  "600": {
+   "deaths_mentioned": 0,
+   "of": 1
+  },
+  "700": {
+   "deaths_mentioned": 14,
+   "of": 98
+  },
+  "800": {
+   "deaths_mentioned": 53,
+   "of": 126
+  },
+  "900": {
+   "deaths_mentioned": 25,
+   "of": 88
+  }
+ },
+ "E_children": [
+  {
+   "year": 738,
+   "source": "扶桑略記",
+   "kind": "personal_illness",
+   "evidence": "忽得痢病",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 853,
+   "source": "日本後紀/続日本後紀/文徳実録",
+   "kind": "personal_illness",
+   "evidence": "不耐疱瘡之患",
+   "match": [
+    "幼"
+   ]
+  },
+  {
+   "year": 930,
+   "source": "扶桑略記",
+   "kind": "personal_illness",
+   "evidence": "痢病",
+   "match": [
+    "幼"
+   ]
+  },
+  {
+   "year": 947,
+   "source": "日本紀略",
+   "kind": "outbreak_now",
+   "evidence": "蛇瘡多發",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 955,
+   "source": "扶桑略記",
+   "kind": "outbreak_now",
+   "evidence": "疫癘之事藝行国",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 1176,
+   "source": "百錬抄",
+   "kind": "personal_illness",
+   "evidence": "而依痢病出御",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 1227,
+   "source": "吾妻鏡",
+   "kind": "personal_illness",
+   "evidence": "仍ニ御不例之事",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 1256,
+   "source": "吾妻鏡",
+   "kind": "personal_illness",
+   "evidence": "相又赤痢病事減氣",
+   "match": [
+    "幼"
+   ]
+  },
+  {
+   "year": 1305,
+   "source": "続史愚抄",
+   "kind": "personal_illness",
+   "evidence": "新院御瘡病",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 1338,
+   "source": "後鑑",
+   "kind": "outbreak_now",
+   "evidence": "疫レテ而モ小勞ナレバ",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 1361,
+   "source": "後鑑",
+   "kind": "outbreak_now",
+   "evidence": "天下大疫病",
+   "match": [
+    "童"
+   ]
+  },
+  {
+   "year": 1378,
+   "source": "後鑑",
+   "kind": "outbreak_now",
+   "evidence": "疾疫流行",
+   "match": [
+    "小兒"
+   ]
+  },
+  {
+   "year": 1439,
+   "source": "後鑑",
+   "kind": "personal_illness",
+   "evidence": "御咳氣",
+   "match": [
+    "幼"
+   ]
+  },
+  {
+   "year": 1452,
+   "source": "後鑑",
+   "kind": "era_change_reason",
+   "evidence": "依疱瘡二星",
+   "match": [
+    "幼"
+   ]
+  },
+  {
+   "year": 1452,
+   "source": "後鑑",
+   "kind": "outbreak_now",
+   "evidence": "是年赤班瘡流行",
+   "match": [
+    "幼"
+   ]
+  }
+ ]
+}

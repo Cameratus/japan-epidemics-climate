@@ -1,0 +1,99 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-08T00:37:30Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Medieval Japanese epidemic records and climate, 698–1467 (pilot)",
+ "order": [
+  "cover",
+  "tldr",
+  "s-a",
+  "pool",
+  "dating",
+  "terms",
+  "types",
+  "series",
+  "fujikawa",
+  "compare",
+  "fujiki",
+  "gaps",
+  "erachron",
+  "misses",
+  "s-b",
+  "radical",
+  "timeline",
+  "sores",
+  "other",
+  "genre",
+  "traps",
+  "s-c",
+  "nakatsuka",
+  "barcode",
+  "results",
+  "trend",
+  "multidec",
+  "dig",
+  "kinds",
+  "llm",
+  "diary",
+  "meaning2",
+  "s-d",
+  "smallpox",
+  "y_pox_texts",
+  "y_737a",
+  "y_737b",
+  "y_poxlist",
+  "y_dx",
+  "recur",
+  "season",
+  "dhother",
+  "landscape",
+  "next_y"
+ ],
+ "cover": "cover",
+ "sections": {
+  "a": {
+   "description": "Overview",
+   "start": "cover"
+  },
+  "b": {
+   "description": "Building the series; sources vs compilers",
+   "start": "s-a"
+  },
+  "c": {
+   "description": "The words for epidemics",
+   "start": "s-b"
+  },
+  "d": {
+   "description": "Epidemics and climate",
+   "start": "s-c"
+  },
+  "e": {
+   "description": "Disease history and next steps",
+   "start": "s-d"
+  }
+ },
+ "faces": {
+  "eb-garamond": {
+   "family": "EB Garamond",
+   "href": "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..700&display=swap"
+  },
+  "ibm-plex-sans": {
+   "family": "IBM Plex Sans",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap"
+  },
+  "noto-serif-jp": {
+   "family": "Noto Serif JP",
+   "href": "https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

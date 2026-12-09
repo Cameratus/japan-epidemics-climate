@@ -19,3 +19,4 @@ uploads/
 __pycache__/
 *.bundle
 terms/shiryo/*_hits*
+terms/fujiki/*.csv

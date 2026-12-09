@@ -22,6 +22,7 @@ ST='甲乙丙丁戊己庚辛壬癸';BR='子丑寅卯辰巳午未申酉戌亥'
 def gz(y): return ST[(y-4)%10]+BR[(y-4)%12]
 E2=sorted(ERAS,key=lambda t:t[1]); ends={}
 for (e,y),(e2,y2) in zip(E2,E2[1:]+[('',E2[-1][1]+40)]): ends[e]=max(y,y2)
+from eras import ENDS; ends.update(ENDS)
 ERA_RE='|'.join(e for e,_ in ERAS)
 N='[元一二三四五六七八九十廿卅]{1,3}'
 MO=r'(?:[甲乙丙丁戊己庚辛壬癸][子丑寅卯辰巳午未申酉戌亥])?(?:春|夏|秋|冬)?(?:正月|[二三四五六七八九十]{1,2}月|閏)'

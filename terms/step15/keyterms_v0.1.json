@@ -1,0 +1,731 @@
+{
+ "flags": [
+  {
+   "key": "950692_547_63",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "私稱七",
+     "稻限八"
+    ],
+    "Paddle": [
+     "私稻七",
+     "稻限八"
+    ],
+    "Tesseract": [
+     "稲限八"
+    ],
+    "Qwen-VL": [
+     "私稻七",
+     "稻限八"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "950692_549_13",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "延暦四"
+    ],
+    "Paddle": [
+     "延曆四"
+    ],
+    "Tesseract": [
+     "延暦四"
+    ],
+    "Qwen-VL": [
+     "延曆四"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "950692_549_16",
+   "what": "瘡",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 0
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "950692_549_48",
+   "what": "疫",
+   "counts": {
+    "NDL": 0,
+    "Paddle": 1,
+    "Tesseract": 1,
+    "Qwen-VL": 1
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "950692_549_73",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "夫向元"
+    ],
+    "Paddle": [
+     "大同元"
+    ],
+    "Tesseract": [
+     "大同元"
+    ],
+    "Qwen-VL": [
+     "大同元"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "950692_553_39",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "二月十"
+    ],
+    "Paddle": [
+     "仁壽二"
+    ],
+    "Tesseract": [
+     "仁族二"
+    ],
+    "Qwen-VL": [
+     "仁壽二"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "950692_554_30",
+   "what": "疫",
+   "counts": {
+    "NDL": 0,
+    "Paddle": 1,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991092_295_47",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "毎滿五"
+    ],
+    "Paddle": [
+     "每滿五"
+    ],
+    "Tesseract": [
+     "毎洛五"
+    ],
+    "Qwen-VL": [
+     "毎滿五"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991092_295_68",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "任任五"
+    ],
+    "Paddle": [
+     "歷任五"
+    ],
+    "Tesseract": [
+     "歴生五"
+    ],
+    "Qwen-VL": [
+     "歷任五"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991093_258_21",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "承和十四"
+    ],
+    "Paddle": [
+     "承和十四"
+    ],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "三壽元",
+     "永和十四"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991093_258_33",
+   "what": "瘡",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991093_258_4",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "嘉祥三"
+    ],
+    "Paddle": [],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "嘉祥三"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991094_70_52",
+   "what": "疫",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991094_70_53",
+   "what": "疫",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991094_70_53",
+   "what": "疾",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991096_373_28",
+   "what": "疫",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 2,
+    "Tesseract": 0,
+    "Qwen-VL": 2
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991096_373_28",
+   "what": "疾",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 2,
+    "Tesseract": 0,
+    "Qwen-VL": 2
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991096_389_28",
+   "what": "瘡",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991096_389_31",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "保保元",
+     "長德五"
+    ],
+    "Paddle": [
+     "長保元",
+     "長德五"
+    ],
+    "Tesseract": [
+     "長保元"
+    ],
+    "Qwen-VL": [
+     "長保元",
+     "長德五"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991096_389_60",
+   "what": "疫",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991096_389_60",
+   "what": "瘡",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991096_404_17",
+   "what": "疫",
+   "counts": {
+    "NDL": 0,
+    "Paddle": 1,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991096_404_17",
+   "what": "疾",
+   "counts": {
+    "NDL": 0,
+    "Paddle": 1,
+    "Tesseract": 1,
+    "Qwen-VL": 1
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991096_404_56",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "寛德二"
+    ],
+    "Paddle": [
+     "寬德二"
+    ],
+    "Tesseract": [
+     "写稚二"
+    ],
+    "Qwen-VL": [
+     "寬德二"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991096_404_77",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "万壽二"
+    ],
+    "Paddle": [
+     "方離二"
+    ],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "萬壽二"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991096_404_80",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "寛德二"
+    ],
+    "Paddle": [
+     "寬德二"
+    ],
+    "Tesseract": [
+     "寛御二"
+    ],
+    "Qwen-VL": [
+     "寬德二"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991098_114_142",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "正暦五"
+    ],
+    "Paddle": [
+     "正曆五"
+    ],
+    "Tesseract": [
+     "正雇五"
+    ],
+    "Qwen-VL": [
+     "正曆五"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991104_22_33",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "寛德二"
+    ],
+    "Paddle": [
+     "寬德二"
+    ],
+    "Tesseract": [
+     "介入二"
+    ],
+    "Qwen-VL": [
+     "寛徳二"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991104_22_72",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "寛德二"
+    ],
+    "Paddle": [
+     "寬德二"
+    ],
+    "Tesseract": [
+     "穫稔二"
+    ],
+    "Qwen-VL": [
+     "寬德二"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991104_47_13",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "長水三"
+    ],
+    "Paddle": [
+     "長水三"
+    ],
+    "Tesseract": [
+     "破水三"
+    ],
+    "Qwen-VL": [
+     "長永三"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991104_47_15",
+   "what": "疫",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991104_47_15",
+   "what": "疾",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991104_47_74",
+   "what": "疫",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991104_47_74",
+   "what": "疾",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991108_398_2",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "康安元"
+    ],
+    "Paddle": [
+     "張安元"
+    ],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "張安元"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991109_163_2",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "寶錦元"
+    ],
+    "Paddle": [
+     "寅節元"
+    ],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "寶錦元"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991109_163_208",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "實德元"
+    ],
+    "Paddle": [
+     "贺德元"
+    ],
+    "Tesseract": [
+     "便筆元"
+    ],
+    "Qwen-VL": [
+     "寶德元"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991111_432_1",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "嘉路元"
+    ],
+    "Paddle": [],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "嘉祿元"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991111_432_123",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "嘉祿元"
+    ],
+    "Paddle": [
+     "嘉祿元"
+    ],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "新羅元"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991112_276_114",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "建長八",
+     "爲康元"
+    ],
+    "Paddle": [
+     "建長八",
+     "爲康元"
+    ],
+    "Tesseract": [
+     "合用元"
+    ],
+    "Qwen-VL": [
+     "康元元",
+     "建長八"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991112_276_73",
+   "what": "瘡",
+   "counts": {
+    "NDL": 1,
+    "Paddle": 0,
+    "Tesseract": 0,
+    "Qwen-VL": 1
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991113_314_68",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "東安元"
+    ],
+    "Paddle": [
+     "乘安元"
+    ],
+    "Tesseract": [
+     "区安元"
+    ],
+    "Qwen-VL": [
+     "康安元"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991114_438_150",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "實徳二"
+    ],
+    "Paddle": [],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "寶德二"
+    ]
+   },
+   "type": "reference split"
+  },
+  {
+   "key": "991114_438_2",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "實德二"
+    ],
+    "Paddle": [
+     "安德二"
+    ],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "安德二"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  },
+  {
+   "key": "991114_438_43",
+   "what": "era",
+   "counts": {
+    "NDL": [
+     "寳德二"
+    ],
+    "Paddle": [
+     "寶德二"
+    ],
+    "Tesseract": [],
+    "Qwen-VL": [
+     "寶德二"
+    ]
+   },
+   "type": "NDL differs from Paddle=Qwen"
+  }
+ ],
+ "per_witness": {
+  "NDL": {
+   "ref_occ_疫": 99,
+   "hit_疫": 95,
+   "extra_疫": 0,
+   "ref_occ_瘡": 22,
+   "hit_瘡": 22,
+   "extra_瘡": 1,
+   "ref_occ_疾": 25,
+   "hit_疾": 23,
+   "extra_疾": 0,
+   "ref_occ_咳": 5,
+   "hit_咳": 5,
+   "extra_咳": 0,
+   "ref_occ_痢": 2,
+   "hit_痢": 2,
+   "extra_痢": 0,
+   "ref_era": 62,
+   "hit_era": 49
+  },
+  "Tesseract": {
+   "ref_occ_疫": 99,
+   "hit_疫": 23,
+   "extra_疫": 1,
+   "ref_occ_瘡": 22,
+   "hit_瘡": 0,
+   "extra_瘡": 0,
+   "ref_occ_疾": 25,
+   "hit_疾": 10,
+   "extra_疾": 3,
+   "ref_occ_咳": 5,
+   "hit_咳": 0,
+   "extra_咳": 0,
+   "ref_occ_痢": 2,
+   "hit_痢": 2,
+   "extra_痢": 1,
+   "ref_era": 62,
+   "hit_era": 14
+  }
+ }
+}

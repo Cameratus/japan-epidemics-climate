@@ -1,0 +1,73 @@
+{
+ "diagnosis": {
+  "957": {
+   "cause": "LLM tag",
+   "detail": "991095-02343 (Nihon kiryaku) 飢渴疫病 tagged personal_illness (princess died); 991095-02331 水旱疾疫之災不絕 tagged forecast (三合年). Both should count as outbreak.",
+   "fix_year": 957
+  },
+  "961": {
+   "cause": "dating",
+   "detail": "991096-01157 (Fusō ryakki) 天下患疫疾者巨多 dated 960 (year_sure False); Fujiki: 応和1.4.23 = 961.",
+   "fix_year": 961
+  },
+  "1044": {
+   "cause": "dating + OCR + era chronology not in comparison",
+   "detail": "991096-01692 (Fusō) text names 長久五年甲申 but entry dated 1042; 疾疫殊盛 OCR as 孩歿殊蹙. 991104-00406 (Hyakurenshō) era change 依疾疫旱魃 dated 1042 (merged entry). 1044 is in our era-chronology set, which the Fujiki comparison did not include.",
+   "fix_year": 1044
+  },
+  "1132": {
+   "cause": "dating + era chronology not in comparison",
+   "detail": "991104-01143 (Hyakurenshō) 今年疾疫發起 dated 1131; 991104-01136 era change 天承二→長承 依疾疫 dated 1130. In our era-chronology set.",
+   "fix_year": 1132
+  },
+  "1225": {
+   "cause": "dating + era chronology not in comparison",
+   "detail": "991111-03834 (Azuma kagami) 天下疫氣流布 dated 1224 (嘉禄1.5.22 = 1225). In our era-chronology set.",
+   "fix_year": 1225
+  }
+ },
+ "likely_spurious_shifted_years": {
+  "1042": "1044 shifted",
+  "1130": "1132 shifted",
+  "1131": "1132 shifted",
+  "1224": "1225 shifted",
+  "960": "961 shifted"
+ },
+ "jaccard_before": 0.478,
+ "jaccard_with_era_chron_and_fixes": 0.516,
+ "n_ours": 232,
+ "both": 163,
+ "only_fujiki": 84,
+ "only_ours": 69,
+ "only_ours_within_2y_of_an_unmatched_fujiki_year": [
+  901,
+  918,
+  941,
+  945,
+  973,
+  976,
+  989,
+  997,
+  1095,
+  1125,
+  1131,
+  1147,
+  1167,
+  1169,
+  1174,
+  1185,
+  1234,
+  1246,
+  1282,
+  1290,
+  1300,
+  1305,
+  1336,
+  1338,
+  1341,
+  1349,
+  1389,
+  1437,
+  1440
+ ]
+}

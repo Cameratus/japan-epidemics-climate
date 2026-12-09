@@ -1,0 +1,28 @@
+  @page { size: A4; margin: 20mm; }
+  :root { --ink:#1E1E1E; --grey:#5a5a5a; --navy:#224190; --rule:#d6d6d6; }
+  html { font-family: "Carlito", "Calibri", sans-serif; font-size: 10.8pt; color: var(--ink); line-height: 1.32; }
+  body { margin: 0; }
+  h1, h2, h3 { font-family: "Caladea", "Cambria", serif; font-weight: 400; color: var(--ink); line-height: 1.2; }
+  .titleblock { border-bottom: 0.8pt solid var(--navy); padding-bottom: 6pt; margin-bottom: 12pt; }
+  h1 { font-size: 20pt; margin: 0 0 3pt; }
+  .meta { font-size: 9.5pt; color: var(--grey); }
+  h2 { font-size: 13.5pt; margin: 14pt 0 4pt; break-after: avoid; }
+  h3 { font-size: 11.5pt; font-weight: 700; margin: 10pt 0 3pt; break-after: avoid; }
+  p { margin: 0 0 5pt; text-align: justify; hyphens: auto; orphans: 3; widows: 3; }
+  ul, ol { margin: 0 0 6pt; padding-left: 15pt; }
+  li { margin-bottom: 2pt; break-inside: avoid; }
+  p:has(+ ul), p:has(+ ol) { break-after: avoid; }
+  table { width: 100%; border-collapse: collapse; margin: 5pt 0 8pt; font-size: 9.8pt; line-height: 1.28; break-inside: avoid; }
+  th { text-align: left; font-weight: 700; border-bottom: 1pt solid var(--navy); padding: 3pt 6pt 3pt 0; }
+  td { border-bottom: 0.4pt solid var(--rule); padding: 3pt 6pt 3pt 0; vertical-align: top; }
+  td.num, th.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; padding-right: 8pt; }
+  .note { font-size: 9.5pt; color: var(--grey); }
+  .fig { margin: 8pt 0 4pt; break-inside: avoid; }
+  .fig img, .fig svg { display: block; margin: 0 auto; }
+  .caption { font-size: 9pt; color: var(--grey); margin: 4pt 0 8pt; text-align: center; }
+  .refs { font-size: 9.5pt; padding-left: 0; list-style: none; }
+  .refs li { padding-left: 14pt; text-indent: -14pt; margin-bottom: 2pt; }
+  .avoid { break-inside: avoid; }
+  .pagebreak { break-before: page; }
+  .jp { font-family: "Noto Serif JP", "IPAMincho", serif; font-size: 0.95em; }
+  p.note + table, table + p.note { break-before: avoid; }
