@@ -1,0 +1,38 @@
+
+section{padding:112px 128px 150px;background:#F7F5EF;color:#1E2A3A;font-family:'IBM Plex Sans','Noto Serif JP',Arial,sans-serif;font-size:28px;line-height:1.4}
+section.dark{background:#1E2A3A;color:#F7F5EF}
+section.accent{background:#B5533C;color:#FBF6EE}
+h1,h2,h3{font-family:'EB Garamond','Noto Serif JP',Georgia,serif;font-weight:600;margin:0}
+h1{font-size:96px;line-height:1.05}
+h2{font-size:56px;line-height:1.1;margin-bottom:28px}
+h3{font-size:34px;margin-bottom:10px}
+p{margin:0 0 18px 0;font-size:28px}
+.eyebrow{font-size:24px;letter-spacing:2px;text-transform:uppercase;color:#B5533C;font-weight:600;margin-bottom:12px}
+.dark .eyebrow{color:#E8A68F}
+.lead{font-size:32px;color:#2E3B4E}
+.dark .lead,.dark p{color:#D9E2E8}
+.jp{font-family:'Noto Serif JP',serif}
+.big{font-family:'Noto Serif JP',serif;font-size:120px;line-height:1;color:#B5533C}
+.cols{display:flex;gap:48px}
+.col{flex:1}
+.card{flex:1;background:#EDE8DC;padding:28px 32px;border-radius:10px}
+.dark .card{background:#2A3950}
+.card p{font-size:26px}
+.note{background:#FFFDF7;border-left:8px solid #B5533C;padding:22px 30px;margin-top:22px}
+.note p{font-size:26px;margin:0;color:#2E3B4E}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;font-size:24px;color:#6B7280}
+.dark .foot{color:#9FB0BF}
+table.t{border-collapse:collapse;width:100%;font-size:24px}
+table.t th{text-align:left;background:#1E2A3A;color:#F7F5EF;padding:8px 12px;font-weight:600}
+table.t td{padding:7px 12px;border-bottom:1px solid #D9D4C7;vertical-align:top}
+.num{font-family:'EB Garamond',Georgia,serif;font-size:96px;color:#B5533C;line-height:1}
+.legend{display:flex;gap:36px;font-size:24px;margin:6px 0 10px 0}
+.sw{display:inline-block;width:28px;height:18px;margin-right:10px}
+.chart{width:1500px;height:auto;display:block}
+.tag{color:#B5533C;font-weight:600}
+ul.b{margin:0;padding-left:34px} ul.b li{font-size:28px;margin-bottom:12px}
+.dark ul.b li{color:#D9E2E8}
+
+.legend{display:flex;flex-wrap:wrap;gap:30px;font-size:24px;margin:4px 0 12px 0;color:#2E3B4E}
+.cap{font-size:24px;color:#2E3B4E;margin-top:14px}
+.warn{color:#B5533C;font-weight:600}
