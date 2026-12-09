@@ -1,0 +1,60 @@
+125|n|P|pers|amb|regent's 瘡病 (ambiguous; probably 瘧)
+126|n|P|pers|amb|瘡病 of a person (ambiguous)
+127|y|Rep,P|realm|pox|shogun's son 疱瘡; rife in capital and country, high and low
+128|n|P|pers|pox|shogun absent because of 疱瘡
+129|n|P|pers|pox|shogun's 疱瘡; vassals gather
+130|n|P|pers|pox|shogun absent, after-effects of 疱瘡
+131|n|P|pers|pox|shogun avoided shrine since 1208 because of 疱瘡 scars (retrospective)
+132|y|R|unc|pox|赤斑之瘡流布; prayers
+133|y|Rep,R|pl|pox|赤班瘡 since last month, high and low, also in Kyoto; Taizan Fukun rite
+134|n|P|pers|pox|shogun's 赤班瘡 receding; bath postponed
+135|y|R,F|unc|pox|era change: 三合 year and 赤班瘡流布 many deaths
+136|y|P,Rep|cap|pox|emperor ill with 疱瘡; rife in capital (洛陽), nobody spared
+137|n|P|pers|pox|shogun's 疱瘡 appears; prayers
+138|y|P,Rep|cap|pox|duplicate of 136 (emperor's 疱瘡; rife in capital)
+139|n|P|pers|pox|duplicate of 137
+140|n|P|pers|pox|shogun's bath after 疱瘡
+141|n|P|pers|pox|shogun's swellings after 疱瘡
+142|n|P|pers|pox|physician rewarded for treating shogun's 疱瘡 (retrospective)
+143|n|P,R|pers|pox|young lord ill with 疱瘡; Taizan Fukun rite
+144|y|P,Rep,R|unc|pox|shogun's 赤班瘡; current and widespread, nobody spared; prayers
+145|n|P|pers|pox|Sagami governor ill with 赤班瘡
+146|n|P,F|pers|pox|divination; daughter with 赤班瘡
+147|n|P|pers|pox|4-year-old heir ill with 赤班瘡 (age)
+148|n|P|pers|pox|wife ill with 赤班瘡
+149|n|P|pers|pox|疱瘡 appears in a lord
+150|n|P|pers|sore|shogun has small sores; physicians
+151|n|P|pers|sore|a lord's 瘡 (sore)
+152|n|P|pers|ocr_瘧|retired emperor's 瘡疾 cured; healer rewarded (瘧 pattern)
+153|n|P|pers|ocr_瘧|瘡病 recurs (再發): 瘧 pattern
+154|n|P|pers|ocr_瘧|healer's prayers for 瘡病: 瘧 pattern
+155|n|P|pers|pox|emperor ill: 疱瘡
+156|n|R,P|pers|pox|rites for emperor's 疱瘡
+157|n|P|pers|pox|new retired emperor: 疱瘡
+158|n|P|pers|ocr_瘧|瘡病 of retired emperor (瘧 pattern)
+159|n|P|pers|ocr_瘧|瘡病 of a retired empress (瘧 pattern)
+160|n|P|pers|ocr_瘧|crown prince's 瘡病 (瘧 pattern)
+161|n|P|pers|ocr_瘧|crown prince's 瘡病 settled (落居: 瘧 pattern)
+162|n|P|pers|ocr_瘧|瘡病 settled (落居)
+163|n|P|pers|pox|retired empress had 疱瘡; bath after recovery
+164|n|P|pers|ocr_瘧|physician diagnoses 瘡病; healer called (瘧 pattern)
+165|n|P|pers|ocr_瘧|"attack day" (發日) of 瘡病: 瘧
+166|n|P|pers|ocr_瘧|attack day (發日): 瘧
+167|n|P|pers|ocr_瘧|瘡病 settled, then recurred: 瘧
+168|n|P|pers|pox|physicians declare emperor's illness 疱瘡
+169|n|P,R|pers|pox|appointments postponed because of (emperor's) 疱瘡
+170|n|P,R|pers|pox|ceremonies curtailed after (imperial) 疱瘡 (OCR 施瘡)
+171|n|R,P|pers|pox|ceremony stopped after (imperial) 疱瘡
+172|n|R,P|pers|pox|ceremony curtailed after (imperial) 疱瘡
+173|n|P,R|pers|ocr_瘧|retired emperor's 瘡病; Taizan Fukun rite (瘧 pattern)
+174|n|P|pers|ocr_瘧|瘡病 settled (落居)
+175|n|P|pers|ocr_瘧|瘡病 settled
+176|n|P,R|pers|ocr_瘧|瘡病 for days; fever; rites
+177|n|R,P|pers|ocr_瘧|rites for 瘡病
+178|n|P,R|pers|ocr_瘧|瘡病; rites
+179|n|P|pers|ocr_瘧|attack day of 瘡病: 瘧
+180|n|P|pers|ocr_瘧|signs of 瘡病 (瘧 pattern)
+181|n|P|pers|ocr_瘧|瘡病 settled after healer
+182|y|R|realm|pox|天下赤班瘡流布; sutra copying as prayer
+183|n|P|pers|pox|consort ill with 赤班瘡
+184|n|P|pers|pox|retired emperor's 疱瘡 confirmed

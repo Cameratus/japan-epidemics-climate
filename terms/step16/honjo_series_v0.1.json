@@ -1,0 +1,146 @@
+{
+ "by_century": {
+  "600": {
+   "A": 1
+  },
+  "700": {
+   "A": 31,
+   "B_only": 1,
+   "report": 13,
+   "forecast_only": 1
+  },
+  "800": {
+   "report": 28,
+   "A": 17,
+   "B_only": 2,
+   "rite_implied": 1,
+   "forecast_only": 10
+  },
+  "900": {
+   "rite_implied": 2,
+   "report": 24,
+   "A": 2,
+   "forecast_only": 1,
+   "realm_vague_only": 1
+  },
+  "1000": {
+   "report": 15,
+   "rite_implied": 5,
+   "forecast_only": 4,
+   "realm_vague_only": 1
+  },
+  "1100": {
+   "rite_implied": 6,
+   "report": 8,
+   "forecast_only": 9,
+   "realm_vague_only": 2
+  },
+  "1200": {
+   "rite_implied": 4,
+   "report": 15,
+   "forecast_only": 8,
+   "realm_vague_only": 4
+  },
+  "1300": {
+   "report": 23,
+   "A": 1,
+   "rite_implied": 1,
+   "B_only": 1,
+   "forecast_only": 3
+  },
+  "1400": {
+   "report": 18,
+   "forecast_only": 4
+  }
+ },
+ "n_years_with_outbreak": 219,
+ "forecast_only_years": [
+  758,
+  842,
+  867,
+  869,
+  871,
+  875,
+  878,
+  880,
+  884,
+  885,
+  886,
+  957,
+  1002,
+  1031,
+  1067,
+  1070,
+  1146,
+  1147,
+  1148,
+  1149,
+  1151,
+  1152,
+  1153,
+  1182,
+  1191,
+  1223,
+  1225,
+  1229,
+  1236,
+  1262,
+  1266,
+  1284,
+  1290,
+  1301,
+  1348,
+  1398,
+  1411,
+  1425,
+  1451,
+  1465
+ ],
+ "pox_by_century": {
+  "700": {
+   "pox_outbreak_years": 4,
+   "passages_pox": 13,
+   "passages_other_sense": 1
+  },
+  "800": {
+   "pox_outbreak_years": 1,
+   "passages_other_sense": 11,
+   "passages_pox": 11
+  },
+  "900": {
+   "pox_outbreak_years": 10,
+   "passages_pox": 40,
+   "passages_other_sense": 4
+  },
+  "1000": {
+   "pox_outbreak_years": 6,
+   "pox_person_only_years": 2,
+   "passages_other_sense": 6,
+   "passages_pox": 17
+  },
+  "1100": {
+   "pox_outbreak_years": 7,
+   "pox_person_only_years": 1,
+   "passages_pox": 17,
+   "passages_other_sense": 6
+  },
+  "1200": {
+   "pox_outbreak_years": 9,
+   "pox_person_only_years": 5,
+   "passages_pox": 38,
+   "passages_other_sense": 10
+  },
+  "1300": {
+   "pox_outbreak_years": 4,
+   "pox_person_only_years": 6,
+   "passages_pox": 24,
+   "passages_other_sense": 27
+  },
+  "1400": {
+   "pox_outbreak_years": 5,
+   "pox_person_only_years": 1,
+   "passages_pox": 15,
+   "passages_other_sense": 2
+  }
+ }
+}

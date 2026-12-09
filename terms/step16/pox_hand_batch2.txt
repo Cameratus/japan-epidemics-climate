@@ -1,0 +1,65 @@
+60|y|Rep|unc|pox|疱瘡流行 around the 9th month
+61|y|R|unc|pox|era change for drought and 赤斑瘡
+62|y|Rep|realm|pox|from palace to commoners all ill with 赤斑瘡; many princes and nobles die; two princes died of 疱瘡
+63|i|R|unc|pox|era change because of 皰瘡 (OCR 瘡瘡)
+64|i|R|unc|pox|era change because of 皰瘡 (OCR 瘡瘡)
+65|i|R|unc|pox|era change because of 疱瘡
+66|y|R|unc|pox|era change because of 疱瘡 and unrest in the world
+67|y|Rep,P,R|realm|pox|emperor has 疱瘡; spreading in the realm; prayers
+68|y|Rep|unc|pox|近日疱瘡流行
+69|n|P,R|pers|pox|emperor ill, 疱瘡; purification for imperial pox (OCR 臨疱)
+70|i|R|unc|pox|era change because of 赤班瘡
+71|i|R|unc|pox|offerings to 22 shrines: prayers about 疱瘡
+72|n|P,R|pers|pox|music cancelled for emperor's 疱瘡
+73|i|R|unc|pox|offerings to 22 shrines: prayers about 疱瘡
+74|n|P|pers|pox|Minister of the Left died of 疱瘡
+75|y|Rep|realm|pox|赤斑瘡 among small children (小兒) widely reported in the realm
+76|i|R|unc|pox|era change because of 疱瘡
+77|y|Rep,R|unc|pox|疱瘡 spreading, small children affected; imperial visit postponed
+78|y|Rep|unc|pox|赤斑瘡流布 high and low fall ill
+79|n|P|pers|pox|emperor ill with 赤斑瘡 (OCR 班斑瘡)
+80|i|R|unc|pox|many prayers for 赤斑瘡
+81|n|P|pers|pox|emperor's first bath after 赤斑瘡; other deaths
+82|i|R|unc|pox|era change because of 赤斑瘡
+83|y|Rep|realm|pox|天下患豌豆瘡 popular name 裳瘡 many die young (735, Fusō)
+84|y|Rep|realm|pox|天下疱瘡; old and young in capital and country, nobody spared; emperor ill
+85|n|P|pers|amb|emperor's 瘡病 (sore or 瘧, ambiguous)
+86|y|R|pl|pox|sutra readings for 疱瘡 and 赤痢 in capital and provinces
+87|n|P|pers|pox|emperor's 皰瘡 (OCR 〓瘡)
+88|n|P|pers|amb|emperor's 瘡病 (ambiguous; monk's healing)
+89|y|Rep|unc|pox|有皰瘡患
+90|n|N|unc|ocr|garbled oracle text (瘡瘡 noise)
+91|n|N|unc|wound|miracle tale: unharmed (無瘡)
+92|y|Rep,P|realm|pox|疱瘡 epidemic; many high and low die young; Yoshitaka died of 疱瘡
+93|n|P|pers|sore|monk had a small sore before death (miracle tale)
+94|y|Rep|realm|pox|天下有皰瘡疫 (OCR 施瘡); next year realm-wide pestilence
+95|y|Rep|realm|pox|天下有皰瘡疫 (duplicate text of 94, Fusō)
+96|y|Rep|cap|pox|赤斑瘡 997-998: many deaths in capital; all ranks and ages; one man spared
+97|i|R|unc|pox|era change for last year's 赤斑瘡疫 (retrospective)
+98|y|Rep|realm|pox|天下患皰瘡疫 worst in 4th month
+99|y|Rep,P|unc|pox|赤疱瘡 in autumn; empress dies
+100|n|P|pers|pox|empress died of 皰瘡
+101|y|Rep|unc|pox|疱瘡流行 since 6th month; high and low not spared
+102|y|Rep,P|realm|pox|from emperor to commoners all ill with 赤疱瘡 (OCR 赤胞瘡); 4-year-old prince died
+103|n|P|pers|pox|crown prince (15) died of 疱瘡
+104|n|N|unc|wound|soldiers wounded (被瘡)
+105|n|P|pers|pox|retired empress (85) killed by 赤疱瘡
+106|n|N|unc|ocr|Edo-period colophon of copyist ill (瘡病), not medieval
+107|y|R|unc|pox|despite this year's 疱瘡, sumō held as precedent
+108|i|R|unc|pox|purification fixed by precedent for 疱瘡
+109|i|R|unc|pox|purification for heavenly omen and 疱瘡 (OCR 瘡疱)
+110|n|P|pers|amb|minister's 瘡病; cannot eat (ambiguous)
+111|n|P|pers|pox|retired emperor ill with 疱瘡
+112|y|R|realm|pox|amnesty because 天下疱瘡流行
+113|n|P|pers|pox|retired emperor after 疱瘡, spirit possession
+114|n|P|pers|pox|emperor has 疱瘡
+115|y|R|unc|pox|ceremony without music because of 疱瘡流行
+116|n|P|pers|pox|emperor and Taikenmon-in ill with 疱瘡
+117|i|R|unc|pox|purification for 疱瘡
+118|n|R,P|pers|pox|sutra reading for emperor's 疱瘡
+119|n|P|pers|pox|woman ill with 疱瘡 after childbirth
+120|n|P|pers|amb|Fujiwara Tadazane's 瘡病 (ambiguous)
+121|i|R|unc|pox|banquet cancelled because of 疱瘡
+122|n|P|pers|sore|minister died of a growing small sore on back (abscess)
+123|n|F|pers|sore|divination warns of 腫瘡 (swelling sores) for the ruler
+124|n|P|pers|amb|Minister of the Left's 瘡病 cured (ambiguous)

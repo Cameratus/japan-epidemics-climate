@@ -70,12 +70,60 @@ SL['ocr_more']=S('ocr_more','<p class="eyebrow">2 · What else the witnesses cau
  '<p class="cap" style="margin-top:26px">Also found: one record (864, '+J('加賀出雲兩國疾疫')+' “pestilence in Kaga and Izumo”) is split across two NDL lines, so 疾 and 疫 never met and the passage was not among the 1,072. That is a segmentation fix, not OCR.</p>')
 SL['next']=S('next','<p class="eyebrow">What follows</p><h2>Proposed next steps</h2>'+cols(
  card('Run the OCR check on all pages','Qwen vision costs about 0.01 USD per 100 lines; PaddleOCR is free. Flag every line where NDL disagrees on a disease word or era header. Needs the NDL image server (dl.ndl.go.jp) allowed in the cloud environment, or a run on Adam’s Mac.'),
- card('Tagging prompt v0.2','Two-part tag (outbreak yes/no + record type); drop severity or keep it for review only. Re-run with two families (Claude + DeepSeek or Gemini) and keep only agreed tags, as before.'),
+ card('Tagging scheme v0.2','Written: outbreak yes/implied/no + record type with Honjō’s categories; severity dropped. Applied so far by rules (all passages) and by hand (pox words). Next: a model pass with two families, keeping only agreed tags, then a Japanese historian’s check.'),
  card('Correction app, later','Kuba’s suggestion of a page-by-page correction tool (scan next to text, differences highlighted, record type label) is parked for when a Japanese historian joins: it produces the gold corpus.'))+
  '<p class="cap" style="margin-top:26px">Budget: the shared OpenRouter key has about 1 USD left (expires 14 December). The partial runs for Kimi, Qwen and DeepSeek need about 3 USD more to finish.</p>')
-order=['cover','tldr','tag_fig','tag_where','ocr_fig','ocr_example','ocr_more','next']
+
+# --- Honjō categories (v0.2) and pox close reading ---
+HS=json.load(open(T+'step16/honjo_series_v0.1.json')); PS=json.load(open(T+'step16/pox_hand_summary_v0.1.json'))
+cents=['700','800','900','1000','1100','1200','1300','1400']
+def cv(c,k):
+    d=HS['by_century'].get(c,{}); v=d.get(k,0)
+    if c=='700': v+=HS['by_century'].get('600',{}).get(k,0)
+    return v
+cats=[('A','Relief on detection (Honjō Type A): date ≈ outbreak',VERM),('report','Plain statement of illness',TEAL),('rite_implied','Only a rite “because of” illness',GOLD),('B_only','Only later tax relief (Type B)',PLUM)]
+b=[];x0=200;bw=120;gap=50;H0=470;sc=9
+for i,c in enumerate(cents):
+    x=x0+i*(bw+gap); y=H0
+    for k,lab,col in cats:
+        v=cv(c,k)
+        if v: b+=[rect(x,y-v*sc,bw,v*sc,col)]+([t(x+bw/2,y-v*sc/2+8,str(v),20,'#FFFFFF','middle',600)] if v*sc>=24 else []); y-=v*sc
+    f=cv(c,'forecast_only')
+    b+=[t(x+bw/2,H0+34,c+'s',22,INK,'middle'),t(x+bw/2,H0+66,f'forecast only: {f}',18,SOFT,'middle')]
+b+=[line(x0-10,H0,x0+8*(bw+gap),H0,INK,1),t(20,30,'Years with an outbreak, per century, by best evidence',22,INK,'start',600)]
+lx=1580-430
+for j,(k,lab,col) in enumerate(cats): b+=[rect(lx,60+j*40,26,26,col),t(lx+36,81+j*40,lab,18,INK)]
+fh=svg(1600,560,'Outbreak years per century by type of evidence',b)
+# pox figure: outbreak years vs person-only years per century
+b=[];H0=360;sc=22
+for i,c in enumerate(cents):
+    d=PS and json.load(open(T+'step16/honjo_series_v0.1.json'))['pox_by_century'].get(c,{})
+    o=d.get('pox_outbreak_years',0); p=d.get('pox_person_only_years',0); x=x0+i*(bw+gap)
+    b+=[rect(x,H0-o*sc,bw,o*sc,VERM),rect(x,H0-o*sc-p*sc,bw,p*sc,GREY)]
+    if o: b+=[t(x+bw/2,H0-o*sc/2+8,str(o),20,'#FFFFFF','middle',600)]
+    if p: b+=[t(x+bw/2,H0-o*sc-p*sc/2+8,str(p),20,'#FFFFFF','middle',600)]
+    b+=[t(x+bw/2,H0+34,c+'s',22,INK,'middle')]
+b+=[line(x0-10,H0,x0+8*(bw+gap),H0,INK,1),rect(1150,40,26,26,VERM),t(1186,61,'years with an outbreak of pox sores',18,INK),rect(1150,80,26,26,GREY),t(1186,101,'years with only named individuals ill',18,INK)]
+fp=svg(1600,400,'Pox-sore years per century',b)
+SL['honjo']=S('honjo','<p class="eyebrow">3 · Prof. Honjō’s source criticism</p><h2>Not every epidemic record dates an epidemic</h2>'+cols(
+ card('Type A: emergency relief','Food (賑給 <i>shinkyū</i>), physicians, medicine sent on detection: '+J('越後國言疫。給醫藥救之')+' <i>“Echigo reports pestilence; medicine was given”</i> (698). The record date approximates the outbreak.'),
+ card('Type B: relief after the fact','Tax exemption for exhausted regions. The date is the date of the measure, not of the outbreak, and illness may be only one cause. Honjō: Type B grows over time.'),
+ card('Forecasts and “the realm”','Rites against a <b>predicted</b> epidemic: first in 758, routine after 796. They say nothing about real outbreaks. Entries saying only 天下 <i>tenka</i> “the realm” give no real extent.'))+
+ '<p class="cap" style="margin-top:26px">Categories from Honjō Fusako’s paper (excerpt she sent on 9 December; http://hdl.handle.net/2433/250098). We added them to the tagging scheme (v0.2) and applied them in code to all 1,072 passages, without a new model run. Rules are approximate; a model or human pass should refine them.</p>')
+SL['honjo_fig']=S('honjo_fig','<p class="eyebrow">3 · What the categories do to the series</p><h2>Datable epidemics are a 700s–800s phenomenon</h2>\n'+fig(fh)+
+ '\n<p class="foot">Each bar counts years with at least one outbreak passage, coloured by the best evidence that year. Type A relief (red) is the backbone of the record before 900 and almost vanishes after it: later years rest on plain statements or on rites. Years whose only illness passages are forecast rites are listed under each bar and excluded. Our first forecast-only year is 758, exactly Honjō’s first predicted epidemic, and they cluster in the 9th century after 796, as she describes. Type B rarely stands alone in our passages, because tax relief usually comes with a report of illness.</p>')
+SL['pox_close']=S('pox_close','<p class="eyebrow">4 · Pox words read one by one</p><h2>Of 242 “sore” passages, 175 are about pox</h2>\n'+fig(fp)+
+ '\n<p class="foot">Claude read every passage with 瘡 <i>sō</i> (sore), 疱瘡/皰瘡 <i>hōsō</i>, 赤斑瘡 <i>akamogasa</i> and related words (not a model run; tags in step16). Excluded: single sores, abscesses and wounds (18), Chinese mourning idioms (3), OCR noise (6), and 40 passages of 瘡病 <i>sōbyō</i> or 瘡疾 with a fever pattern or no clear sense. After 1200, more and more pox years are known only from named people (grey): the emperor, the shogun, their families. Pox outbreak years per century stay between 4 and 10 from the 900s on.</p>')
+SL['pox_words']=S('pox_words','<p class="eyebrow">4 · What the close reading adds</p><h2>瘡病 is not pox, and the sources describe what they see</h2>'+
+ '<div class="cols"><div class="col" style="flex:0 0 180px"><img src="/_blob/cbd269d5af832a3465b6881049e0316e" width="160" height="196" style="width:160px;height:196px;object-fit:contain" alt="Two printed columns reading 新院御瘧病發 and 主上御瘧病, Zoku shigushō"></div><div class="col">'+cols(
+ card('瘡病 = 瘧病 (OCR)','On the scan the printed glyph is 瘧 <i>gyaku</i>, intermittent fever (<i>warawayami</i>), not 瘡: '+J('新院御瘧病發日')+' <i>“the day the retired emperor’s fever attack came”</i>. 26 of 40 瘡病 passages have this pattern (attack days, healers, “settled”). They belong to fevers, not pox.'),
+ card('Age and look','“Men and women under thirty all fell ill” (790, 947); sores “like millet or like beans” (947); “small children” (1226, 1243, 1452); a 4-year-old heir (1256).'),
+ card('Popular names','裳瘡 <i>mogasa</i> (735, 790), 稻目瘡 <i>inamegasa</i> and 赤疱瘡 (998), イモヤミ <i>imoyami</i> (1452), ハシカ <i>hashika</i> equated with 赤斑瘡 in a local chronicle (1405, 1441), 痘瘡 <i>tōsō</i> from 1373.'))+'</div></div>'+
+ '<p class="cap" style="margin-top:20px">These are the sources’ own categories: who falls ill, at what age, what the skin looks like, what people called it. That is the material for a study of pox terminology without retrospective diagnosis.</p>')
+order=['cover','tldr','tag_fig','tag_where','ocr_fig','ocr_example','ocr_more','honjo','honjo_fig','pox_close','pox_words','next']
+
 d=json.load(open(T+'deliver/decks/tm/project/deck.json')); d['order']=order; d['title']='Validation round: other models and a second OCR witness'
-d['createdOnFiles']={'v':1,'at':'2026-12-09T14:09:39Z'}; d['sections']={'a':{'description':'Summary','start':'cover'},'b':{'description':'Other model families','start':'tag_fig'},'c':{'description':'Second OCR witness','start':'ocr_fig'}}
+d['createdOnFiles']={'v':1,'at':'2026-12-09T14:09:39Z'}; d['sections']={'a':{'description':'Summary','start':'cover'},'b':{'description':'Other model families','start':'tag_fig'},'c':{'description':'Second OCR witness','start':'ocr_fig'},'d':{'description':'Honjō’s source categories and the pox words','start':'honjo'}}
 json.dump(d,open(OUT+'deck.json','w'),ensure_ascii=False,indent=1)
 for k in order:
     open(OUT+f'slides/{k}.html','w').write(SL[k])

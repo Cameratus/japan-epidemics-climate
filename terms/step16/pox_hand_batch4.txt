@@ -1,0 +1,57 @@
+185|y|R|unc|pox|four-corner demon rite because 疱瘡流行
+186|n|P|pers|pox|physicians rewarded for retired emperor's bath after 疱瘡 (last year)
+187|n|P|pers|pox|Kōgimon-in's 疱瘡 confirmed
+188|n|P|pers|pox|Kōgimon-in's bath after 疱瘡
+189|n|P|pers|ocr_瘧|healer rewarded for princess's 瘡病 (瘧 pattern)
+190|n|P|pers|ocr_瘧|emperor's 瘡病 "attack" (發給): 瘧
+191|n|R,P|pers|ocr_瘧|rites for emperor's 瘡病
+192|n|P|pers|ocr_瘧|瘡病 settled (落居) after healer: 瘧
+193|y|Rep|cap|pox|in the capital omens; people suffer 疱瘡; rumours of Go-Daigo's vengeful spirit
+194|y|R|unc|pox|era change for omens and 疱瘡
+195|n|P|pers|amb|emperor's 瘡病 (ambiguous; 瘧 pattern likely)
+196|n|P|pers|amb|emperor's 瘡病 (ambiguous)
+197|n|P|pers|pox|retired emperor's 疱瘡
+198|n|P|pers|sore|Ashikaga Takauji's 癰瘡 (carbuncle) before death
+199|n|P|pers|amb|瘡病 (garbled; ambiguous)
+200|n|P|pers|amb|瘡病 (garbled; ambiguous)
+201|n|P|pers|pox|physician diagnoses retired emperor's illness as 疱瘡
+202|y|R|unc|pox|dance omitted; 赤斑瘡流布 these days
+203|n|P|pers|pox|emperor's 疱瘡
+204|n|P|pers|pox|emperor recovered from 疱瘡
+205|n|P|pers|pox|emperor's bath after 疱瘡
+206|y|P,Rep|unc|pox|physician says emperor has 赤班瘡; this sore is spreading widely
+207|y|R,F|unc|pox|amnesty for 三合 and 疱瘡流行
+208|y|R|unc|pox|Ninnō rite at court, perhaps for 疱瘡流行
+209|y|R,F|unc|pox|era change for 三合 and after 赤班疱瘡 spread
+210|n|P|pers|amb|Taiheiki: Nitta Yoshisada's 瘡病 (瘧-like fever, ambiguous)
+211|n|N|unc|ocr|no pox word: ハシカジ = shikaji (Japanese grammar), false hit
+212|y|Rep|unc|pox|chronicles: omens and 疱瘡流行 (1343)
+213|n|P|pers|sore|Takauji's 癰瘡 (carbuncle)
+214|n|N|unc|ocr|ハシカ inside ニハシカバ (grammar), false hit
+215|n|P|pers|sore|惡瘡 of Hōjō's mother
+216|n|P|pers|pox|retired emperor's 疱瘡 appears
+217|n|P|pers|pox|Go-Kōgon's 疱瘡: lanced with a needle; danger; dies
+218|n|P|pers|pox|痘瘡 spots appear on Go-Kōgon; dies of 皰瘡 (OCR 瘡瘡)
+219|n|P|pers|pox|a monk ill with 疱瘡
+220|n|R,P|pers|pox|sutra reading as prayer for the shogun's 疱瘡
+221|y|Rep|realm|pox|赤斑瘡流行; 天下一同ハシカ (hashika) in a local chronicle
+222|n|N|unc|ocr|ハシカ in ハシカト (grammar), false hit
+223|n|P,R|pers|pox|モガサ precedent; archery postponed for shogun's 痘瘡
+224|y|Rep|unc|pox|many people ill: 赤斑瘡; emperor ill
+225|y|Rep|realm|pox|赤斑瘡流行; local chronicle: 天下一同ハシカ病
+226|y|R,F|unc|pox|era change for 三合 and 赤斑瘡
+227|y|R|unc|pox|era change because of 皰瘡 (OCR 疱瘡二星? 疱瘡 + comet)
+228|y|R,F|unc|pox|era change for 三合 and 赤斑瘡 (duplicate) 
+229|y|Rep|pl|pox|赤班瘡流行; small children in Kyoto die of イモヤミ (imoyami), also Hokurikudō
+230|n|N|unc|ocr|ハシカ in ハシカ〓〓 (grammar), false hit
+231|y|A,B,Rep|pl|pox|relief, medicine; Dazaifu 疫瘡大發 tribute stopped (Ruijū copy of 735)
+232|y|R,Rep|realm|pox|amnesty because 疫瘡不已; 天下患豌豆瘡 (Ruijū copy of 735)
+233|y|B|pl|pox|last winter 疫瘡; field tax waived (Ruijū copy of 736)
+234|y|A,R|pl|pox|疫瘡時行 many die; offerings, relief, medicine (Ruijū copy of 737)
+235|y|Rep|pl|pox|疫瘡大發 from Tsukushi; countless deaths (Ruijū copy of 737)
+236|y|A,Rep|pl|pox|Suō famine relief; 京畿 under-30s 豌豆瘡, popular 裳瘡 (Ruijū copy of 790)
+237|y|Rep|pl|pox|京師畿外多患皰瘡 死者甚衆 (Ruijū copy of 853)
+238|y|A,R|cap|pox|sutra reading; grain/salt to capital people with 皰瘡 (Ruijū 853)
+239|y|R,A|pl|pox|Kamo festival stopped since 皰瘡 spreads, people die; edict; Mino grain for 皰瘡 patients (Ruijū 853)
+240|n|P|pers|sore|Parhae envoy died of 瘡 (sore) in Japan
+241|n|N|unc|sore|medical students to read 治瘡方 (sore treatments)

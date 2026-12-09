@@ -1,0 +1,60 @@
+0|y|B,Rep|pl|pox|Dazaifu reports 疫瘡 widespread; asks to stop tribute (tax relief)
+1|y|Rep|realm|pox|天下患豌豆瘡 (OCR 豆豆) 夭死者多; popular name 裳瘡
+2|y|B|pl|pox|last winter 疫瘡 in Dazaifu provinces; field tax waived (retrospective)
+3|y|A,R|pl|pox|疫瘡時行 百姓多死; offerings + relief (賑)
+4|y|Rep|pl|pox|是年春疫瘡大發 from Tsukushi; countless deaths
+5|n|N|unc|metaphor|凶瘡已深 political metaphor ("the evil sore is already deep")
+6|y|Rep|pl|pox|京畿 men and women under 30 all got 豌豆瘡 (popular 裳瘡); age stated
+7|n|P|pers|sore|official long ill with 惡瘡 (malignant sore)
+8|n|N|unc|sore|治瘡記: a treatise on treating sores
+9|n|N|unc|metaphor|瘡巨之痛: mourning idiom (Liji)
+10|n|P|pers|sore|毒瘡 on the lips of one official; imperial medicine sent
+11|n|P|pers|sore|official died of 惡瘡
+12|y|Rep|pl|sore_epi|京師及畿外多患瘡 死者甚衆; compared to 737 and 814 "this sore"
+13|y|A|cap|pox|grain/salt given to capital people with 皰瘡
+14|n|P|pers|pox|official died of 皰瘡
+15|n|P|pers|pox|prince died of 疱瘡
+16|i|R|unc|pox|Kamo festival stopped because of 疱瘡 contagion (染)
+17|y|Rep|realm|pox|edict: 皰瘡 (OCR 隨瘡) epidemic spreads, people die young
+18|y|A|unc|pox|relief given to those with 疱瘡
+19|n|P|pers|pox|official died after 疱瘡
+20|n|P|pers|sore|疥瘡 (itching sores) on one official
+21|n|N|unc|metaphor|mourning idiom (Liji)
+22|n|N|unc|wound|battle wounds (瘡痍, 被瘡)
+23|n|P|pers|pox|emperor's medication for 皰瘡 (OCR 胞瘡)
+24|y|R|unc|pox|great purification to remove 皰瘡; emperor ill; 民間皰瘡轉發
+25|y|B|realm|pox|half corvée remitted for all people because of 皰瘡 (OCR 瘡瘡)
+26|y|R|unc|pox|New Year audience cancelled for last year's 皰瘡 disaster (retrospective)
+27|y|R|unc|pox|palace banquet cancelled for last year's 皰瘡 (retrospective)
+28|y|Rep|unc|pox|皰瘡 (OCR 蛇瘡) widespread, many die; children's song
+29|y|R|cap|pox|people in capital suffer 疫癘 and 皰瘡; prayers
+30|y|R|realm|pox|ceremony without music because of 天下皰瘡
+31|i|R|unc|pox|sutra readings because of 皰瘡
+32|y|R,Rep|unc|pox|purification; under-30s have small sores like millet or beans; same as 915; popular name 皰瘡
+33|y|R|pl|pox|offerings/sutras ordered in all provinces; emperor and retired emperor ill
+34|y|A|cap|pox|rice and salt to both halves of the capital for 皰瘡 and 赤痢
+35|i|R|unc|pox|amnesty as prayer against 皰瘡
+36|y|R|unc|pox|sutra reading because 皰瘡 is rife
+37|n|P|pers|pox|consort died giving birth during 疱瘡
+38|i|R|unc|pox|great purification to remove 皰瘡 disaster
+39|i|R|unc|pox|offerings to drive away 疱瘡 disaster
+40|n|P|pers|pox|Ise priestess died of 皰瘡
+41|i|R|pers|pox|vow made last autumn for the emperor's 皰瘡 (retrospective)
+42|y|B,F|realm|pox|amnesty, tax relief: against 三合 year and to relieve 皰瘡
+43|i|R|unc|pox|purification for heavenly omen and 皰瘡
+44|y|R,Rep|unc|pox|Ninnō assembly; 皰瘡 in 7th-8th month
+45|y|Rep|realm|pox|天下 suffer 疱瘡, called 稻目瘡 or 赤疱瘡; nobody spared but one man
+46|y|Rep|realm|pox|疫瘡 all year; many deaths in capital; called 赤斑瘡; all ages
+47|n|P|pers|ocr_瘧|crown prince's 瘡病 "due to attack" = 瘧病 intermittent fever (OCR 瘡 for 瘧)
+48|n|P|pers|ocr_瘧|same (瘧病 attack day)
+49|y|Rep|unc|pox|this spring people had 疱瘡
+50|n|P|pers|pox|emperor ill with 皰瘡
+51|y|B,R|unc|pox|amnesty, tax relief because of 皰瘡 and 疾疫
+52|y|Rep|unc|pox|皰瘡 since spring, worst in 4th month
+53|n|P|pers|amb|emperor's 瘡病 (pox year: pox or 瘧, ambiguous)
+54|y|Rep|realm|pox|天下患皰瘡
+55|y|Rep|realm|pox|天下有皰瘡之患
+56|i|R|pers|pox|rite from vow at last year's 皰瘡 (OCR 乾瘡)
+57|y|Rep|pl|pox|皰瘡流行; deaths from Kyushu to capital
+58|y|Rep,R|unc|pox|斑瘡流行 many deaths, unprecedented; era change for 疫瘡
+59|y|Rep,P|unc|pox|疱瘡流行; emperor ill

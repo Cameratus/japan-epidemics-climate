@@ -20,6 +20,10 @@
   "ocr_fig",
   "ocr_example",
   "ocr_more",
+  "honjo",
+  "honjo_fig",
+  "pox_close",
+  "pox_words",
   "next"
  ],
  "cover": "cover",
@@ -35,6 +39,10 @@
   "c": {
    "description": "Second OCR witness",
    "start": "ocr_fig"
+  },
+  "d": {
+   "description": "Honjō’s source categories and the pox words",
+   "start": "honjo"
   }
  },
  "faces": {
