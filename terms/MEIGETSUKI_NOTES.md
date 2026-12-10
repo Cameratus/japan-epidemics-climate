@@ -46,5 +46,44 @@ Short version, for folding into the main update. Details:
 
 ## 4. Not done
 - Meigetsuki hits are not yet classified one by one as collective or individual (only by a cue heuristic plus reading).
-- Nichiren's letters: NDL has 高祖遺文録 *Kōso ibunroku* ("Collected writings of the founder"), one volume, 1935 (PID 1131122; full-text status not checked). Recommended as a **separate testimony layer, not counted in the series**. The letters are dated editorially, and their famine and epidemic passages are apocalyptic rhetoric (e.g. 立正安国論 *Risshō ankoku ron*, "Treatise on establishing the correct teaching for the peace of the land", 1260).
 - Nichibunken's diary database refuses our server at the site level. It can be used from a browser only.
+
+## 5. Nichiren 日蓮 letters, added as a testimony layer (2026-12-10)
+
+**Edition.** 高祖遺文録 *Kōso ibunroku* ("Collected writings of the founder"), one volume, 1935, NDL PID 1131122. NDL Lab OCR, 2,570 frames.
+
+**Code and outputs.** terms/code/nichiren.py and nichiren_classify.py write terms/nichiren/ (CSVs gitignored, summary JSON in git).
+
+**Hits.** 175 disease-term hits and 103 famine-term hits. A first-pass rule classified the disease hits (to be corrected by a Japanologist):
+
+| Class | Hits | What it means |
+|---|---|---|
+| false | 21 | OCR word, not a disease. はしか is almost always はしかず ("is not equal to") or はじかみ ("ginger"); 天行 here is a bodhisattva practice. **A trap for kana-term searches.** |
+| quotation | 22 | Sutra quotations, e.g. the "seven calamities" (七難, 疾疫の難) of the Ninnō and Yakushi sutras. |
+| historical | 29 | Retellings of the past: the 6th-c. Buddhism dispute, Kūkai's 818 「天下大疫」, Indian kings. |
+| contemporary | 29 | Nichiren's own time (see below). |
+| other | 74 | Unread. |
+
+**Contemporary testimony.** It clusters in two episodes:
+- **1257–1260 (正嘉–正元).** 安國論御勘由來 *Ankokuron gokanyurai* ("Origin of the treatise on peace of the land"), colophon 1268, lists them year by year:
+  - 正嘉元年 (1257) great earthquake;
+  - 二年 (1258) great wind;
+  - 三年 great famine;
+  - 正元元年 (1259) 大疫病 "great epidemic";
+  - 同二年 (1260) 「亘四季大疫不已、萬民既超大半招死」 "the great epidemic did not cease through all four seasons; more than half of the people have already died".
+- **1277–1279 ("last year and this year").** Several letters:
+  - 日女御前御返事 *Nichinyo gozen gohenji* (Reply to the Lady Nichinyo): 「今日本國の去年今年の大疫病」 "the great epidemic of last year and this year in Japan", and 「去年今年の疫病と去正嘉の疫病とは人王始て九十餘代に並なき疫病也」 "the epidemics of last year and this year and of the past Shōka era have no equal in ninety-odd reigns".
+  - 上野殿御返事 *Ueno-dono gohenji* (colophon 1279): 「去年去去年のやくびやう」 "the epidemic of last year and the year before".
+  - 兵衛志殿御返事 *Hyōe no sakan-dono gohenji*: 「此兩三箇年は日本國の中に大疫起リて人半分減じて」 "these two or three years a great epidemic arose in Japan and the people were halved".
+  - Nichiren also records his own dysentery: 「下痢去年十二月卅日事起」 "the diarrhoea began on the 30th day of the 12th month of last year".
+
+**Comparison.**
+- Fujiki already cites Nichiren for 1259, 1260, 1276, 1278 (six letters) and 1279, with editorial dates (we have not checked which edition).
+- Our chronicle and diary series has 1256, 1259, 1260, 1277 and 1282, but **not 1278–79**. Fujikawa has 1277 and 1278.
+- So Nichiren is the main witness for 1278–79, and an independent witness for 1259–60.
+
+**Caution.**
+- "More than half died" and "the people were halved" are apocalyptic rhetoric inside an argument: disasters are punishment for persecuting the Lotus Sutra's votary.
+- These are evidence that an epidemic was perceived. They are not mortality figures.
+- Writing dates are editorial (colophons where the OCR keeps them).
+- **Keep this layer out of the yearly counts.**
