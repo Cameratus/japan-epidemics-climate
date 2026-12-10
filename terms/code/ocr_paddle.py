@@ -3,7 +3,7 @@ v0.2: strip padded with a 60 px white border (v0.1 lost many lines in text detec
 Run with /tmp/ocrenv/bin/python. Output step15/ocr_paddle_v0.2.json {key: text}"""
 import json,glob,os,cv2,logging
 from onnxocr.onnx_paddleocr import ONNXPaddleOcr
-S='/mnt/project-files/terms/step15/'
+S=os.environ.get('OCR_DIR','/mnt/project-files/terms/step15/')
 m=ONNXPaddleOcr(use_angle_cls=False,use_gpu=False)
 out={}
 for f in sorted(glob.glob(S+'lines/*.png')):

@@ -1,0 +1,23 @@
+You are helping a historian tag passages from Japanese court chronicles (kanbun, 8th–15th c.; some entries come from Edo-period compilations that quote earlier diaries and chronicles). The text is raw OCR of printed editions: expect OCR errors and do not correct them.
+
+Below is ONE passage. It contains at least one illness-related word found by a keyword search (HIT WORDS). Say what the passage records about illness. Use only the passage. Do not add outside facts. Do not diagnose modern diseases.
+
+Source-critical categories follow Prof. Honjō Fusako: Type A records (emergency relief on detection: food 賑給/賑恤, physicians 遣醫, medicine 給醫藥/給藥/湯藥) date an outbreak closely; Type B records (relief after the fact: tax or labour exemption 免調/免庸/免租/免出擧/免除/復) do not date it and illness may be only one cause; rites against a PREDICTED illness (占, 卜, 陰陽寮, 可有疫氣, 三合, 未然) say nothing about a real outbreak; entries that say only 天下 "the realm" give no real extent.
+
+Return ONLY a JSON object, no prose, with these keys:
+- "outbreak": "yes" (illness among many people is stated for the time of the entry or the preceding months), "implied" (a rite, measure or cancellation is said to be held BECAUSE OF current illness, e.g. 依疾疫, 爲疫癘, 以皰瘡), "no" (no outbreak: forecast only, named persons only, other sense), or "unclear".
+- "outbreak_evidence": shortest verbatim substring supporting "outbreak", or null.
+- "when": "now", "earlier" (the passage reports illness of an earlier period: 去年, 自去冬, 頃年, 先是), or "unclear".
+- "record_types": list of all that apply: "A_emergency", "B_posthoc", "rite" (sutra reading, offerings, purification, prayers, amnesty as prayer, cancellation of ceremonies), "era_change", "forecast", "report" (plain statement that illness occurred), "personal" (named individuals ill or dead), "not_illness" (the hit word has another sense: wound, idiom, name, OCR noise).
+- "record_types_evidence": shortest verbatim substring for the most important record type, or null.
+- "extent": "named_places" (named provinces, 諸國, 五畿七道, 京, 畿內), "capital", "realm_vague" (only 天下/世間 with no place named), "persons", or "unclear".
+- "extent_evidence": verbatim substring or null.
+- "deaths": true if deaths from illness are stated; "deaths_evidence": verbatim or null.
+- "disease_words": list of illness words exactly as written in the passage.
+- "word_senses": object mapping each disease word to one of "illness_of_many", "illness_of_persons", "sore_or_wound_of_person", "idiom_or_metaphor", "name_or_other", "unclear".
+- "who_fell_ill": verbatim words that say which people fell ill (age, sex, rank, children, e.g. 年卅已下, 小兒, 男女, 貴賤), or null.
+- "symptoms": verbatim words describing signs of the illness (e.g. 其瘡爲體。或如粟。或如豆), or null.
+- "popular_name": verbatim words giving what people called the illness (e.g. 俗曰裳瘡, 世號之稻目瘡, 謂之赤斑瘡), or null.
+- "cited_source": verbatim title of an older text that the passage says it quotes, or null.
+- "gloss": one short English sentence saying what the passage records about illness.
+Rules: every *_evidence string and every value of who_fell_ill, symptoms and popular_name must be copied exactly from the passage (same characters, including OCR errors). If unsure, prefer "unclear" and null.

@@ -1,0 +1,57 @@
+{
+ "700": {
+  "A_emergency": 35,
+  "ob": 46,
+  "pers": 3,
+  "B_posthoc": 5,
+  "forecast": 1,
+  "passages": 128
+ },
+ "800": {
+  "ob": 50,
+  "B_posthoc": 16,
+  "A_emergency": 20,
+  "pers": 12,
+  "forecast": 22,
+  "passages": 271
+ },
+ "900": {
+  "ob": 29,
+  "forecast": 6,
+  "pers": 13,
+  "A_emergency": 2,
+  "B_posthoc": 2,
+  "passages": 164
+ },
+ "1000": {
+  "ob": 21,
+  "forecast": 4,
+  "pers": 7,
+  "B_posthoc": 1,
+  "passages": 80
+ },
+ "1100": {
+  "ob": 14,
+  "pers": 12,
+  "forecast": 7,
+  "passages": 69
+ },
+ "1200": {
+  "ob": 18,
+  "pers": 38,
+  "forecast": 11,
+  "passages": 150
+ },
+ "1300": {
+  "pers": 29,
+  "ob": 25,
+  "forecast": 3,
+  "passages": 133
+ },
+ "1400": {
+  "pers": 12,
+  "forecast": 4,
+  "ob": 20,
+  "passages": 75
+ }
+}

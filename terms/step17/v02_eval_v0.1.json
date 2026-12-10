@@ -1,0 +1,437 @@
+{
+ "runs": {
+  "anthropic_claude_haiku_5_5": 1071,
+  "deepseek_deepseek_v4_1_flash": 1072,
+  "google_gemini_3_7_flash": 1070
+ },
+ "pairwise": {
+  "claude_vs_deepseek": {
+   "n": 1071,
+   "outbreak_agree": 0.824,
+   "outbreak_kappa": 0.671,
+   "rt_A_emergency": {
+    "agree": 0.953,
+    "kappa": 0.798,
+    "n_a": 154,
+    "n_b": 132
+   },
+   "rt_B_posthoc": {
+    "agree": 0.937,
+    "kappa": 0.54,
+    "n_a": 110,
+    "n_b": 45
+   },
+   "rt_rite": {
+    "agree": 0.89,
+    "kappa": 0.778,
+    "n_a": 504,
+    "n_b": 458
+   },
+   "rt_forecast": {
+    "agree": 0.951,
+    "kappa": 0.766,
+    "n_a": 139,
+    "n_b": 113
+   },
+   "rt_personal": {
+    "agree": 0.878,
+    "kappa": 0.691,
+    "n_a": 314,
+    "n_b": 267
+   },
+   "rt_not_illness": {
+    "agree": 0.87,
+    "kappa": 0.497,
+    "n_a": 205,
+    "n_b": 116
+   },
+   "rt_report": {
+    "agree": 0.73,
+    "kappa": 0.482,
+    "n_a": 720,
+    "n_b": 471
+   },
+   "rt_era_change": {
+    "agree": 0.968,
+    "kappa": 0.63,
+    "n_a": 61,
+    "n_b": 35
+   },
+   "extent_agree": 0.81,
+   "extent_kappa": 0.753
+  },
+  "claude_vs_gemini": {
+   "n": 1069,
+   "outbreak_agree": 0.814,
+   "outbreak_kappa": 0.642,
+   "rt_A_emergency": {
+    "agree": 0.955,
+    "kappa": 0.804,
+    "n_a": 154,
+    "n_b": 128
+   },
+   "rt_B_posthoc": {
+    "agree": 0.937,
+    "kappa": 0.535,
+    "n_a": 109,
+    "n_b": 44
+   },
+   "rt_rite": {
+    "agree": 0.904,
+    "kappa": 0.806,
+    "n_a": 504,
+    "n_b": 473
+   },
+   "rt_forecast": {
+    "agree": 0.953,
+    "kappa": 0.778,
+    "n_a": 139,
+    "n_b": 117
+   },
+   "rt_personal": {
+    "agree": 0.881,
+    "kappa": 0.707,
+    "n_a": 312,
+    "n_b": 293
+   },
+   "rt_not_illness": {
+    "agree": 0.864,
+    "kappa": 0.416,
+    "n_a": 205,
+    "n_b": 70
+   },
+   "rt_report": {
+    "agree": 0.641,
+    "kappa": 0.357,
+    "n_a": 718,
+    "n_b": 352
+   },
+   "rt_era_change": {
+    "agree": 0.978,
+    "kappa": 0.778,
+    "n_a": 61,
+    "n_b": 48
+   },
+   "extent_agree": 0.791,
+   "extent_kappa": 0.727
+  },
+  "deepseek_vs_gemini": {
+   "n": 1070,
+   "outbreak_agree": 0.901,
+   "outbreak_kappa": 0.806,
+   "rt_A_emergency": {
+    "agree": 0.987,
+    "kappa": 0.939,
+    "n_a": 132,
+    "n_b": 128
+   },
+   "rt_B_posthoc": {
+    "agree": 0.987,
+    "kappa": 0.834,
+    "n_a": 44,
+    "n_b": 44
+   },
+   "rt_rite": {
+    "agree": 0.893,
+    "kappa": 0.782,
+    "n_a": 459,
+    "n_b": 474
+   },
+   "rt_forecast": {
+    "agree": 0.976,
+    "kappa": 0.874,
+    "n_a": 114,
+    "n_b": 118
+   },
+   "rt_personal": {
+    "agree": 0.94,
+    "kappa": 0.845,
+    "n_a": 267,
+    "n_b": 293
+   },
+   "rt_not_illness": {
+    "agree": 0.94,
+    "kappa": 0.625,
+    "n_a": 116,
+    "n_b": 70
+   },
+   "rt_report": {
+    "agree": 0.863,
+    "kappa": 0.713,
+    "n_a": 469,
+    "n_b": 352
+   },
+   "rt_era_change": {
+    "agree": 0.982,
+    "kappa": 0.762,
+    "n_a": 35,
+    "n_b": 48
+   },
+   "extent_agree": 0.835,
+   "extent_kappa": 0.783
+  }
+ },
+ "vs_rules": {
+  "claude": {
+   "n": 1071,
+   "A_emergency": {
+    "agree": 0.93,
+    "kappa": 0.682,
+    "rules": 115,
+    "model": 154,
+    "both": 97
+   },
+   "B_posthoc": {
+    "agree": 0.913,
+    "kappa": 0.333,
+    "rules": 37,
+    "model": 110,
+    "both": 27
+   },
+   "forecast": {
+    "agree": 0.953,
+    "kappa": 0.78,
+    "rules": 119,
+    "model": 139,
+    "both": 104
+   }
+  },
+  "deepseek": {
+   "n": 1072,
+   "A_emergency": {
+    "agree": 0.962,
+    "kappa": 0.813,
+    "rules": 115,
+    "model": 132,
+    "both": 103
+   },
+   "B_posthoc": {
+    "agree": 0.968,
+    "kappa": 0.569,
+    "rules": 37,
+    "model": 45,
+    "both": 24
+   },
+   "forecast": {
+    "agree": 0.972,
+    "kappa": 0.856,
+    "rules": 120,
+    "model": 114,
+    "both": 102
+   }
+  },
+  "gemini": {
+   "n": 1070,
+   "A_emergency": {
+    "agree": 0.96,
+    "kappa": 0.8,
+    "rules": 115,
+    "model": 128,
+    "both": 100
+   },
+   "B_posthoc": {
+    "agree": 0.973,
+    "kappa": 0.628,
+    "rules": 37,
+    "model": 44,
+    "both": 26
+   },
+   "forecast": {
+    "agree": 0.976,
+    "kappa": 0.877,
+    "rules": 120,
+    "model": 118,
+    "both": 106
+   }
+  }
+ },
+ "vs_hand": {
+  "claude": {
+   "n": 242,
+   "hand_total": 242,
+   "outbreak_agree": 0.831,
+   "outbreak_kappa": 0.693,
+   "confusion": {
+    "Y->Y": 103,
+    "N->N": 98,
+    "Y->U": 8,
+    "N->U": 16,
+    "N->Y": 16,
+    "Y->N": 1
+   },
+   "rt_A_emergency": {
+    "agree": 0.963,
+    "kappa": 0.649,
+    "hand": 9,
+    "model": 18
+   },
+   "rt_B_posthoc": {
+    "agree": 0.967,
+    "kappa": 0.621,
+    "hand": 7,
+    "model": 15
+   },
+   "rt_rite": {
+    "agree": 0.831,
+    "kappa": 0.629,
+    "hand": 76,
+    "model": 93
+   },
+   "rt_forecast": {
+    "agree": 0.979,
+    "kappa": 0.695,
+    "hand": 8,
+    "model": 9
+   },
+   "rt_personal": {
+    "agree": 0.851,
+    "kappa": 0.701,
+    "hand": 125,
+    "model": 143
+   },
+   "rt_not_illness": {
+    "agree": 0.905,
+    "kappa": 0.488,
+    "hand": 14,
+    "model": 35
+   },
+   "rt_report": {
+    "agree": 0.479,
+    "kappa": 0.18,
+    "hand": 53,
+    "model": 179
+   },
+   "pox_passages_with_who": 86,
+   "pox_passages_with_symptoms": 12,
+   "pox_passages_with_popular_name": 24,
+   "n_pox_hand": 174
+  },
+  "deepseek": {
+   "n": 242,
+   "hand_total": 242,
+   "outbreak_agree": 0.942,
+   "outbreak_kappa": 0.886,
+   "confusion": {
+    "Y->Y": 109,
+    "N->N": 119,
+    "Y->N": 3,
+    "N->Y": 6,
+    "N->U": 5
+   },
+   "rt_A_emergency": {
+    "agree": 0.988,
+    "kappa": 0.851,
+    "hand": 9,
+    "model": 12
+   },
+   "rt_B_posthoc": {
+    "agree": 0.979,
+    "kappa": 0.656,
+    "hand": 7,
+    "model": 8
+   },
+   "rt_rite": {
+    "agree": 0.897,
+    "kappa": 0.759,
+    "hand": 76,
+    "model": 75
+   },
+   "rt_forecast": {
+    "agree": 0.971,
+    "kappa": 0.216,
+    "hand": 8,
+    "model": 1
+   },
+   "rt_personal": {
+    "agree": 0.917,
+    "kappa": 0.834,
+    "hand": 125,
+    "model": 135
+   },
+   "rt_not_illness": {
+    "agree": 0.967,
+    "kappa": 0.748,
+    "hand": 14,
+    "model": 20
+   },
+   "rt_report": {
+    "agree": 0.86,
+    "kappa": 0.659,
+    "hand": 53,
+    "model": 83
+   },
+   "pox_passages_with_who": 90,
+   "pox_passages_with_symptoms": 4,
+   "pox_passages_with_popular_name": 7,
+   "n_pox_hand": 174
+  },
+  "gemini": {
+   "n": 242,
+   "hand_total": 242,
+   "outbreak_agree": 0.979,
+   "outbreak_kappa": 0.959,
+   "confusion": {
+    "Y->Y": 108,
+    "N->N": 129,
+    "Y->N": 4,
+    "N->U": 1
+   },
+   "rt_A_emergency": {
+    "agree": 0.983,
+    "kappa": 0.81,
+    "hand": 9,
+    "model": 13
+   },
+   "rt_B_posthoc": {
+    "agree": 0.983,
+    "kappa": 0.742,
+    "hand": 7,
+    "model": 9
+   },
+   "rt_rite": {
+    "agree": 0.81,
+    "kappa": 0.571,
+    "hand": 76,
+    "model": 84
+   },
+   "rt_forecast": {
+    "agree": 0.983,
+    "kappa": 0.706,
+    "hand": 8,
+    "model": 6
+   },
+   "rt_personal": {
+    "agree": 0.921,
+    "kappa": 0.842,
+    "hand": 125,
+    "model": 144
+   },
+   "rt_not_illness": {
+    "agree": 0.992,
+    "kappa": 0.919,
+    "hand": 14,
+    "model": 12
+   },
+   "rt_report": {
+    "agree": 0.955,
+    "kappa": 0.875,
+    "hand": 53,
+    "model": 62
+   },
+   "pox_passages_with_who": 91,
+   "pox_passages_with_symptoms": 5,
+   "pox_passages_with_popular_name": 5,
+   "n_pox_hand": 174
+  }
+ },
+ "grounded": {
+  "anthropic_claude_haiku_5_5": 0.9468,
+  "deepseek_deepseek_v4_1_flash": 0.9925,
+  "google_gemini_3_7_flash": 0.9972
+ },
+ "cost_usd": {
+  "anthropic_claude_haiku_5_5": 0.318,
+  "deepseek_deepseek_v4_1_flash": 0.175,
+  "google_gemini_3_7_flash": 3.978
+ }
+}

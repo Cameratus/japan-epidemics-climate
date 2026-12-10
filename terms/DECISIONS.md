@@ -116,3 +116,11 @@
 - 瘡病 = OCR of 瘧病 (intermittent fever): verified on the scan for 3 passages (991108 fr214, fr297; 991095 fr568; images step16/check_nue/). All 40 瘡病 hits are NOT pox: the earlier "瘡病" term counts belong to fevers.
 - Ruijū kokushi pox copies re-dated by hand (layer-1 years 740/751/785/850 -> 735–737, 790, 853).
 - Deck: 4 slides added to https://claude.ai/artifact/GyQo5c2RzserqYnHbywZKX (honjo, honjo_fig, pox_close, pox_words).
+
+## 2026-12-10 — Round 3: v0.2 tagging (3 models), second OCR on pox lines, talk deck + report
+- Tagging v0.2 (prompt JP-EPI-TAG v0.2, Honjō categories) run on all 1,072 passages by Claude Haiku 5.5, DeepSeek V4.1 Flash (reasoning none) and Gemini 3.7 Flash (default reasoning; 'none' gives HTTP 400). Cost ≈ 0.32 + 0.18 + 3.98 USD. Files step17/tags_v02_*.jsonl; eval code/v02_eval.py -> step17/v02_eval_v0.1.json; DeepSeek∩Gemini per-century record types step17/consensus_by_century_v0.1.json.
+- Agreement with Claude's close reading of 242 pox passages (outbreak κ): Gemini 0.96, DeepSeek 0.89, Haiku 0.69. Haiku over-tags report and Type B. Type B is the least stable category for all models. Rule adopted: keep tags where two families agree.
+- Consensus Type A years: 700s 35, 800s 20, 900s 2, later 0; Type B peaks 800s (16); forecasts 800s (22). Confirms Honjō's decay of the reporting system.
+- Second OCR (step18): 370 lines with pox/fever glyphs from 174 frames, images via built-in browser on Adam's Mac (code/ocr2_pick.py, ocr2_compare.py; tiles mapped by capture order, not mask matching). NDL has 瘡病 in 40 lines; Paddle reads 瘧病 in 21, Qwen in 13, both in 8. Scan check of 12 lines: all 瘧, including lines where all three machines read 瘡 (step18/syobyo_montage_12lines.png). Decision: never trust machine consensus on 瘡/瘧; scan or context decides; 瘡病 is not counted as pox.
+- Framing (Adam, 2026-12-09): main result = pox terminology without retrospective diagnosis; climate null secondary. Literature anchors: Newfield, Duggan & Poinar 2022 (JRA), Mühlemann et al. 2020, Düx et al. 2020; Japanese side Hamano 2004, Fujiki chronology, Honjō 2022/2023.
+- Deliverables: talk deck https://claude.ai/artifact/F1k4UjN2aRYL1rq5FgQsm3 (sources deliver/decks/talk1211/build.py) and 8-page report deliver/report1210/Pox_without_diagnosis_report_2026-12-10.pdf (make_report.py).

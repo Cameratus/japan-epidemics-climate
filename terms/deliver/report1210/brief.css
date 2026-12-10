@@ -1,0 +1,37 @@
+  @page { size: A4; margin: 22mm 22mm 20mm 22mm; }
+  :root { --ink:#1E1E1E; --grey:#5a5a5a; --navy:#224190; --yellow:#F9E061; --ysoft:#FDF6D2; --rule:#e2e2e2; }
+  html { font-family: "Carlito", "Calibri", sans-serif; font-size: 11.4pt; color: var(--ink); line-height: 1.55; }
+  body { margin: 0; }
+  h1, h2, h3 { font-family: "Caladea", "Cambria", serif; font-weight: 400; color: var(--ink); line-height: 1.2; }
+  h1 { font-size: 25pt; margin: 0 0 6pt; letter-spacing: -0.2pt; }
+  .kicker { font-size: 9.5pt; letter-spacing: 1.4pt; text-transform: uppercase; color: var(--navy); font-weight: 700; margin-bottom: 10pt; }
+  .kicker span { display:inline-block; width: 22pt; height: 6pt; background: var(--yellow); border-radius: 3pt; margin-right: 8pt; vertical-align: middle; }
+  .lead { font-size: 13pt; line-height: 1.5; margin: 14pt 0 6pt; color: var(--ink); }
+  .meta { font-size: 9.5pt; color: var(--grey); margin-bottom: 4pt; }
+  h2 { font-size: 17pt; margin: 26pt 0 8pt; padding-top: 2pt; break-after: avoid; break-inside: avoid; }
+  h2::before { content: ""; display:block; width: 30pt; height: 4pt; background: var(--yellow); border-radius: 2pt; margin-bottom: 9pt; }
+  h3 { font-size: 13.2pt; margin: 18pt 0 4pt; break-after: avoid; }
+  p { margin: 0 0 8pt; orphans: 3; widows: 3; }
+  .fig { margin: 12pt 0 4pt; break-inside: avoid; }
+  .fig img { width: 76%; display: block; margin: 0 auto; }
+  .fig svg { display:block; width: 86%; margin: 0 auto; }
+  .caption { font-size: 9.3pt; color: var(--grey); margin: 5pt 0 10pt; text-align:center; }
+  table { width: 100%; border-collapse: collapse; margin: 8pt 0 10pt; font-size: 10.3pt; line-height: 1.38; break-inside: avoid; }
+  th { text-align: left; font-weight: 700; color: var(--navy); border-bottom: 1.5pt solid var(--navy); padding: 5pt 8pt 5pt 0; }
+  td { border-bottom: 0.6pt solid var(--rule); padding: 6pt 8pt 6pt 0; vertical-align: top; }
+  ol.steps { padding-left: 0; list-style: none; counter-reset: s; margin: 6pt 0 10pt; }
+  ol.steps li { counter-increment: s; position: relative; padding: 9pt 12pt 9pt 40pt; margin-bottom: 7pt; background: var(--ysoft); border-radius: 8pt; break-inside: avoid; }
+  ol.steps li::before { content: counter(s); position: absolute; left: 12pt; top: 8pt; width: 19pt; height: 19pt; border-radius: 50%; background: var(--yellow); text-align:center; font-weight:700; line-height: 19pt; font-size: 10.5pt; }
+  blockquote { break-before: avoid; margin: 6pt 0 12pt; padding: 2pt 0 2pt 13pt; border-left: 3pt solid var(--yellow); font-size: 10.2pt; line-height: 1.48; color: #333; }
+  blockquote p { margin: 0 0 6pt; break-inside: avoid; }
+  .ref { color: var(--grey); white-space: nowrap; }
+  .note { font-size: 10pt; color: var(--grey); }
+  .avoid { break-inside: avoid; }
+  .sources { font-size: 9.6pt; color: var(--grey); border-top: 0.6pt solid var(--rule); padding-top: 8pt; margin-top: 24pt; }
+  ul { margin: 0 0 8pt; padding-left: 16pt; }
+  li { margin-bottom: 3pt; break-inside: avoid; }
+  p:has(+ ul), p:has(+ ol) { break-after: avoid; }
+  ul li::marker { color: var(--navy); }
+  .box { background: var(--ysoft); border-radius: 8pt; padding: 10pt 14pt; margin: 10pt 0 12pt; break-inside: avoid; }
+  .box p:last-child { margin-bottom: 0; }
+  .pagebreak { break-before: page; }

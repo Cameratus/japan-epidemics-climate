@@ -1,0 +1,66 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-10T01:30:00Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "Pox without diagnosis: medieval Japanese sources, 700–1467",
+ "order": [
+  "cover",
+  "tldr",
+  "why",
+  "data",
+  "p737",
+  "vocab",
+  "two",
+  "who",
+  "senses",
+  "ocr",
+  "honjo",
+  "machines",
+  "climate",
+  "new",
+  "next"
+ ],
+ "cover": "cover",
+ "sections": {
+  "a": {
+   "description": "Question",
+   "start": "cover"
+  },
+  "b": {
+   "description": "What the sources say",
+   "start": "p737"
+  },
+  "c": {
+   "description": "How far we can trust the reading",
+   "start": "ocr"
+  },
+  "d": {
+   "description": "Results and next steps",
+   "start": "climate"
+  }
+ },
+ "faces": {
+  "eb-garamond": {
+   "family": "EB Garamond",
+   "href": "https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400..700&display=swap"
+  },
+  "ibm-plex-sans": {
+   "family": "IBM Plex Sans",
+   "href": "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&display=swap"
+  },
+  "noto-serif-jp": {
+   "family": "Noto Serif JP",
+   "href": "https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

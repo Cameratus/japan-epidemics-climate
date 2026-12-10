@@ -3,7 +3,7 @@ Usage: PILOT_BUDGET_USD=<cap> python3 -I ocr_vision.py <model> ; output step15/o
 import json,glob,os,sys,re,base64,concurrent.futures as cf
 sys.path.insert(0,'/mnt/project-files/pilot/code')
 from orclient import chat
-S='/mnt/project-files/terms/step15/'; MODEL=sys.argv[1]; slug=re.sub(r'[^a-z0-9]+','_',MODEL.lower()).strip('_')
+S=os.environ.get('OCR_DIR','/mnt/project-files/terms/step15/'); MODEL=sys.argv[1]; slug=re.sub(r'[^a-z0-9]+','_',MODEL.lower()).strip('_')
 PROMPT=open('/mnt/project-files/terms/prompts/JP-OCR-VIS_v0.1.md').read()
 out_f=S+f'ocr_vis_{slug}_v0.1.json'; out=json.load(open(out_f)) if os.path.exists(out_f) else {}
 def one(f):
