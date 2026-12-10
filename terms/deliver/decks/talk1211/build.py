@@ -99,8 +99,8 @@ fE=svg(1600,550,'Agreement of three model families with the close reading',b)
 
 
 # ---------- Figure F: other named diseases per century (outbreak years), bubbles ----------
-famrows=[('pestilence','疫 · 疾疫 · 疫癘 …','unnamed “pestilence”',SOFT),('pox','疱瘡 · 皰瘡 · 豌豆瘡 …','blister / pox sores',TEAL),('red','赤斑瘡 · 班瘡 · ハシカ','red-spot sores',VERM),
-         ('cough','咳 · 咳病 · 咳逆','cough illness',GOLD),('threeday','三日病','“three-day illness”',PLUM),('dysentery','痢 · 痢病 · 赤痢','dysentery',GREY)]
+famrows=[('pestilence','疫 · 疾疫 · 疫癘 …','unnamed “pestilence”',SOFT),('pox','疱瘡 · 皰瘡 · 豌豆瘡 …','blister / pox sores  ★',TEAL),('red','赤斑瘡 · 班瘡 · ハシカ','red-spot sores  ★',VERM),
+         ('cough','咳 · 咳病 · 咳逆','cough illness',GOLD),('threeday','三日病','“three-day illness”',PLUM),('dysentery','痢 · 痢病 · 赤痢','flux, diarrhoea',GREY)]
 FD={f['key']:f for f in FAMS['families']}
 b=[];x0=380;dx=112;y0=95;dy=70
 for i,c in enumerate(cents): b+=[t(x0+i*dx,40,c+'s',20,SOFT,'middle')]
@@ -112,7 +112,8 @@ for gi,(k,jp,gl,col) in enumerate(famrows):
     b+=[t(x0+7*dx+80,y+8,gl,20,SOFT)]
 y=y0+len(famrows)*dy+10; b+=[line(x0-50,y-30,x0+7*dx+50,y-30,INK,1),t(20,y+8,'all outbreak years',20,INK,'start',600)]
 for i,c in enumerate(cents): b+=[t(x0+i*dx,y+8,str(FAMS['outbreak_years_by_century'][c]),20,INK,'middle',600)]
-fF=svg(1600,y+30,'Outbreak years per century by the name the sources give',b)
+b+=[t(20,y+48,'★ The words of these two rows are the ones shown one by one on the vocabulary slide; there counted as passages, here as outbreak years.',18,SOFT)]
+fF=svg(1600,y+62,'Outbreak years per century by the name the sources give',b)
 # ---------- Figure G: rhythm, outbreak years per century, with a European benchmark ----------
 b=[];x0=200;bw=120;gap=50;H0=380;sc=6
 for i,c in enumerate(cents):
@@ -181,7 +182,7 @@ SL['ocr']=S('ocr','<p class="eyebrow">The OCR trap</p><h2>瘡病 “sore illness
  card('What the machines say',f'NDL’s OCR prints 瘡病 in {OC["NDL_瘡病_lines"]} lines. PaddleOCR reads 瘧病 in {OC["NDL_瘡病_witness_reads_瘧病"]["Paddle"]}, a Qwen vision model in {OC["NDL_瘡病_witness_reads_瘧病"]["Qwen-VL"]}, both only in {OC["NDL_瘡病_both_witnesses_瘧"]}. In all 12 lines shown, the scan has 瘧, including lines where all three machines agree on 瘡.')+
  '</div></div><p class="cap" style="margin-top:18px">Lesson: machine agreement is not proof; the printed page is. Mostly in <i>Zoku shigushō</i>, an 18th-century compilation of 13th–14th-century records.</p>')
 SL['honjo']=S('honjo','<p class="eyebrow">Source criticism after Honjō Fusako</p><h2>Not every epidemic record dates an epidemic</h2>\n'+fig(fD)+
- '\n<p class="foot">Years per century in which two model families (DeepSeek and Gemini) agree that a passage is: emergency relief sent when an outbreak was reported (Type A; the date approximates the outbreak); tax relief granted afterwards (Type B; the date is the measure’s); or a rite against a <b>predicted</b> epidemic (first in 758, routine after 796). Categories from Honjō’s work; she warned against reading the series causally. Type A vanishes after 900: the reporting system that made early epidemics datable decayed.</p>')
+ '\n<p class="foot">Years per century in which two model families (DeepSeek and Gemini) agree that a passage is: emergency relief sent when an outbreak was reported (Type A; the date approximates the outbreak); tax relief granted afterwards (Type B; the date is the measure’s); or a rite against a <b>predicted</b> epidemic (first in 758, routine after 796). Categories from Honjō Fusako’s work; she warned against reading the series causally. Type A vanishes after 900: the reporting system that made early epidemics datable decayed.</p>')
 SL['machines']=S('machines','<p class="eyebrow">Can machines do this reading?</p><h2>Two of three model families match a close reading</h2>\n'+fig(fE)+
  '\n<p class="foot">Cohen’s κ between each model and the hand reading of 242 pox passages (prompt JP-EPI-TAG v0.2, temperature 0, same text for all). Gemini and DeepSeek agree strongly on whether an outbreak is going on (0.96, 0.89) and on personal illness; Claude Haiku over-tags “report” and Type B. Type B is the hardest category for every model, as one would expect from a judgment about timing. Whole run, all 1,072 passages: about 4.5 USD for three models.</p>')
 SL['climate']=S('climate','<p class="eyebrow">A secondary result</p><h2>No robust link with climate, and why that is not the point</h2>'+cols(
@@ -206,7 +207,7 @@ SL['others']=S('others','<p class="eyebrow">Beyond pox</p><h2>Most epidemics hav
 SL['rhythm']=S('rhythm','<p class="eyebrow">A society without plague?</p><h2>Epidemics as part of the rhythm of life, and how far that is the sources</h2>\n'+fig(fG,1400)+
  cols(card('What Japan shows','No plague in our record, yet an outbreak somewhere every 2–5 years for seven centuries: pox, red-spot sores, coughs, nameless pestilence. Courts answered with relief, rites, era changes.'),
       card('But Europe recorded too','Carolingian annals and capitularies yield about 32 epidemics in c.750–950 (Newfield 2010); Irish annals name a dozen diseases (Grace 2018). The quiet of early medieval Europe is partly a gap in historiography.'),
-      card('The real difference','Japan’s 8th–9th-c. state collected provincial reports, as Honjō shows; when that ended after 900, frequency fell to European levels. Source production, not only disease, sets the rhythm.'),mt=10))
+      card('The real difference','Japan’s 8th–9th-c. state collected provincial reports, as Honjō Fusako shows; when that ended after 900, frequency fell to European levels. Source production, not only disease, sets the rhythm.'),mt=10))
 SL['japanologist']=S('japanologist','<p class="eyebrow">What needs a historian of Japan</p><h2>Four things we cannot do alone</h2>'+cols(
  card('Own the readings','Our reference reading of 242 pox passages is Claude’s. A specialist must check it, and the record-type categories, before any number is published.'),
  card('Vernacular and kana texts','<i>Eiga monogatari</i> (kana names for pox and red pox), Nichiren’s letters, mixed-script diaries: our kanji search misses them, and kana searches fail (<i>hashika</i> “measles” is mostly <i>hashikazu</i> “is not equal to”).'),
