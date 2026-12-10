@@ -11,6 +11,7 @@ HAND=[json.loads(l) for l in open(T+'step16/pox_handtags_v0.1.jsonl')]
 PS=json.load(open(T+'step16/pox_hand_summary_v0.1.json')); HS=json.load(open(T+'step16/honjo_series_v0.1.json'))
 EV=json.load(open(T+'step17/v02_eval_v0.1.json')); CONS=json.load(open(T+'step17/consensus_by_century_v0.1.json'))
 OC=json.load(open(T+'step18/ocr2_compare_v0.1.json'))['summary']
+FAMS=json.load(open(T+'step19/families_v0.1.json')); SER=json.load(open(T+'step19/series_v0.5.json'))
 def S(id,body,cls=''): return f'<section id="{id}" class="{cls}">\n{body}\n</section>\n'
 def card(h,p): return f'<div class="card"><h3>{h}</h3><p>{p}</p></div>'
 def cols(*c,mt=0): return '<div class="cols"'+(f' style="margin-top:{mt}px"' if mt else '')+'>'+''.join(c)+'</div>'
@@ -95,16 +96,56 @@ for j,(m,ml) in enumerate(mods): b+=[rect(1380,30+j*34,22,22,[TEAL,GOLD,GREY][j]
 b+=[line(x0e+W*0.8,20,x0e+W*0.8,520,GRID,1,'stroke-dasharray="4 4"'),t(x0e+W*0.8,540,'0.8 = strong agreement',16,SOFT,'middle'),line(x0e,20,x0e,520,INK,1)]
 fE=svg(1600,550,'Agreement of three model families with the close reading',b)
 
+
+# ---------- Figure F: other named diseases per century (outbreak years), bubbles ----------
+famrows=[('pestilence','疫 · 疾疫 · 疫癘 …','unnamed “pestilence”',SOFT),('pox','疱瘡 · 皰瘡 · 豌豆瘡 …','blister / pox sores',TEAL),('red','赤斑瘡 · 班瘡 · ハシカ','red-spot sores',VERM),
+         ('cough','咳 · 咳病 · 咳逆','cough illness',GOLD),('threeday','三日病','“three-day illness”',PLUM),('dysentery','痢 · 痢病 · 赤痢','dysentery',GREY)]
+FD={f['key']:f for f in FAMS['families']}
+b=[];x0=380;dx=112;y0=95;dy=70
+for i,c in enumerate(cents): b+=[t(x0+i*dx,40,c+'s',20,SOFT,'middle')]
+for gi,(k,jp,gl,col) in enumerate(famrows):
+    y=y0+gi*dy; b+=[line(x0-50,y,x0+7*dx+50,y,GRID,1),t(20,y+9,jp,22,INK,'start',600)]
+    for i,c in enumerate(cents):
+        v=FD[k]['years_by_century'][c]
+        if v: r=13+3.4*v**0.5; b+=[f'<circle cx="{x0+i*dx}" cy="{y}" r="{r:.1f}" fill="{col}"/>',t(x0+i*dx,y+7,str(v),18,'#FFFFFF','middle',600)]
+    b+=[t(x0+7*dx+80,y+8,gl,20,SOFT)]
+y=y0+len(famrows)*dy+10; b+=[line(x0-50,y-30,x0+7*dx+50,y-30,INK,1),t(20,y+8,'all outbreak years',20,INK,'start',600)]
+for i,c in enumerate(cents): b+=[t(x0+i*dx,y+8,str(FAMS['outbreak_years_by_century'][c]),20,INK,'middle',600)]
+fF=svg(1600,y+30,'Outbreak years per century by the name the sources give',b)
+# ---------- Figure G: rhythm, outbreak years per century, with a European benchmark ----------
+b=[];x0=200;bw=120;gap=50;H0=380;sc=6
+for i,c in enumerate(cents):
+    v=FAMS['outbreak_years_by_century'][c]; x=x0+i*(bw+gap); g=FAMS['mean_gap_years_by_century'][c]
+    b+=[rect(x,H0-v*sc,bw,v*sc,TEAL),t(x+bw/2,H0-v*sc+28,str(v),20,'#FFFFFF','middle',600),t(x+bw/2,H0+34,c+'s',22,INK,'middle'),t(x+bw/2,H0+64,f'every {g} y',18,SOFT,'middle')]
+yb=H0-16*sc; b+=[line(x0-10,yb,x0+8*(bw+gap),yb,VERM,2,'stroke-dasharray="8 6"'),t(20,yb-8,'Carolingian Europe',18,VERM,'start',600),t(20,yb+16,'c.750–950: 16 per century',18,VERM)]
+b+=[line(x0-10,H0,x0+8*(bw+gap),H0,INK,1)]
+fG=svg(1600,460,'Epidemic years per century in the Japanese court record',b)
+# ---------- Figure P: pipeline ----------
+steps=[('1  Printed page','Kokushi taikei (1897–1901), NDL scans + OCR','OCR loses or changes words (瘡/瘧, 疫)'),
+       ('2  Clean the text','dedupe boxes, date by running heads; 2nd OCR + scan check; corrections log','checked only where we looked'),
+       ('3  Search by code','term list (kanji, some kana) → 1,072 passages','what the list misses is never read'),
+       ('4  Read by models','3 families, prompt v0.2; every tag quotes the text, quotes checked by code','models can misjudge; Type B weakest'),
+       ('5  Check by people','close reading (242 pox passages); later: a Japanologist','the close reading is Claude’s, not an expert’s'),
+       ('6  Series + layers','outbreak years; diaries; testimony (Nichiren) not counted','records of noticing, not incidence')]
+b=[];bw2=250;gx=20;x=5
+for i,(h,d,w) in enumerate(steps):
+    xx=x+i*(bw2+gx); b+=[rect(xx,10,bw2,290,'#E9E3D4','rx="10"'),t(xx+14,50,h,25,INK,'start',600)]
+    for j,ln in enumerate(re.findall(r'.{1,20}(?:\s|$)',d)): b+=[t(xx+14,90+j*29,ln.strip(),21,SOFT)]
+    b+=[rect(xx,315,bw2,150,'#F6E3DD','rx="10"'),t(xx+14,347,'weak point',18,VERM,'start',600)]
+    for j,ln in enumerate(re.findall(r'.{1,21}(?:\s|$)',w)): b+=[t(xx+14,377+j*27,ln.strip(),20,INK)]
+    if i<len(steps)-1: b+=[f'<path d="M{xx+bw2+2},150 l14,0 m-6,-7 l7,7 l-7,7" stroke="{INK}" stroke-width="2.5" fill="none"/>']
+fP=svg(1600,475,'Pipeline from printed page to series',b)
+
 SL={}
 SL['cover']=S('cover','<p class="eyebrow">11 December 2026 · work in progress</p>\n<h1>Pox without diagnosis</h1>\n<p class="lead" style="margin-top:30px;width:1450px">What medieval Japanese chronicles say about eruptive disease, 700–1467, read word by word, with machines and against the printed page.</p>\n<p class="cap" style="margin-top:60px">Adam Izdebski (HumEco, UMK Toruń), with Claude. Record-type categories after Honjō Fusako.</p>','dark')
 SL['tldr']=S('tldr','<p class="eyebrow">In one slide</p><h2>The sources name and describe; they do not diagnose</h2>'+cols(
  card('Names shift, events stay','The same epidemic of 735–737 carries three names in three documents. From about 1000, chroniclers separate two eruptive illnesses, 疱瘡 <i>hōsō</i> (“blister sores”) and 赤斑瘡 <i>akamogasa</i> (“red-spot sores”). Equating them with smallpox and measles is our step, not theirs.'),
  card('Visibility shifts too','Before 900, records come from state relief and are dated close to the outbreak. After 1200, pox is seen more and more through the bodies of emperors and shoguns. The series measures what the court noticed.'),
- card('Machines help, if checked','Three model families tag 1,072 passages; the best agree with a close reading at κ 0.89–0.96. But the printed-page OCR turns fever (瘧) into “sores” (瘡) 40 times, and only looking at the scan catches it.')))
+ card('A checked pipeline','Code finds 1,072 passages; three model families classify them (best κ 0.89–0.96 against a close reading); 52 logged corrections, such as 40 fevers (瘧) that the OCR turned into “sores” (瘡). Result: 233 outbreak years, 698–1467, each traceable to its words.')))
 SL['why']=S('why','<p class="eyebrow">Why this matters outside Japan</p><h2>Retrospective diagnosis of pox is under pressure</h2>'+cols(
  card('Ancient DNA','Variola genomes from 7th–10th-century northern Europe belong to extinct sister lineages, not to the virus of modern smallpox (Mühlemann et al., <i>Science</i> 2020). Smallpox as we know it may be much younger than the texts suggest.'),
- card('Historians respond','Newfield, Duggan and Poinar (<i>J. Roman Archaeology</i> 2022): texts alone cannot confirm smallpox; the Antonine plague label should go. Measles split from rinderpest around the 6th c. BCE (Düx et al., <i>Science</i> 2020), so it too is old enough to appear in our sources.'),
- card('Japan as a test case','Japan’s 735–737 epidemic is a textbook “smallpox” case (Farris 1985; Jannetta 1987; Suzuki 2011). It rests on written sources only. Our question is narrower and answerable: what do the sources themselves say, and how do their words change?'))+
+ card('The historians’ challenge','Newfield, Duggan and Poinar (<i>J. Roman Archaeology</i> 2022): texts alone cannot confirm smallpox, so read them for what they say rather than for a diagnosis. Measles split from rinderpest around the 6th c. BCE (Düx et al., <i>Science</i> 2020), old enough to appear in our sources.'),
+ card('Japan takes up the challenge','Japan’s 735–737 epidemic is a textbook “smallpox” case (Farris 1985; Jannetta 1987; Suzuki 2011), on written sources only. We follow the 2022 programme: what do the sources say, and how do their words change over seven centuries?'))+
  '<p class="cap" style="margin-top:24px">An island archipelago with a continuous court record from 698 to the 15th century is unusual: a long, dated, single-language witness to what people called eruptive disease.</p>')
 SL['data']=S('data','<p class="eyebrow">Sources and method</p><h2>1,072 passages, kept as printed</h2>'+cols(
  card('Sources','Thirteen court chronicles and compilations in the standard printed edition (<i>Kokushi taikei</i>, 1897–1901), full text from the National Diet Library, 698–1467. One chronicle per period carries the annual series; diaries are a second layer.'),
@@ -149,13 +190,28 @@ SL['next']=S('next','<p class="eyebrow">Next</p><h2>From pilot to a study</h2>'+
  card('Sources being added','Fujiwara no Teika’s diary <i>Meigetsuki</i> (1207–1235) adds a missed epidemic year (1225) and a cough “called the barbarian illness” (夷病, 1233). Nichiren’s letters (1935 ed.) are a separate layer of testimony, not counted: 1257–60 and 1277–79, the main witness for 1278–79, which our chronicles lack. “Half the people died” is rhetoric, not a figure. Kana trap: はしか <i>hashika</i> in his text is mostly はしかず “is not equal to”.'),
  card('Reading at scale','Re-read every page image where the OCR and a second reader disagree on a disease word or a date. Keep only tags on which two model families agree; send the rest to a human.'),
  card('People','A historian of Japan to own the readings and the categories; a correction tool (scan beside text) that turns their work into a gold standard for the machines.')))
-order=['cover','tldr','why','data','p737','vocab','two','who','senses','ocr','honjo','machines','climate','new','next']
+
+SL['pipeline']=S('pipeline','<p class="eyebrow">How we work</p><h2>Code finds, models read, people check</h2>\n'+fig(fP)+
+ '\n<p class="foot">Order matters: the search is deterministic code with a published term list, so it is reproducible and its blind spots are known; the models only classify what the code found, and every tag carries a verbatim quote that code checks against the passage (95–99.7% pass). Corrections are logged with their evidence (52 so far: 40 fever-for-sore OCR errors, 6 dating shifts, 3 tags, 3 passages lost to OCR). Spend for the whole model reading: about 4.5 USD.</p>')
+SL['others']=S('others','<p class="eyebrow">Beyond pox</p><h2>Most epidemics have no name; named ones come and go</h2>\n'+fig(fF)+
+ '\n<p class="foot">Years per century with an outbreak passage using each family of words (corrected corpus v0.3; families group the sources’ words, they are not diagnoses). Unnamed 疫 <i>eki</i> “pestilence” dominates, above all in the 8th–9th-century state reports. Cough epidemics appear from 863; a popular “three-day illness” (三日病) from 1243, “high and low all ill, not one spared”. Fever (瘧) occurs 48 times, always as the illness of a named person, never as an epidemic; “sudden turmoil” (霍亂) only in shoguns’ bodies. People also named illnesses by origin: a 1233 cough was “the barbarian illness”.</p>')
+SL['rhythm']=S('rhythm','<p class="eyebrow">A society without plague?</p><h2>Epidemics as part of the rhythm of life, and how far that is the sources</h2>\n'+fig(fG,1400)+
+ cols(card('What Japan shows','No plague in our record, yet an outbreak somewhere every 2–5 years for seven centuries: pox, red-spot sores, coughs, nameless pestilence. Courts answered with relief, rites, era changes.'),
+      card('But Europe recorded too','Carolingian annals and capitularies yield about 32 epidemics in c.750–950 (Newfield 2010); Irish annals name a dozen diseases (Grace 2018). The quiet of early medieval Europe is partly a gap in historiography.'),
+      card('The real difference','Japan’s 8th–9th-c. state collected provincial reports, as Honjō shows; when that ended after 900, frequency fell to European levels. Source production, not only disease, sets the rhythm.'),mt=10))
+SL['japanologist']=S('japanologist','<p class="eyebrow">What needs a historian of Japan</p><h2>Four things we cannot do alone</h2>'+cols(
+ card('Own the readings','Our reference reading of 242 pox passages is Claude’s. A specialist must check it, and the record-type categories, before any number is published.'),
+ card('Vernacular and kana texts','<i>Eiga monogatari</i> (もがさ, あかもがさ), Nichiren’s letters, mixed-script diaries: our kanji search misses them, and kana searches fail (はしか is mostly はしかず “is not equal to”).'),
+ card('Editions and compilers','We read 1897–1901 printed editions and later compilations (<i>Zoku shigushō</i> is 18th-century). Which entries are contemporary, which are compilers’ choices, needs textual criticism.'),
+ card('Japanese scholarship','Hattori Toshirō’s tables (NDL on-site only), Japanese history-of-medicine work on 疱瘡 and 赤斑瘡, and the ritual context of forecasts (三合 years) need someone who reads it.')))
+
+order=['cover','tldr','why','pipeline','p737','vocab','two','who','others','rhythm','ocr','senses','honjo','machines','climate','new','japanologist','next']
 d=json.load(open(T+'deliver/decks/tm/project/deck.json')); d['order']=order; d['title']='Pox without diagnosis: medieval Japanese sources, 700–1467'
 d['createdOnFiles']={'v':1,'at':'2026-12-10T01:30:00Z'}
-d['sections']={'a':{'description':'Question','start':'cover'},'b':{'description':'What the sources say','start':'p737'},'c':{'description':'How far we can trust the reading','start':'ocr'},'d':{'description':'Results and next steps','start':'climate'}}
+d['sections']={'a':{'description':'Question','start':'cover'},'b':{'description':'What the sources say','start':'p737'},'c':{'description':'How far we can trust the reading','start':'ocr'},'d':{'description':'Results and next steps','start':'climate'},'e':{'description':'Beyond pox','start':'others'}}
 json.dump(d,open(OUT+'deck.json','w'),ensure_ascii=False,indent=1)
 for k in order:
     open(OUT+f'slides/{k}.html','w').write(SL[k])
     for m in re.findall(r'<svg.*?</svg>',SL[k],re.S): xml.dom.minidom.parseString(m)
-for n,f in [('fA',fA),('fB',fB),('fC',fC),('fD',fD),('fE',fE)]: open(T+f'deliver/decks/talk1211/{n}.svg','w').write(f)
+for n,f in [('fA',fA),('fB',fB),('fC',fC),('fD',fD),('fE',fE),('fF',fF),('fG',fG),('fP',fP)]: open(T+f'deliver/decks/talk1211/{n}.svg','w').write(f)
 print('ok',len(order))

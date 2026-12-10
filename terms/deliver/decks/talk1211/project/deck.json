@@ -16,17 +16,20 @@
   "cover",
   "tldr",
   "why",
-  "data",
+  "pipeline",
   "p737",
   "vocab",
   "two",
   "who",
-  "senses",
+  "others",
+  "rhythm",
   "ocr",
+  "senses",
   "honjo",
   "machines",
   "climate",
   "new",
+  "japanologist",
   "next"
  ],
  "cover": "cover",
@@ -46,6 +49,10 @@
   "d": {
    "description": "Results and next steps",
    "start": "climate"
+  },
+  "e": {
+   "description": "Beyond pox",
+   "start": "others"
   }
  },
  "faces": {
