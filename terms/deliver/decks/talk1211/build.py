@@ -14,6 +14,7 @@ OC=json.load(open(T+'step18/ocr2_compare_v0.1.json'))['summary']
 FAMS=json.load(open(T+'step19/families_v0.1.json')); SER=json.load(open(T+'step19/series_v0.5.json'))
 def S(id,body,cls=''): return f'<section id="{id}" class="{cls}">\n{body}\n</section>\n'
 def card(h,p): return f'<div class="card"><h3>{h}</h3><p>{p}</p></div>'
+def glos(*rows): return '<div class="card" style="background:transparent;border:2px solid #D8CFBC;padding:12px 22px">'+''.join(f'<p style="font-size:22px;margin:0 0 4px 0;line-height:1.35"><span style="font-size:26px">{k}</span> <span style="color:#5a5a5a"><i>{r}</i></span><br>{e}</p>' for k,r,e in rows)+'</div>'
 def cols(*c,mt=0): return '<div class="cols"'+(f' style="margin-top:{mt}px"' if mt else '')+'>'+''.join(c)+'</div>'
 J=lambda s:f'<span class="jp">{s}</span>'
 fig=lambda s,w=1600:s.replace('<svg ',f'<svg class="chart" style="width:{w}px" ',1)
@@ -159,11 +160,15 @@ SL['p737']=S('p737','<p class="eyebrow">One epidemic, three names</p><h2>735–7
 SL['vocab']=S('vocab','<p class="eyebrow">The vocabulary over time</p><h2>From many names to two: blister sores and red-spot sores</h2>\n'+fig(fA)+
  '\n<p class="foot">Number of passages per century that use each word for an eruptive illness (242 passages read by hand; only those where the word means pox sores). Teal: descriptive names; plum: popular names the chronicles report as such; red: names built on “red”. 8th-century names vanish. 疱瘡/皰瘡 <i>hōsō</i> becomes the standard word from the 900s; a separate “red” illness appears in 998 and is routine after 1200. Kana texts (e.g. もがさ, はしか) are not in this count.</p>')
 SL['two']=S('two','<p class="eyebrow">When do the sources tell two illnesses apart?</p><h2>The same word can name different events, and the reverse</h2>'+cols(
- card('998: two names, one year','<i>Nihon kiryaku</i> calls it 稻目瘡 <i>inamegasa</i> or 赤疱瘡 <i>akamogasa</i>; <i>Fusō ryakki</i> calls it 赤斑瘡, “all ranks and ages, only one man spared”.'),
- card('1077: two illnesses, one entry','“From the palace to the commoners all were ill with 赤斑瘡; two princes died of 疱瘡.” (<i>Hyakurenshō</i>) Here the chronicler separates them.'),
- card('Age as a marker','赤斑瘡 “among small children” (1226); a 4-year-old heir (1256). Earlier: “men and women under thirty all fell ill” (790, 947), sores “like millet or beans” (947).'),
- card('Late equations','A local chronicle equates 赤斑瘡 with ハシカ <i>hashika</i>, today’s word for measles (1405, 1441). 痘瘡 <i>tōsō</i>, the later medical term for smallpox, appears from 1373.'))+
- '<p class="cap" style="margin-top:24px">So: a stable two-way distinction in the court record from about 1000 to 1467, based on look and age. Calling these smallpox and measles adds a modern layer the texts do not need.</p>')
+ card('998: two names, one year','<i>Nihon kiryaku</i> calls it “rice-eye sores” or “red blister sores”; <i>Fusō ryakki</i> calls it “red-spot sores”: “all ranks and ages, only one man spared”.'),
+ card('1077: two illnesses, one entry','“From the palace to the commoners all were ill with red-spot sores; two princes died of blister sores.” (<i>Hyakurenshō</i>) Here the chronicler separates them.'),
+ card('Age as a marker','Red-spot sores “among small children” (1226); a 4-year-old heir (1256). Earlier: “men and women under thirty all fell ill” (790, 947), sores “like millet or beans” (947).'),
+ card('Late equations','A local chronicle equates red-spot sores with <i>hashika</i>, today’s word for measles (1405, 1441). “Pox sores”, the later medical term for smallpox, appears from 1373.'))+
+ cols(glos(('稻目瘡','inamegasa','rice-eye sores'),('赤疱瘡','akamogasa','red blister sores'),('赤斑瘡','akamogasa','red-spot sores')),
+      glos(('赤斑瘡','akamogasa','red-spot sores'),('疱瘡','hōsō','blister sores')),
+      glos(('赤斑瘡','akamogasa','red-spot sores')),
+      glos(('ハシカ','hashika','measles (modern word)'),('痘瘡','tōsō','pox sores')),mt=18)+
+ '<p class="cap" style="margin-top:18px">So: a stable two-way distinction in the court record from about 1000 to 1467, based on look and age. Calling these smallpox and measles adds a modern layer the texts do not need.</p>')
 SL['who']=S('who','<p class="eyebrow">Who is visible</p><h2>After 1200, pox years come more and more from elite bodies</h2>\n'+fig(fB)+
  '\n<p class="foot">Years per century with an outbreak of pox sores (red) and years in which only named people are reported ill (grey), from the close reading. Pox outbreak years stay at 4–10 per century from the 900s; the 800s have one, a gap that probably reflects the record, not the disease. Grey years are emperors, shoguns and their households: the illness is known because a ritual for a ruler was recorded.</p>')
 SL['senses']=S('senses','<p class="eyebrow">Not every “sore” is pox</p><h2>Reading the word in context changes the count</h2>\n'+fig(fC)+
