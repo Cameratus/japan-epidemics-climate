@@ -21,3 +21,4 @@ __pycache__/
 terms/shiryo/*_hits*
 terms/fujiki/*.csv
 terms/meigetsu/*.csv
+terms/nichiren/*.csv
