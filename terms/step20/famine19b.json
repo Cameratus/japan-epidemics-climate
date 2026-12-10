@@ -1,0 +1,221 @@
+{
+ "doc": "Robustness of the famine->epidemic coincidence (step20). v0.1 2026-12-10\nVariants: (a) famine = Ogashima famine scroll only; (b) epidemic series without passages that themselves mention 飢/饑;\n(c) lag only: famine t -> epidemic t+1, excluding years where epidemic also in t; (d) per period (700-899, 900-1467).\nNull = permutation within quarter-centuries. Writes step20/famine19b.json.",
+ "results": {
+  "ogashima_only|all_outbreaks|same_year|700-899": {
+   "after_famine": 0.573,
+   "other": 0.423,
+   "n_famine": 89,
+   "p": 0.065
+  },
+  "ogashima_only|all_outbreaks|same_year|900-1467": {
+   "after_famine": 0.345,
+   "other": 0.228,
+   "n_famine": 55,
+   "p": 0.0536
+  },
+  "ogashima_only|all_outbreaks|same_year|700-1467": {
+   "after_famine": 0.486,
+   "other": 0.263,
+   "n_famine": 144,
+   "p": 0.0037
+  },
+  "ogashima_only|all_outbreaks|t_or_t1|700-899": {
+   "after_famine": 0.775,
+   "other": 0.631,
+   "n_famine": 89,
+   "p": 0.0736
+  },
+  "ogashima_only|all_outbreaks|t_or_t1|900-1467": {
+   "after_famine": 0.527,
+   "other": 0.378,
+   "n_famine": 55,
+   "p": 0.036
+  },
+  "ogashima_only|all_outbreaks|t_or_t1|700-1467": {
+   "after_famine": 0.681,
+   "other": 0.423,
+   "n_famine": 144,
+   "p": 0.0033
+  },
+  "ogashima_only|all_outbreaks|t1_only|700-899": {
+   "after_famine": 0.202,
+   "other": 0.207,
+   "n_famine": 89,
+   "p": 1.0
+  },
+  "ogashima_only|all_outbreaks|t1_only|900-1467": {
+   "after_famine": 0.182,
+   "other": 0.15,
+   "n_famine": 55,
+   "p": 0.5355
+  },
+  "ogashima_only|all_outbreaks|t1_only|700-1467": {
+   "after_famine": 0.194,
+   "other": 0.16,
+   "n_famine": 144,
+   "p": 0.5025
+  },
+  "ogashima_only|outbreaks_without_famine_words|same_year|700-899": {
+   "after_famine": 0.494,
+   "other": 0.396,
+   "n_famine": 89,
+   "p": 0.2246
+  },
+  "ogashima_only|outbreaks_without_famine_words|same_year|900-1467": {
+   "after_famine": 0.218,
+   "other": 0.224,
+   "n_famine": 55,
+   "p": 1.0
+  },
+  "ogashima_only|outbreaks_without_famine_words|same_year|700-1467": {
+   "after_famine": 0.389,
+   "other": 0.255,
+   "n_famine": 144,
+   "p": 0.1859
+  },
+  "ogashima_only|outbreaks_without_famine_words|t_or_t1|700-899": {
+   "after_famine": 0.685,
+   "other": 0.559,
+   "n_famine": 89,
+   "p": 0.114
+  },
+  "ogashima_only|outbreaks_without_famine_words|t_or_t1|900-1467": {
+   "after_famine": 0.436,
+   "other": 0.363,
+   "n_famine": 55,
+   "p": 0.3196
+  },
+  "ogashima_only|outbreaks_without_famine_words|t_or_t1|700-1467": {
+   "after_famine": 0.59,
+   "other": 0.397,
+   "n_famine": 144,
+   "p": 0.0213
+  },
+  "ogashima_only|outbreaks_without_famine_words|t1_only|700-899": {
+   "after_famine": 0.191,
+   "other": 0.162,
+   "n_famine": 89,
+   "p": 0.7198
+  },
+  "ogashima_only|outbreaks_without_famine_words|t1_only|900-1467": {
+   "after_famine": 0.218,
+   "other": 0.138,
+   "n_famine": 55,
+   "p": 0.1509
+  },
+  "ogashima_only|outbreaks_without_famine_words|t1_only|700-1467": {
+   "after_famine": 0.201,
+   "other": 0.143,
+   "n_famine": 144,
+   "p": 0.0926
+  },
+  "chron_plus_ogashima|all_outbreaks|same_year|700-899": {
+   "after_famine": 0.595,
+   "other": 0.29,
+   "n_famine": 131,
+   "p": 0.001
+  },
+  "chron_plus_ogashima|all_outbreaks|same_year|900-1467": {
+   "after_famine": 0.327,
+   "other": 0.22,
+   "n_famine": 104,
+   "p": 0.0173
+  },
+  "chron_plus_ogashima|all_outbreaks|same_year|700-1467": {
+   "after_famine": 0.477,
+   "other": 0.229,
+   "n_famine": 235,
+   "p": 0.0003
+  },
+  "chron_plus_ogashima|all_outbreaks|t_or_t1|700-899": {
+   "after_famine": 0.779,
+   "other": 0.536,
+   "n_famine": 131,
+   "p": 0.0097
+  },
+  "chron_plus_ogashima|all_outbreaks|t_or_t1|900-1467": {
+   "after_famine": 0.51,
+   "other": 0.366,
+   "n_famine": 104,
+   "p": 0.0053
+  },
+  "chron_plus_ogashima|all_outbreaks|t_or_t1|700-1467": {
+   "after_famine": 0.66,
+   "other": 0.388,
+   "n_famine": 235,
+   "p": 0.0003
+  },
+  "chron_plus_ogashima|all_outbreaks|t1_only|700-899": {
+   "after_famine": 0.183,
+   "other": 0.246,
+   "n_famine": 131,
+   "p": 0.3372
+  },
+  "chron_plus_ogashima|all_outbreaks|t1_only|900-1467": {
+   "after_famine": 0.183,
+   "other": 0.147,
+   "n_famine": 104,
+   "p": 0.3432
+  },
+  "chron_plus_ogashima|all_outbreaks|t1_only|700-1467": {
+   "after_famine": 0.183,
+   "other": 0.159,
+   "n_famine": 235,
+   "p": 0.5885
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|same_year|700-899": {
+   "after_famine": 0.519,
+   "other": 0.29,
+   "n_famine": 131,
+   "p": 0.0193
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|same_year|900-1467": {
+   "after_famine": 0.24,
+   "other": 0.22,
+   "n_famine": 104,
+   "p": 0.6818
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|same_year|700-1467": {
+   "after_famine": 0.396,
+   "other": 0.229,
+   "n_famine": 235,
+   "p": 0.0313
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|t_or_t1|700-899": {
+   "after_famine": 0.687,
+   "other": 0.478,
+   "n_famine": 131,
+   "p": 0.0543
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|t_or_t1|900-1467": {
+   "after_famine": 0.433,
+   "other": 0.356,
+   "n_famine": 104,
+   "p": 0.122
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|t_or_t1|700-1467": {
+   "after_famine": 0.574,
+   "other": 0.371,
+   "n_famine": 235,
+   "p": 0.0047
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|t1_only|700-899": {
+   "after_famine": 0.168,
+   "other": 0.188,
+   "n_famine": 131,
+   "p": 0.8434
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|t1_only|900-1467": {
+   "after_famine": 0.192,
+   "other": 0.136,
+   "n_famine": 104,
+   "p": 0.1443
+  },
+  "chron_plus_ogashima|outbreaks_without_famine_words|t1_only|700-1467": {
+   "after_famine": 0.179,
+   "other": 0.143,
+   "n_famine": 235,
+   "p": 0.2123
+  }
+ }
+}

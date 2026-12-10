@@ -1,0 +1,392 @@
+{
+ "v05_chronicle": {
+  "n_event_years": 232,
+  "T1_lag0": {
+   "diff_permil": -0.049,
+   "p": 0.3426
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.006,
+   "p": 0.902
+  },
+  "T2_wet": {
+   "p_event_after": 0.468,
+   "p_event_other": 0.467,
+   "p": 1.0
+  },
+  "T2_dry": {
+   "p_event_after": 0.468,
+   "p_event_other": 0.467,
+   "p": 1.0
+  },
+  "T3_d18O_lp31": {
+   "r": 0.322,
+   "p_circular": 0.681
+  },
+  "T3_WangTemp": {
+   "r": -0.138,
+   "p_circular": 0.7154
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.655,
+   "p_epi_other": 0.385,
+   "p_epi_same_year_famine": 0.472,
+   "n_famine_years": 235,
+   "p": 0.0003
+  }
+ },
+ "v05_plus_meigetsuki": {
+  "n_event_years": 232,
+  "T1_lag0": {
+   "diff_permil": -0.049,
+   "p": 0.3762
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.006,
+   "p": 0.8974
+  },
+  "T2_wet": {
+   "p_event_after": 0.468,
+   "p_event_other": 0.467,
+   "p": 1.0
+  },
+  "T2_dry": {
+   "p_event_after": 0.468,
+   "p_event_other": 0.467,
+   "p": 1.0
+  },
+  "T3_d18O_lp31": {
+   "r": 0.322,
+   "p_circular": 0.681
+  },
+  "T3_WangTemp": {
+   "r": -0.138,
+   "p_circular": 0.7154
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.655,
+   "p_epi_other": 0.385,
+   "p_epi_same_year_famine": 0.472,
+   "n_famine_years": 235,
+   "p": 0.0003
+  }
+ },
+ "v05_typeA_emergency": {
+  "n_event_years": 56,
+  "T1_lag0": {
+   "diff_permil": 0.122,
+   "p": 0.144
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.038,
+   "p": 0.6418
+  },
+  "T2_wet": {
+   "p_event_after": 0.13,
+   "p_event_other": 0.116,
+   "p": 0.8091
+  },
+  "T2_dry": {
+   "p_event_after": 0.13,
+   "p_event_other": 0.116,
+   "p": 0.8071
+  },
+  "T3_d18O_lp31": {
+   "r": 0.344,
+   "p_circular": 0.6456
+  },
+  "T3_WangTemp": {
+   "r": 0.044,
+   "p_circular": 0.9379
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.285,
+   "p_epi_other": 0.043,
+   "p_epi_same_year_famine": 0.204,
+   "n_famine_years": 235,
+   "p": 0.004
+  }
+ },
+ "fam_pestilence": {
+  "n_event_years": 194,
+  "T1_lag0": {
+   "diff_permil": -0.025,
+   "p": 0.6488
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.038,
+   "p": 0.4942
+  },
+  "T2_wet": {
+   "p_event_after": 0.403,
+   "p_event_other": 0.394,
+   "p": 0.891
+  },
+  "T2_dry": {
+   "p_event_after": 0.442,
+   "p_event_other": 0.389,
+   "p": 0.3199
+  },
+  "T3_d18O_lp31": {
+   "r": 0.45,
+   "p_circular": 0.6194
+  },
+  "T3_WangTemp": {
+   "r": -0.147,
+   "p_circular": 0.8196
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.617,
+   "p_epi_other": 0.296,
+   "p_epi_same_year_famine": 0.447,
+   "n_famine_years": 235,
+   "p": 0.0003
+  }
+ },
+ "fam_pox": {
+  "n_event_years": 36,
+  "T1_lag0": {
+   "diff_permil": 0.024,
+   "p": 0.8331
+  },
+  "T1_lag-1": {
+   "diff_permil": -0.062,
+   "p": 0.5951
+  },
+  "T2_wet": {
+   "p_event_after": 0.065,
+   "p_event_other": 0.085,
+   "p": 0.6898
+  },
+  "T2_dry": {
+   "p_event_after": 0.104,
+   "p_event_other": 0.081,
+   "p": 0.5115
+  },
+  "T3_d18O_lp31": {
+   "r": 0.058,
+   "p_circular": 0.8875
+  },
+  "T3_WangTemp": {
+   "r": 0.392,
+   "p_circular": 0.0561
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.06,
+   "p_epi_other": 0.094,
+   "p_epi_same_year_famine": 0.026,
+   "n_famine_years": 235,
+   "p": 0.1386
+  }
+ },
+ "fam_red": {
+  "n_event_years": 16,
+  "T1_lag0": {
+   "diff_permil": -0.233,
+   "p": 0.1953
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.04,
+   "p": 0.8171
+  },
+  "T2_wet": {
+   "p_event_after": 0.026,
+   "p_event_other": 0.036,
+   "p": 0.7478
+  },
+  "T2_dry": {
+   "p_event_after": 0.013,
+   "p_event_other": 0.038,
+   "p": 0.3362
+  },
+  "T3_d18O_lp31": {
+   "r": -0.419,
+   "p_circular": 0.0015
+  },
+  "T3_WangTemp": {
+   "r": -0.12,
+   "p_circular": 0.4449
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.026,
+   "p_epi_other": 0.039,
+   "p_epi_same_year_famine": 0.017,
+   "n_famine_years": 235,
+   "p": 0.7401
+  }
+ },
+ "fam_cough": {
+  "n_event_years": 18,
+  "T1_lag0": {
+   "diff_permil": -0.255,
+   "p": 0.1513
+  },
+  "T1_lag-1": {
+   "diff_permil": -0.219,
+   "p": 0.2183
+  },
+  "T2_wet": {
+   "p_event_after": 0.052,
+   "p_event_other": 0.045,
+   "p": 1.0
+  },
+  "T2_dry": {
+   "p_event_after": 0.013,
+   "p_event_other": 0.049,
+   "p": 0.1446
+  },
+  "T3_d18O_lp31": {
+   "r": 0.107,
+   "p_circular": 0.4284
+  },
+  "T3_WangTemp": {
+   "r": -0.108,
+   "p_circular": 0.6353
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.055,
+   "p_epi_other": 0.041,
+   "p_epi_same_year_famine": 0.026,
+   "n_famine_years": 235,
+   "p": 0.4202
+  }
+ },
+ "fam_flux": {
+  "n_event_years": 4,
+  "T1_lag0": {
+   "diff_permil": 0.132,
+   "p": 0.7364
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.493,
+   "p": 0.1883
+  },
+  "T2_wet": {
+   "p_event_after": 0.013,
+   "p_event_other": 0.01,
+   "p": 1.0
+  },
+  "T2_dry": {
+   "p_event_after": 0.026,
+   "p_event_other": 0.009,
+   "p": 0.1806
+  },
+  "T3_d18O_lp31": {
+   "r": 0.432,
+   "p_circular": 0.0015
+  },
+  "T3_WangTemp": {
+   "r": 0.031,
+   "p_circular": 0.9439
+  },
+  "T4_famine": {
+   "p_epi_t_or_t1_after_famine": 0.009,
+   "p_epi_other": 0.011,
+   "p_epi_same_year_famine": 0.004,
+   "n_famine_years": 235,
+   "p": 1.0
+  }
+ },
+ "famine_ctrl+": {
+  "n_event_years": 235,
+  "T1_lag0": {
+   "diff_permil": 0.02,
+   "p": 0.6934
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.054,
+   "p": 0.2706
+  },
+  "T2_wet": {
+   "p_event_after": 0.455,
+   "p_event_other": 0.428,
+   "p": 0.6641
+  },
+  "T2_dry": {
+   "p_event_after": 0.442,
+   "p_event_other": 0.43,
+   "p": 0.8847
+  },
+  "T3_d18O_lp31": {
+   "r": 0.182,
+   "p_circular": 0.8367
+  },
+  "T3_WangTemp": {
+   "r": -0.269,
+   "p_circular": 0.1202
+  }
+ },
+ "earthquake_ctrl-": {
+  "n_event_years": 385,
+  "T1_lag0": {
+   "diff_permil": 0.01,
+   "p": 0.8324
+  },
+  "T1_lag-1": {
+   "diff_permil": 0.033,
+   "p": 0.4668
+  },
+  "T2_wet": {
+   "p_event_after": 0.727,
+   "p_event_other": 0.683,
+   "p": 0.3965
+  },
+  "T2_dry": {
+   "p_event_after": 0.727,
+   "p_event_other": 0.683,
+   "p": 0.4059
+  },
+  "T3_d18O_lp31": {
+   "r": -0.065,
+   "p_circular": 0.661
+  },
+  "T3_WangTemp": {
+   "r": -0.071,
+   "p_circular": 0.7615
+  }
+ },
+ "_fdr": [
+  {
+   "series": "v05_chronicle",
+   "test": "T4_famine",
+   "p": 0.0003,
+   "q_BH": 0.0076
+  },
+  {
+   "series": "v05_plus_meigetsuki",
+   "test": "T4_famine",
+   "p": 0.0003,
+   "q_BH": 0.0076
+  },
+  {
+   "series": "v05_typeA_emergency",
+   "test": "T4_famine",
+   "p": 0.004,
+   "q_BH": 0.0453
+  },
+  {
+   "series": "fam_pestilence",
+   "test": "T4_famine",
+   "p": 0.0003,
+   "q_BH": 0.0076
+  },
+  {
+   "series": "fam_red",
+   "test": "T3_d18O_lp31",
+   "p": 0.0015,
+   "q_BH": 0.021
+  },
+  {
+   "series": "fam_flux",
+   "test": "T3_d18O_lp31",
+   "p": 0.0015,
+   "q_BH": 0.021
+  }
+ ],
+ "_meta": {
+  "n_tests": 68,
+  "q10_hp31": -0.891,
+  "q90_hp31": 0.896,
+  "doc": "Climate and famine tests on the corrected series v0.5 (step19). v0.1 2026-12-10\nSame tests as climate10 (T1 annual hp31 d18O lag 0/-1; T2 wet/dry extremes -> event in t/t+1; T3 multidecadal vs lp31 d18O and\nWang 2018 East Asia temp, circular-shift null). New T4: famine -> epidemic coincidence: P(epidemic in t or t+1 | famine in t)\nvs other years, null = permutation within quarter-centuries. Famine = Ogashima 1894 famine scroll (structural years, pilot step9b)\nunion chronicle passages with 飢/饑. Writes step20/climate19.json."
+ }
+}
